@@ -415,6 +415,7 @@ function startGps() {
 startGps();
 $('query').oninput = filter;
 list();
+requestAnimationFrame(() => requestAnimationFrame(() => $('startup')?.remove()));
 if (!roads.length) $('notice').textContent = 'Falta el archivo local del mapa regional.';
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   if (navigator.serviceWorker.controller) {

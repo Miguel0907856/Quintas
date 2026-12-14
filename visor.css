@@ -1,5 +1,6 @@
 :root{font:16px/1.45 system-ui,sans-serif;color:#192b24;background:#f4f6f3;--border:#d9e1da;--ink:#122821}
 *{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}
+#startup{position:fixed;inset:0;z-index:1000;display:grid;align-content:center;justify-items:center;gap:14px;background:var(--ink);color:#fff;font-weight:650}
 header{min-height:68px;padding:10px 22px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand,.tools{display:flex;align-items:center;gap:12px}.brand strong,.brand div span{display:block}.brand div span{font-size:.86rem;color:#bbd2c3}.brand-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#d7f4dc;color:#234533;font-size:1.5rem}
 button,select,input[type=search]{border:1px solid var(--border);border-radius:8px;padding:8px 11px;background:#fff;color:inherit}
