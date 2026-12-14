@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#122821">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icono-192.png?v=7">
+<title>Quintas de Otinapa | Visor de lotes</title>
+<link rel="stylesheet" href="./visor.css">
+<div id="startup" role="status">
+  <img src="./logo-circular.png" alt="" width="72" height="72">
+  <span>Cargando la app…</span>
+</div>
+<header><div class="brand"><img class="brand-logo" src="./logo-circular.png" alt=""><div><strong>Quintas de Otinapa</strong><span>Visor de lotes sin conexión</span></div></div><button id="gps">Mi ubicación</button></header>
+<main>
+  <aside id="explorar-lotes" aria-label="Inventario de lotes">
+    <h1>Revisión de solapamiento</h1>
+    <p>Copia de revisión. Los lotes afectados por el ejido La Quinta se muestran como vendidos para este escenario.</p>
+    <p id="summary" role="status">Cargando cartografía…</p>
+    <p id="offline-ready" hidden role="status"></p>
+    <label for="query">Buscar por lote o manzana</label>
+    <input id="query" type="search" placeholder="Ej. M-29 lote 4">
+    <p id="notice" role="status"></p>
+    <section id="details" hidden aria-live="polite"></section>
+    <section id="field-tools">
+      <h2>Visita al desarrollo</h2>
+      <p id="accuracy" role="status">Buscando ubicación del teléfono…</p>
+      <p id="guidance" role="status">Selecciona un lote para ver su ubicación.</p>
+    </section>
+    <div id="list" aria-label="Resultados de búsqueda" hidden></div>
+    <div class="legend" aria-label="Leyenda"><span><i class="unknown"></i>Consultar disponibilidad</span><span><i class="sold"></i>Vendido</span><span><i class="green"></i>Área verde</span><span><i class="health"></i>Negocios hospitalarios</span><span><i class="amenity"></i>Amenidad</span><span><i class="water"></i>Agua</span><span><i class="reserve"></i>Reserva</span></div>
+  </aside>
+  <section class="map-stage" aria-label="Mapa del predio">
+    <canvas id="map" tabindex="0" aria-label="Mapa interactivo. Usa las flechas para desplazar y más o menos para el zoom."></canvas>
+    <div class="zoom"><button id="zoom-in" aria-label="Acercar">+</button><button id="zoom-out" aria-label="Alejar">−</button></div>
+    <a class="explore-link" href="#explorar-lotes">Explorar lotes</a>
+    <small class="attribution">Mapa base © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · ODbL 1.0</small>
+  </section>
+</main>
+<script src="./mapa-base.js" defer></script>
+<script src="./proyecto.js" defer></script>
+<script src="./audio-otinapa.js" defer></script>
+<script src="./visor.js" defer></script>
+</html>
