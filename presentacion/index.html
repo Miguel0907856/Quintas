@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12221a">
+  <meta name="description" content="Recorrido interactivo por el paisaje, la arquitectura y el plan maestro de Quintas de Otinapa.">
+  <title>Quintas de Otinapa | Recorrido</title>
+  <link rel="stylesheet" href="./estilo.css">
+  <link rel="icon" href="./media/logo-circular.png">
+  <link rel="preload" href="./media/sierra.jpg" as="image">
+  <script src="./recorrido.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#bienvenida"><img src="./media/logo-circular.png" width="46" height="46" alt=""><span>Quintas de Otinapa</span></a>
+    <nav aria-label="Capítulos">
+      <a href="#bienvenida">Inicio</a><a href="#paisaje">Paisaje</a><a href="#arquitectura">Arquitectura</a><a href="#plan">Plan maestro</a><a href="#lotes">Lotes</a><a href="#visita">Visita</a>
+    </nav>
+    <div class="top-actions"><button id="ambient-toggle" type="button" aria-pressed="false">Activar ambiente</button><button id="motion" type="button" aria-pressed="false">Pausar animación</button></div>
+  </header>
+
+  <main id="recorrido">
+    <section id="bienvenida" class="slide hero shown" aria-labelledby="titulo">
+      <video class="background motion-video" src="./media/sierra.mp4" poster="./media/sierra.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <div class="veil"></div>
+      <div class="copy">
+        <p class="kicker">Otinapa · Durango</p>
+        <h1 id="titulo">Tu vida en la montaña<br> <em>comienza aquí.</em></h1>
+        <div class="actions"><a class="button" href="#paisaje">Comenzar recorrido</a><button class="secondary" type="button" id="film">Ver la película</button></div>
+      </div>
+    </section>
+
+    <section id="paisaje" class="slide split" aria-labelledby="bosque">
+      <div class="copy">
+        <p class="kicker">Sierra Madre Occidental</p>
+        <h2 id="bosque">Entre pinos, encinos<br> y lagos.</h2>
+        <p class="body">En las mesetas altas de Otinapa, el bosque se abre a prados de montaña. El proyecto contempla tres lagos, recorridos al aire libre y espacios para convivir.</p>
+        <div class="labels"><span>Senderismo</span><span>Ciclismo de montaña</span><span>Fogatones</span></div>
+      </div>
+      <figure class="visual"><video class="motion-video" src="./media/lago.mp4" poster="./media/lago.jpg" muted loop playsinline preload="none" aria-label="Escena de kayak del video promocional"></video><figcaption>Escena del video del proyecto</figcaption></figure>
+    </section>
+
+    <section id="arquitectura" class="slide split architecture" aria-labelledby="casa">
+      <div class="copy">
+        <p class="kicker">Arquitectura del proyecto</p>
+        <h2 id="casa">Casa Club</h2>
+        <p class="body">Piedra, madera y cristal. Techumbres inclinadas y espacios de convivencia que miran al bosque.</p>
+        <div class="actions">
+          <button type="button" class="secondary" data-image="./media/modelo.gif" data-title="Casa Club · visualización en movimiento">Modelo en movimiento</button>
+          <button type="button" class="secondary" data-image="./media/brochure-11.jpg" data-title="Casa Club · renders y vistas del modelo">Ver vistas del modelo</button>
+        </div>
+      </div>
+      <figure class="visual"><video class="motion-video" src="./media/arquitectura.mp4" poster="./media/arquitectura.jpg" muted loop playsinline preload="none" aria-label="Recorrido animado de la arquitectura proyectada"></video><figcaption>Visualización arquitectónica del proyecto</figcaption></figure>
+    </section>
+
+    <section id="plan" class="slide split map-slide" aria-labelledby="territorio">
+      <div class="copy">
+        <p class="kicker">Plan maestro · 3 de diciembre de 2026</p>
+        <h2 id="territorio">El proyecto sobre<br> el territorio.</h2>
+        <p class="body">Mueve el control para alternar entre el plano y la vista con ortofoto. Ambas láminas muestran la distribución del desarrollo.</p>
+        <div class="actions"><button class="secondary" type="button" data-image="./media/plano.jpg" data-title="Plano de lotificación · 03-12-2026">Ampliar plano</button><button class="secondary" type="button" data-image="./media/ortofoto.jpg" data-title="Plano con ortofoto · 03-12-2026">Ampliar ortofoto</button></div>
+      </div>
+      <div class="compare">
+        <div class="comparison" id="comparison">
+          <img src="./media/plano.jpg" alt="Plano de lotificación del desarrollo">
+          <img class="overlay" src="./media/ortofoto.jpg" alt="Misma área del desarrollo sobre una ortofoto">
+          <span class="divider" aria-hidden="true"></span>
+        </div>
+        <label for="reveal"><span>Ortofoto</span><span>Plano</span></label>
+        <input type="range" id="reveal" min="0" max="100" value="50" aria-label="Proporción visible de la ortofoto">
+      </div>
+    </section>
+
+    <section id="lotes" class="slide lots" aria-labelledby="tierra">
+      <div class="copy">
+        <p class="kicker">Tipologías del brochure</p>
+        <h2 id="tierra">Cuatro formas de vivir<br> la montaña.</h2>
+        <div class="cards" aria-label="Superficies de referencia">
+          <div><span>Campestre</span><strong>1,000 m²</strong></div>
+          <div><span>Villa</span><strong>2,000 m²</strong></div>
+          <div><span>Estancia</span><strong>5,000 m²</strong></div>
+          <div><span>Hacienda</span><strong>10,000 m²</strong></div>
+        </div>
+        <p class="fine">Superficies según el brochure. Consulta la disponibilidad y condiciones vigentes.</p>
+      </div>
+    </section>
+
+    <section id="visita" class="slide closing" aria-labelledby="visitar">
+      <div class="copy">
+        <p class="kicker">Quintas de Otinapa</p>
+        <h2 id="visitar">Ven a conocer<br> el lugar.</h2>
+        <div class="actions"><a class="button" href="../">Explorar el visor de lotes</a><a class="secondary" href="./media/brochure.pdf" target="_blank" rel="noopener">Abrir brochure PDF</a><a class="secondary" href="tel:+526184607181">Llamar a ventas</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="controls" aria-label="Controles del recorrido">
+    <button id="prev" type="button">Anterior</button>
+    <div class="progress"><progress id="progress" max="6" value="1"></progress><span id="position" aria-live="polite">1 de 6</span></div>
+    <button id="next" type="button">Siguiente</button>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="close">Cerrar</button></div>
+    <div id="viewer-content"></div>
+  </dialog>
+  <audio id="ambient" src="./media/ambiente.mp3" loop preload="none"></audio>
+</body>
+</html>
