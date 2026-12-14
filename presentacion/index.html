@@ -15,7 +15,7 @@
   <header class="top">
     <a class="brand" href="#bienvenida"><img src="./media/logo-circular.png" width="46" height="46" alt=""><span>Quintas de Otinapa</span></a>
     <nav aria-label="Capítulos">
-      <a href="#bienvenida">Inicio</a><a href="#paisaje">Paisaje</a><a href="#arquitectura">Arquitectura</a><a href="#plan">Plan maestro</a><a href="#lotes">Lotes</a><a href="#visita">Visita</a>
+      <a href="#bienvenida">Inicio</a><a href="#paisaje">Paisaje</a><a href="#experiencias">Experiencias</a><a href="#arquitectura">Arquitectura</a><a href="#plan">Plan maestro</a><a href="#lotes">Lotes</a><a href="#visita">Visita</a>
     </nav>
     <div class="top-actions"><button id="ambient-toggle" type="button" aria-pressed="false">Activar ambiente</button><button id="motion" type="button" aria-pressed="false">Pausar animación</button></div>
   </header>
@@ -37,8 +37,25 @@
         <h2 id="bosque">Entre pinos, encinos<br> y lagos.</h2>
         <p class="body">En las mesetas altas de Otinapa, el bosque se abre a prados de montaña. El proyecto contempla tres lagos, recorridos al aire libre y espacios para convivir.</p>
         <div class="labels"><span>Senderismo</span><span>Ciclismo de montaña</span><span>Fogatones</span></div>
+        <div class="land-stats"><div><strong>250 ha</strong><span>de bosque y prados, según el brochure</span></div><div><strong>≈1 hora</strong><span>desde el centro de Durango, según el brochure</span></div></div>
       </div>
       <figure class="visual"><video class="motion-video" src="./media/lago.mp4" poster="./media/lago.jpg" muted loop playsinline preload="none" aria-label="Escena de kayak del video promocional"></video><figcaption>Escena del video del proyecto</figcaption></figure>
+    </section>
+
+    <section id="experiencias" class="slide split experiences" aria-labelledby="experiencias-titulo">
+      <div class="copy">
+        <p class="kicker">Amenidades proyectadas</p>
+        <h2 id="experiencias-titulo">La sierra a tu ritmo.</h2>
+        <div class="experience-options" aria-label="Experiencias del desarrollo">
+          <button class="secondary" type="button" data-experience="senderos" aria-pressed="true">Senderos</button>
+          <button class="secondary" type="button" data-experience="lagos" aria-pressed="false">Lagos</button>
+          <button class="secondary" type="button" data-experience="convivencia" aria-pressed="false">Convivencia</button>
+        </div>
+        <h3 id="experience-name">Recorridos de montaña</h3>
+        <p class="body" id="experience-text" aria-live="polite">El proyecto contempla un circuito de 8 km y rutas para correr y practicar ciclismo de montaña.</p>
+        <button type="button" class="secondary" data-brochure="9">Ver amenidades en el brochure</button>
+      </div>
+      <figure class="visual experience-visual"><img id="experience-photo" src="./media/senderos.jpg" alt="Prados y bosque de Otinapa" loading="lazy"><figcaption id="experience-caption">Paisaje del brochure de Quintas de Otinapa</figcaption></figure>
     </section>
 
     <section id="arquitectura" class="slide split architecture" aria-labelledby="casa">
@@ -46,6 +63,7 @@
         <p class="kicker">Arquitectura del proyecto</p>
         <h2 id="casa">Casa Club</h2>
         <p class="body">Piedra, madera y cristal. Techumbres inclinadas y espacios de convivencia que miran al bosque.</p>
+        <p class="fine">La propuesta reúne terrazas, salón de usos múltiples y áreas de descanso. El acceso al desarrollo retoma los mismos materiales y proporciones.</p>
         <div class="actions">
           <button type="button" class="secondary" data-image="./media/modelo.gif" data-title="Casa Club · visualización en movimiento">Modelo en movimiento</button>
           <button type="button" class="secondary" data-image="./media/brochure-11.jpg" data-title="Casa Club · renders y vistas del modelo">Ver vistas del modelo</button>
@@ -60,6 +78,7 @@
         <h2 id="territorio">El proyecto sobre<br> el territorio.</h2>
         <p class="body">Mueve el control para alternar entre el plano y la vista con ortofoto. Ambas láminas muestran la distribución del desarrollo.</p>
         <div class="actions"><button class="secondary" type="button" data-image="./media/plano.jpg" data-title="Plano de lotificación · 03-12-2026">Ampliar plano</button><button class="secondary" type="button" data-image="./media/ortofoto.jpg" data-title="Plano con ortofoto · 03-12-2026">Ampliar ortofoto</button></div>
+        <div class="actions"><button type="button" class="button" data-map>Abrir visor interactivo</button></div>
       </div>
       <div class="compare">
         <div class="comparison" id="comparison">
@@ -83,6 +102,7 @@
           <div><span>Hacienda</span><strong>10,000 m²</strong></div>
         </div>
         <p class="fine">Superficies según el brochure. Consulta la disponibilidad y condiciones vigentes.</p>
+        <div class="actions"><button type="button" class="button" data-map>Explorar lotes en el mapa</button><button type="button" class="secondary" data-brochure="13">Ver fichas del brochure</button></div>
       </div>
     </section>
 
@@ -90,15 +110,15 @@
       <div class="copy">
         <p class="kicker">Quintas de Otinapa</p>
         <h2 id="visitar">Ven a conocer<br> el lugar.</h2>
-        <div class="actions"><a class="button" href="../">Explorar el visor de lotes</a><a class="secondary" href="./media/brochure-movil.pdf" target="_blank" rel="noopener">Abrir brochure PDF</a><a class="secondary" href="tel:+526184607181">Llamar a ventas</a></div>
-        <p class="fine"><a href="./media/brochure.pdf" target="_blank" rel="noopener">Brochure original en alta resolución</a></p>
+        <div class="actions"><button type="button" class="button" data-map>Explorar el visor de lotes</button><button type="button" class="secondary" data-brochure="1">Leer brochure</button></div>
+        <div class="contact"><span>Ventas</span><strong>618 460 71 81</strong><span>ventas@quintadeotinapa.com</span><button type="button" class="secondary" id="copy-contact">Copiar datos de contacto</button><span id="copy-status" role="status"></span></div>
       </div>
     </section>
   </main>
 
   <footer class="controls" aria-label="Controles del recorrido">
     <button id="prev" type="button">Anterior</button>
-    <div class="progress"><progress id="progress" max="6" value="1"></progress><span id="position" aria-live="polite">1 de 6</span></div>
+    <div class="progress"><progress id="progress" max="7" value="1"></progress><span id="position" aria-live="polite">1 de 7</span></div>
     <button id="next" type="button">Siguiente</button>
   </footer>
 
