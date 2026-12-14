@@ -16,6 +16,8 @@ h1,h2{font-family:var(--serif);font-weight:400;line-height:.98;letter-spacing:-.
 .split{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(22px,5vw,88px);background:radial-gradient(ellipse at top right,#354f36 0%,#15281e 58%,#101d16)}
 .architecture{background:radial-gradient(ellipse at 78% 20%,#4b4934,#20271b 55%,#141d17)}
 .visual{margin:0;min-width:0;border:1px solid #e7edd740;background:#101912;box-shadow:0 24px 68px #0006;border-radius:6px;overflow:hidden}.visual video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#142518}.visual figcaption{padding:9px 13px;color:var(--stone);font-size:.86rem}
+.model-window{overflow:hidden;aspect-ratio:16/10}.model-window img{display:block;width:100%;height:100%;object-fit:cover}.shown .model-window img{animation:model-drift 11s ease-in-out infinite alternate}.motion-paused .model-window img{animation-play-state:paused}
+@keyframes model-drift{from{transform:scale(1.015)}to{transform:scale(1.10) translate(-1%,1%)}}
 .labels{display:flex;gap:8px;flex-wrap:wrap}.labels span{border:1px solid var(--line);padding:6px 9px;font-size:.89rem}
 .map-slide{background:#172920}.compare{min-width:0;justify-self:center;width:min(100%,530px)}.comparison{position:relative;margin:auto;width:min(100%,44vh);--show:50%;box-shadow:0 14px 38px #0008;background:white}.comparison img{display:block;width:100%;height:auto}.comparison .overlay{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--show)) 0 0)}.divider{position:absolute;top:0;bottom:0;left:var(--show);width:2px;background:#546e40;box-shadow:0 0 5px white}
 .compare label{display:flex;margin-top:10px;justify-content:space-between;font-size:.88rem}.compare input{width:100%;accent-color:#c4d9ae}
