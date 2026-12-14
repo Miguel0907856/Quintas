@@ -21,6 +21,7 @@ header #gps{font-weight:650;white-space:nowrap;border-color:#d7ebdb;background:#
 #guidance{font-size:.88rem;margin:7px 0}
 #details{padding:10px 12px;background:#ecf4ed;border-radius:8px;margin:10px 0}#details h2{margin:0}#details p{margin:5px 0}#notice{font-size:.88rem;color:#774a11}#notice:empty{display:none}
 #list{display:grid;gap:5px}#list button{width:100%;display:flex;justify-content:space-between;gap:6px;text-align:left;font-size:.875rem}#more{margin-top:7px;width:100%}
+.explore-link{display:none}
 @media(max-width:700px){
   header{min-height:60px;padding:7px 10px;gap:8px}
   header #gps{font-size:.8rem;padding:7px 9px}
@@ -31,5 +32,6 @@ header #gps{font-weight:650;white-space:nowrap;border-color:#d7ebdb;background:#
   main{height:auto;display:flex;flex-direction:column-reverse}
   .map-stage{height:calc(100svh - 78px);min-height:250px}
   .attribution{font-size:.67rem;max-width:calc(100% - 12px)}
+  .explore-link{position:absolute;left:10px;bottom:24px;display:inline-block;padding:9px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:650}
   aside{overflow:visible;border-right:0;padding:18px 16px 24px}
 }

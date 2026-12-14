@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="./visor.css">
 <header><div class="brand"><img class="brand-logo" src="./logo-circular.png" alt=""><div><strong>Quintas de Otinapa</strong><span>Visor de lotes sin conexión</span></div></div><button id="gps">Mi ubicación</button></header>
 <main>
-  <aside aria-label="Inventario de lotes">
+  <aside id="explorar-lotes" aria-label="Inventario de lotes">
     <h1>Explorar lotes</h1>
     <p id="summary" role="status">Cargando cartografía…</p>
     <p id="offline-ready" hidden role="status"></p>
@@ -28,6 +28,7 @@
   <section class="map-stage" aria-label="Mapa del predio">
     <canvas id="map" tabindex="0" aria-label="Mapa interactivo. Usa las flechas para desplazar y más o menos para el zoom."></canvas>
     <div class="zoom"><button id="zoom-in" aria-label="Acercar">+</button><button id="zoom-out" aria-label="Alejar">−</button></div>
+    <a class="explore-link" href="#explorar-lotes">Explorar lotes</a>
     <small class="attribution">Mapa base © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · ODbL 1.0</small>
   </section>
 </main>

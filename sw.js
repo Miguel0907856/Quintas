@@ -1,4 +1,4 @@
-const CACHE = 'quintas-otinapa-offline-v7';
+const CACHE = 'quintas-otinapa-offline-v8';
 const FILES = ['./index.html', './visor.css', './visor.js', './mapa-base.js', './proyecto.js',
   './logo-circular.png', './audio-otinapa.js', './manifest.webmanifest',
   './icono-192.png', './icono-512.png'];
