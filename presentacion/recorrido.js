@@ -5,8 +5,7 @@ const nav = [...document.querySelectorAll('nav a')];
 const dialog = $('viewer');
 const ambient = $('ambient');
 let index = 0;
-let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let ambience = false;
+const paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let restoreFocus;
 ambient.volume = .28;
 $('progress').max = slides.length;
@@ -33,8 +32,6 @@ for (const button of experienceButtons) {
 
 function updateMotion() {
   document.body.classList.toggle('motion-paused', paused);
-  $('motion').textContent = paused ? 'Reanudar animación' : 'Pausar animación';
-  $('motion').setAttribute('aria-pressed', String(paused));
   slides.forEach((slide, i) => slide.querySelectorAll('.motion-video').forEach(video => {
     if (i === index && !paused && !dialog.open && !document.hidden) video.play().catch(() => {});
     else video.pause();
@@ -75,19 +72,16 @@ document.addEventListener('keydown', event => {
   if (event.key === 'ArrowRight') move(1);
   if (event.key === 'ArrowLeft') move(-1);
 });
-$('motion').onclick = () => { paused = !paused; updateMotion(); };
-
 function updateAmbience() {
-  if (ambience && !dialog.open && !document.hidden) {
-    ambient.play().catch(() => {
-      ambience = false;
-      updateAmbience();
+  if (!dialog.open && !document.hidden) {
+    ambient.play().catch(error => {
+      if (error.name === 'NotAllowedError') {
+        document.addEventListener('click', updateAmbience, {once: true});
+        document.addEventListener('keydown', updateAmbience, {once: true});
+      }
     });
   } else ambient.pause();
-  $('ambient-toggle').textContent = ambience ? 'Silenciar ambiente' : 'Activar ambiente';
-  $('ambient-toggle').setAttribute('aria-pressed', String(ambience));
 }
-$('ambient-toggle').onclick = () => { ambience = !ambience; updateAmbience(); };
 document.addEventListener('visibilitychange', () => { updateMotion(); updateAmbience(); });
 
 function openViewer(title, element) {
@@ -184,3 +178,4 @@ dialog.addEventListener('close', () => {
 });
 $('reveal').oninput = event => $('comparison').style.setProperty('--show', event.target.value + '%');
 fromHash();
+updateAmbience();
