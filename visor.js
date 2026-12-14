@@ -335,13 +335,12 @@ function updateGuidance() {
   }
 }
 function speak(feature) {
-  if (!window.audioOtinapa) return;
-  const p = feature.properties;
-  pendingAudio = lotName(p).split(' · ');
-  if (p.estado) pendingAudio.push(customerStatus(p.estado));
+  const id = feature.properties.id;
+  if (!window.audioOtinapa?.clips?.[id] || pendingAudio === id || activeId === id) return;
+  pendingAudio = id;
   playAnnouncement();
 }
-let playback, activeSound, pendingAudio;
+let playback, activeSound, pendingAudio, activeId, decodedBank, output;
 async function playAnnouncement() {
   if (!pendingAudio) return;
   const Context = window.AudioContext || window.webkitAudioContext;
@@ -349,33 +348,39 @@ async function playAnnouncement() {
   try {
     playback ||= new Context();
     if (playback.state !== 'running') await playback.resume();
-    const phrases = pendingAudio;
-    if (!phrases) return;
-    pendingAudio = null;
-    const {bank, sampleRate} = window.audioOtinapa;
-    const chunks = phrases.filter(phrase => bank[phrase]).map(phrase => atob(bank[phrase]));
-    if (!chunks.length) return;
-    const size = chunks.reduce((total, chunk) => total + chunk.length / 2, 0);
-    const signal = playback.createBuffer(1, size, sampleRate);
-    const samples = signal.getChannelData(0);
-    let write = 0;
-    for (const bytes of chunks) for (let i = 0; i < bytes.length; i += 2) {
-      const value = bytes.charCodeAt(i) | (bytes.charCodeAt(i + 1) << 8);
-      samples[write++] = (value >= 32768 ? value - 65536 : value) / 32768;
+    const id = pendingAudio;
+    if (!id) return;
+    const {banks, clips} = window.audioOtinapa;
+    const [bank, offset, duration] = clips[id];
+    if (decodedBank?.index !== bank) {
+      const bytes = Uint8Array.from(atob(banks[bank]), char => char.charCodeAt(0));
+      decodedBank = {index: bank, buffer: playback.decodeAudioData(bytes.buffer)};
     }
+    const signal = await decodedBank.buffer;
+    if (pendingAudio !== id) return;
+    pendingAudio = null;
     if (activeSound) activeSound.stop();
+    if (!output) {
+      output = playback.createGain();
+      output.connect(playback.destination);
+    }
+    output.gain.value = .9;
     const voice = playback.createBufferSource();
     voice.buffer = signal;
-    voice.connect(playback.destination);
-    voice.onended = () => { if (activeSound === voice) activeSound = null; };
+    voice.connect(output);
+    voice.onended = () => {
+      if (activeSound === voice) { activeSound = null; activeId = null; }
+    };
     activeSound = voice;
-    voice.start();
+    activeId = id;
+    voice.start(0, offset, duration);
   } catch {
     // A browser can defer audio until the next user interaction.
   }
 }
 document.addEventListener('pointerdown', playAnnouncement);
 document.addEventListener('keydown', playAnnouncement);
+let candidate = null, count = 0;
 function startGps() {
   if (!navigator.geolocation) {
     gpsError = 'El navegador no ofrece ubicación GPS.';
@@ -391,8 +396,12 @@ function startGps() {
       return gps[0] >= xmin && gps[0] <= xmax && gps[1] >= ymin && gps[1] <= ymax &&
         polygons(f).some(([outer, ...holes]) => inRing(gps, outer) && !holes.some(ring => inRing(gps, ring)));
     });
-    if (current && current !== lastAnnounced) speak(current);
-    lastAnnounced = current;
+    count = current === candidate ? count + 1 : 1;
+    candidate = current;
+    if (accuracy < 30 && count >= 2 && current !== lastAnnounced) {
+      if (current && !activeSound) speak(current);
+      if (!current || !activeSound) lastAnnounced = current;
+    }
     updateGuidance();
     schedule();
   }, error => {
@@ -408,11 +417,14 @@ $('query').oninput = filter;
 list();
 if (!roads.length) $('notice').textContent = 'Falta el archivo local del mapa regional.';
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  if (navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), {once: true});
+  }
   const badge = $('offline-ready');
   badge.hidden = false;
   badge.textContent = 'Guardando mapa y audio para usar sin conexión…';
   navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then(() => {
-    badge.textContent = 'Listo para usar sin conexión';
+    badge.textContent = 'Listo para usar sin conexión · voz actualizada';
   }).catch(() => {
     badge.textContent = 'No se pudo guardar la copia offline.';
   });

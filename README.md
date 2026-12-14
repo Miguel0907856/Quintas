@@ -37,7 +37,7 @@ conexión**. En Android, abre el menú de Chrome y elige **Instalar app** o
 conexión y, cuando aparezca el mismo aviso, puedes probarlo en modo avión.
 
 Las locuciones incluidas se generaron localmente con la voz neuronal
-[Piper es_MX ald medium](https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/es/es_MX/ald/medium).
+[Piper es_MX claude high](https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/es/es_MX/claude/high).
 
 ## Atribución del mapa base
 
