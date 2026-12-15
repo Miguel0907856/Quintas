@@ -2,6 +2,7 @@
 *{box-sizing:border-box}body{margin:0;min-height:100svh}button,a,input{font:inherit}a{color:inherit}button{cursor:pointer}button:disabled{opacity:.35;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .top,.controls{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px clamp(16px,4vw,64px);position:relative;z-index:2}
 .top{border-bottom:1px solid var(--line);min-height:72px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:650;font-size:.9rem;white-space:nowrap}
+#share-feedback{position:fixed;z-index:3;right:14px;top:68px;margin:0;padding:8px 12px;border:1px solid var(--line);border-radius:5px;background:#1e3729;color:white;max-width:calc(100% - 28px);overflow-wrap:anywhere}
 nav{display:flex;gap:clamp(9px,2vw,24px);overflow:auto;scrollbar-width:none}nav a{text-decoration:none;white-space:nowrap;color:var(--stone);font-size:.88rem;padding:8px 0}nav a[aria-current]{color:white;border-bottom:1px solid var(--green)}
 .top-actions,.actions{display:flex;gap:10px;flex-wrap:wrap}.top button,.controls button,.viewer-bar button{color:inherit;background:transparent;border:1px solid var(--line);border-radius:4px;padding:8px 12px;font-size:.85rem}
 .slide{position:relative;min-height:calc(100svh - 140px);display:none;overflow:hidden;isolation:isolate;align-items:center;padding:clamp(28px,6vw,95px)}
@@ -41,3 +42,18 @@ dialog{width:min(1100px,96vw);max-width:96vw;max-height:94svh;background:#122119
 @media(max-width:950px){.top{flex-wrap:wrap;gap:10px}.top nav{order:3;width:100%}.slide{min-height:calc(100svh - 172px)}}
 @media(max-width:680px){.top{padding:9px 12px}.brand{font-size:.8rem}.brand img{width:35px;height:35px}.top-actions{gap:4px}.top button{font-size:.73rem;padding:5px}.slide{padding:32px 18px}.split{grid-template-columns:1fr;gap:23px}.visual video{aspect-ratio:16/9}.cards{grid-template-columns:repeat(2,1fr)}.controls{gap:8px;padding:10px 13px}.hero .veil{background:linear-gradient(90deg,#101a13c9,#101a1340),linear-gradient(0deg,#111b13be,transparent)}.comparison{width:min(85%,310px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
+
+/* Open House slides */
+nav { min-width: 0; }
+.editorial-image { overflow: hidden; background: #111e17; }
+.editorial-image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
+.editorial.plano { background: radial-gradient(ellipse at 80% 20%, #35453c, #17251d 66%); }
+.editorial.plano .editorial-image img { height: min(55svh, 580px); }
+.editorial.ocaso, .editorial.madera { background: radial-gradient(ellipse at 75% 15%, #574332, #2c2a1b 55%, #151f17); }
+.editorial.agua { background: radial-gradient(ellipse at 82% 12%, #2d4f50, #192a29 64%, #111e17); }
+.editorial:not(.plano).shown .editorial-image img { animation: photo-focus .8s ease-out both; }
+@keyframes photo-focus {
+  from { transform: scale(1.07); filter: brightness(.8); }
+  to { transform: scale(1); filter: brightness(1); }
+}
+.motion-paused .editorial.shown .editorial-image img { animation: none; }
