@@ -1,10 +1,11 @@
-const CACHE = 'quintas-otinapa-offline-v9';
+const CACHE = 'quintas-otinapa-offline-v10';
 const FILES = ['./index.html', './visor.css', './visor.js', './mapa-base.js', './proyecto.js',
-  './logo-circular.png', './audio-otinapa.js', './manifest.webmanifest',
+  './logo-circular.png', './audio-otinapa.js', './audio-alternos.js', './estados-config.js', './manifest.webmanifest',
   './icono-192.png', './icono-512.png'];
 const assets = new Set(FILES.map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
+  const requests = FILES.map(path => new Request(path, {cache: 'reload'}));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(requests)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {

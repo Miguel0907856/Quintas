@@ -21,6 +21,8 @@
     <input id="query" type="search" placeholder="Ej. M-29 lote 4">
     <p id="notice" role="status"></p>
     <section id="details" hidden aria-live="polite"></section>
+    <div class="lot-actions"><button id="edit-status" type="button" hidden>Cambiar estado</button><button id="share-app" type="button">Compartir visor</button></div>
+    <p id="sync-status" role="status" hidden></p>
     <section id="field-tools">
       <h2>Visita al desarrollo</h2>
       <p id="accuracy" role="status">Buscando ubicación del teléfono…</p>
@@ -36,8 +38,22 @@
     <small class="attribution">Mapa base © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · ODbL 1.0</small>
   </section>
 </main>
+<dialog id="status-dialog" aria-labelledby="status-title">
+  <form id="status-form">
+    <h2 id="status-title">Cambiar estado del lote</h2>
+    <p id="status-lot"></p>
+    <label for="sales-status">Estado</label>
+    <select id="sales-status"><option value="sold">Vendido</option><option value="unsold">No vendido</option></select>
+    <label for="sales-pin">PIN de edición</label>
+    <input id="sales-pin" type="password" inputmode="numeric" autocomplete="off" minlength="6" maxlength="6" pattern="[0-9]{6}" required>
+    <p id="status-result" role="status"></p>
+    <div class="lot-actions"><button id="cancel-status" type="button">Cancelar</button><button id="save-status" type="submit">Guardar cambio</button></div>
+  </form>
+</dialog>
 <script src="./mapa-base.js" defer></script>
 <script src="./proyecto.js" defer></script>
 <script src="./audio-otinapa.js" defer></script>
+<script src="./audio-alternos.js" defer></script>
+<script src="./estados-config.js" defer></script>
 <script src="./visor.js" defer></script>
 </html>

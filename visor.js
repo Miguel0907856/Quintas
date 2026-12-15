@@ -6,7 +6,13 @@ const features = window.proyecto?.features || [];
 const {roads = [], places = []} = window.mapaBase || {};
 const lots = features.filter(f => f.properties.capa === 'lote');
 const uses = features.filter(f => f.properties.capa === 'uso');
-const colors = {'Vendido': '#fc6269', 'Sin verificar': '#739caf'};
+const colors = {'Vendido': '#fc6269', 'Sin verificar': '#739caf', 'No vendido': '#739caf'};
+const salesEndpoint = window.quintasSalesEndpoint;
+const salesCacheKey = 'quintas-estados-compartidos-v1';
+let sales = {};
+try { sales = JSON.parse(localStorage.getItem(salesCacheKey)) || {}; } catch {}
+const currentStatus = feature => sales[feature.properties.id] === 'sold' ? 'Vendido'
+  : sales[feature.properties.id] === 'unsold' ? 'No vendido' : feature.properties.estado;
 const useColors = {'Áreas verdes': '#61b171', 'Negocios hospitalarios': '#b27bc1',
   'Amenidades': '#dfaa53', 'Cuerpos de agua': '#64b5d9', 'Reservas': '#b4a277'};
 const ratio = Math.cos(24.1 * Math.PI / 180);
@@ -127,7 +133,7 @@ function draw() {
     const [px, py] = xy([x, y]);
     context.fillStyle = '#174f3e'; context.fillText('Quintas de Otinapa', px + 8, py);
   } else {
-    for (const f of shown) paintPolygon(f, colors[f.properties.estado] + 'b0', '#193742', .65);
+    for (const f of shown) paintPolygon(f, colors[currentStatus(f)] + 'b0', '#193742', .65);
     for (const f of uses) {
       paintPolygon(f, (useColors[f.properties.uso] || '#a89878') + 'b0', '#394940', .7);
     }
@@ -186,8 +192,9 @@ function drawParcelLabels() {
   context.textAlign = 'start';
 }
 const customerStatus = status => status === 'Sin verificar' ? 'Consultar disponibilidad' : status;
-function showFeature(feature, center = false) {
+function showFeature(feature, center = false, announce = true) {
   selected = feature;
+  $('edit-status').hidden = !salesEndpoint || feature?.properties.capa !== 'lote';
   const section = $('details');
   section.replaceChildren();
   section.hidden = !feature;
@@ -196,11 +203,11 @@ function showFeature(feature, center = false) {
     const head = document.createElement('h2');
     head.textContent = lotName(p);
     const info = document.createElement('p');
-    info.textContent = [customerStatus(p.estado), number.format(p.area_m2) + ' m²',
+    info.textContent = [customerStatus(currentStatus(feature)), number.format(p.area_m2) + ' m²',
       p.estilo_civil === 'LOTES COMERCIALES' ? 'Lote comercial' : ''].filter(Boolean).join(' · ');
     section.append(head, info);
     if (center) fit(lotBounds.get(feature));
-    speak(feature);
+    if (announce) speak(feature);
   }
   updateGuidance();
   schedule();
@@ -214,9 +221,11 @@ function filter() {
   schedule();
 }
 function list() {
-  const sold = shown.filter(f => f.properties.estado === 'Vendido').length;
+  const sold = shown.filter(f => currentStatus(f) === 'Vendido').length;
+  const unsold = shown.filter(f => currentStatus(f) === 'No vendido').length;
   $('summary').textContent = lots.length
-    ? shown.length + ' lotes · ' + sold + ' vendidos · ' + (shown.length - sold) + ' por consultar'
+    ? [shown.length + ' lotes', sold + ' vendidos', unsold ? unsold + ' no vendidos' : '',
+      (shown.length - sold - unsold) + ' por consultar'].filter(Boolean).join(' · ')
     : 'No se encontró el archivo local de parcelas.';
   const querying = Boolean($('query').value.trim());
   $('list').hidden = !querying;
@@ -224,7 +233,7 @@ function list() {
   $('list').replaceChildren(...(querying ? identified.slice(0, 40) : []).map(f => {
     const button = document.createElement('button');
     const name = document.createElement('span'), state = document.createElement('span');
-    name.textContent = lotName(f); state.textContent = customerStatus(f.properties.estado);
+    name.textContent = lotName(f); state.textContent = customerStatus(currentStatus(f));
     button.type = 'button'; button.append(name, state);
     button.addEventListener('click', () => showFeature(f, true));
     return button;
@@ -336,50 +345,75 @@ function updateGuidance() {
 }
 function speak(feature) {
   const id = feature.properties.id;
-  if (!window.audioOtinapa?.clips?.[id] || pendingAudio === id || activeId === id) return;
-  pendingAudio = id;
+  const lotStatus = currentStatus(feature);
+  const status = window.audioAlternos?.clips?.[id]
+    ? {'Vendido': 'sold', 'No vendido': 'unsold'}[lotStatus] || 'consult'
+    : null;
+  const key = id + ':' + (status || 'base');
+  if (!(status || window.audioOtinapa?.clips?.[id]) || pendingAudio?.key === key || activeId === key) return;
+  pendingAudio = {id, status, key};
   playAnnouncement();
 }
-let playback, activeSound, pendingAudio, activeId, decodedBank, output;
+let playback, activeSound, pendingAudio, activeId, scheduled = [], output;
+const decodedBanks = new Map();
+function decodeBank(version, index, banks) {
+  const key = version + ':' + index;
+  if (!decodedBanks.has(key)) {
+    const bytes = Uint8Array.from(atob(banks[index]), char => char.charCodeAt(0));
+    const pending = playback.decodeAudioData(bytes.buffer);
+    pending.catch(() => { if (decodedBanks.get(key) === pending) decodedBanks.delete(key); });
+    decodedBanks.set(key, pending);
+    if (decodedBanks.size > 4) decodedBanks.delete(decodedBanks.keys().next().value);
+  }
+  return decodedBanks.get(key);
+}
 async function playAnnouncement() {
-  if (!pendingAudio) return;
-  const Context = window.AudioContext || window.webkitAudioContext;
-  if (!Context) return;
+  const announcement = pendingAudio;
+  if (!announcement || playback?.state !== 'running') return;
   try {
-    playback ||= new Context();
-    if (playback.state !== 'running') await playback.resume();
-    const id = pendingAudio;
-    if (!id) return;
-    const {banks, clips} = window.audioOtinapa;
-    const [bank, offset, duration] = clips[id];
-    if (decodedBank?.index !== bank) {
-      const bytes = Uint8Array.from(atob(banks[bank]), char => char.charCodeAt(0));
-      decodedBank = {index: bank, buffer: playback.decodeAudioData(bytes.buffer)};
-    }
-    const signal = await decodedBank.buffer;
-    if (pendingAudio !== id) return;
+    const {id, status, key} = announcement;
+    const data = status ? window.audioAlternos : window.audioOtinapa;
+    const segments = status ? [data?.clips?.[id], data?.clips?.[status]] : [data?.clips?.[id]];
+    if (!data || segments.some(segment => !segment)) return;
+    const signals = await Promise.all(segments.map(([bank]) => decodeBank(status ? 'lots' : 'base', bank, data.banks)));
+    if (pendingAudio !== announcement) return;
     pendingAudio = null;
-    if (activeSound) activeSound.stop();
+    for (const voice of scheduled) voice.stop();
+    scheduled = [];
     if (!output) {
       output = playback.createGain();
       output.connect(playback.destination);
     }
     output.gain.value = .9;
-    const voice = playback.createBufferSource();
-    voice.buffer = signal;
-    voice.connect(output);
-    voice.onended = () => {
-      if (activeSound === voice) { activeSound = null; activeId = null; }
-    };
-    activeSound = voice;
-    activeId = id;
-    voice.start(0, offset, duration);
+    activeId = key;
+    let when = playback.currentTime + .03;
+    segments.forEach(([,offset,duration], i) => {
+      const voice = playback.createBufferSource();
+      voice.buffer = signals[i];
+      voice.connect(output);
+      voice.onended = () => {
+        scheduled = scheduled.filter(sound => sound !== voice);
+        if (activeSound === voice) { activeSound = null; activeId = null; }
+      };
+      scheduled.push(voice);
+      activeSound = voice;
+      voice.start(when, offset, duration);
+      when += duration + .14;
+    });
   } catch {
     // A browser can defer audio until the next user interaction.
   }
 }
-document.addEventListener('pointerdown', playAnnouncement);
-document.addEventListener('keydown', playAnnouncement);
+function unlockAudio() {
+  const Context = window.AudioContext || window.webkitAudioContext;
+  if (!Context) return;
+  playback ||= new Context();
+  if (playback.state === 'running') playAnnouncement();
+  else playback.resume().then(playAnnouncement).catch(() => {});
+}
+document.addEventListener('pointerup', unlockAudio);
+document.addEventListener('click', unlockAudio);
+document.addEventListener('keydown', unlockAudio);
 let candidate = null, count = 0;
 function startGps() {
   if (!navigator.geolocation) {
@@ -415,6 +449,103 @@ function startGps() {
 startGps();
 $('query').oninput = filter;
 list();
+const liveStatus = $('sync-status');
+const statusDialog = $('status-dialog');
+let editId, syncGeneration = 0, saving = false, refreshing = false;
+function applySales(next) {
+  const before = selected && currentStatus(selected);
+  sales = Object.fromEntries(Object.entries(next).filter(([,state]) => state === 'sold' || state === 'unsold'));
+  try { localStorage.setItem(salesCacheKey, JSON.stringify(sales)); } catch {}
+  list();
+  if (selected && currentStatus(selected) !== before) showFeature(selected, false, false);
+  schedule();
+}
+async function refreshSales() {
+  if (!salesEndpoint || refreshing || saving || document.hidden) return;
+  refreshing = true;
+  const generation = syncGeneration;
+  let message = 'Estados de venta sincronizados.';
+  try {
+    const response = await fetch(salesEndpoint, {cache:'no-store', signal:AbortSignal.timeout(9000)});
+    if (!response.ok) throw Error('Sin conexión con el registro');
+    const data = await response.json();
+    if (!data.states || Array.isArray(data.states) || typeof data.states !== 'object') throw Error('Registro inválido');
+    if (generation === syncGeneration) applySales(data.states);
+  } catch {
+    message = 'Consulta sin sincronizar. Los estados se actualizarán al volver a conectarte.';
+  } finally {
+    refreshing = false;
+    if (generation === syncGeneration) {
+      liveStatus.hidden = false;
+      liveStatus.textContent = message;
+    }
+  }
+}
+if (salesEndpoint) {
+  refreshSales();
+  window.addEventListener('online', refreshSales);
+  document.addEventListener('visibilitychange', refreshSales);
+  window.setInterval(refreshSales, 60_000);
+}
+$('share-app').onclick = async () => {
+  const url = 'https://miguel0907856.github.io/Quintas/';
+  try {
+    if (navigator.share) await navigator.share({title:'Quintas de Otinapa', url});
+    else {
+      await navigator.clipboard.writeText(url);
+      $('notice').textContent = 'Enlace copiado.';
+    }
+  } catch (error) {
+    if (error.name !== 'AbortError') $('notice').textContent = url;
+  }
+};
+$('edit-status').onclick = () => {
+  if (!salesEndpoint || saving || selected?.properties.capa !== 'lote') return;
+  editId = selected.properties.id;
+  $('status-lot').textContent = lotName(selected.properties);
+  $('sales-status').value = currentStatus(selected) === 'Vendido' ? 'sold' : 'unsold';
+  $('sales-pin').value = '';
+  $('status-result').textContent = '';
+  statusDialog.showModal();
+};
+$('cancel-status').onclick = () => { if (!saving) statusDialog.close(); };
+statusDialog.addEventListener('cancel', event => { if (saving) event.preventDefault(); });
+statusDialog.addEventListener('close', () => { $('sales-pin').value = ''; });
+$('status-form').onsubmit = async event => {
+  event.preventDefault();
+  if (!salesEndpoint || saving || !editId) return;
+  const pin = $('sales-pin').value;
+  const state = $('sales-status').value;
+  $('sales-pin').value = '';
+  if (!/^\d{6}$/.test(pin)) return;
+  saving = true;
+  syncGeneration++;
+  $('save-status').disabled = true;
+  $('status-result').textContent = 'Guardando cambio…';
+  try {
+    const response = await fetch(salesEndpoint, {
+      method:'PUT', headers:{'Content-Type':'application/json', Authorization:'Bearer '+pin},
+      body:JSON.stringify({id:editId,state}), signal:AbortSignal.timeout(12000),
+    });
+    if (!response.ok) {
+      const error = await response.json().catch(() => null);
+      throw Error(error?.error || 'No se pudo guardar el cambio.');
+    }
+    const confirmed = await response.json();
+    if (confirmed.id !== editId || confirmed.state !== state) throw Error('El registro no confirmó el cambio.');
+    applySales({...sales,[confirmed.id]:confirmed.state});
+    statusDialog.close();
+    liveStatus.hidden = false;
+    liveStatus.textContent = 'Estado guardado y disponible para todos.';
+    if (selected?.properties.id === confirmed.id) speak(selected);
+  } catch (error) {
+    $('status-result').textContent = error.name === 'TimeoutError' || error instanceof TypeError
+      ? 'No se pudo confirmar el cambio. Revisa la conexión y vuelve a consultar el estado.' : error.message;
+  } finally {
+    saving = false;
+    $('save-status').disabled = false;
+  }
+};
 requestAnimationFrame(() => requestAnimationFrame(() => $('startup')?.remove()));
 if (!roads.length) $('notice').textContent = 'Falta el archivo local del mapa regional.';
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {

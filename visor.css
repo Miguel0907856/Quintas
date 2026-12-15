@@ -23,6 +23,16 @@ header #gps{font-weight:650;white-space:nowrap;border-color:#d7ebdb;background:#
 #details{padding:10px 12px;background:#ecf4ed;border-radius:8px;margin:10px 0}#details h2{margin:0}#details p{margin:5px 0}#notice{font-size:.88rem;color:#774a11}#notice:empty{display:none}
 #list{display:grid;gap:5px}#list button{width:100%;display:flex;justify-content:space-between;gap:6px;text-align:left;font-size:.875rem}#more{margin-top:7px;width:100%}
 .explore-link{display:none}
+.lot-actions{display:flex;gap:8px;flex-wrap:wrap}
+[hidden]{display:none!important}
+#sync-status{font-size:.85rem;color:#496654}
+#status-dialog{color:var(--ink);background:#fff;border:1px solid var(--border);border-radius:12px;width:min(92vw,390px);padding:20px;box-shadow:0 16px 55px #0005}
+#status-dialog::backdrop{background:#12282199}
+#status-dialog h2{margin:0;font-size:1.2rem}
+#status-dialog label{display:block;margin:10px 0 4px;font-weight:650}
+#status-dialog select,#status-dialog input{width:100%;padding:8px;border:1px solid var(--border);border-radius:8px}
+#status-result{color:#784b17;min-height:1.3em}
+#save-status{background:#122821;color:#fff}
 @media(max-width:700px){
   header{min-height:60px;padding:7px 10px;gap:8px}
   header #gps{font-size:.8rem;padding:7px 9px}
