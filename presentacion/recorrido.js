@@ -4,23 +4,6 @@ const slides = [...document.querySelectorAll('.slide')];
 const nav = [...document.querySelectorAll('nav a')];
 const dialog = $('viewer');
 const ambient = $('ambient');
-$('share-presentation').onclick = async () => {
-  const url = new URL('./', location.href).href;
-  const feedback = $('share-feedback');
-  try {
-    if (navigator.share) await navigator.share({title:'Quintas de Otinapa', url});
-    else {
-      await navigator.clipboard.writeText(url);
-      feedback.textContent = 'Enlace copiado.';
-      feedback.hidden = false;
-    }
-  } catch (error) {
-    if (error.name !== 'AbortError') {
-      feedback.textContent = url;
-      feedback.hidden = false;
-    }
-  }
-};
 let index = 0;
 const paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let restoreFocus;
@@ -65,13 +48,6 @@ function show(i, fromNavigation = false) {
     if (j === index) link.setAttribute('aria-current', 'step');
     else link.removeAttribute('aria-current');
   });
-  const currentLink = nav[index];
-  const scroller = currentLink.parentElement;
-  const currentRect = currentLink.getBoundingClientRect();
-  const scrollRect = scroller.getBoundingClientRect();
-  if (currentRect.left < scrollRect.left || currentRect.right > scrollRect.right) {
-    scroller.scrollLeft += currentRect.left - scrollRect.left - (scroller.clientWidth - currentRect.width) / 2;
-  }
   $('prev').disabled = index === 0;
   $('next').disabled = index === slides.length - 1;
   $('progress').value = index + 1;
