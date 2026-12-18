@@ -6,13 +6,16 @@ const features = window.proyecto?.features || [];
 const {roads = [], places = []} = window.mapaBase || {};
 const lots = features.filter(f => f.properties.capa === 'lote');
 const uses = features.filter(f => f.properties.capa === 'uso');
-const colors = {'Vendido': '#fc6269', 'Sin verificar': '#739caf', 'No vendido': '#739caf'};
+// Solo tres estatus. "Sin verificar" (nunca marcado) se trata como Disponible.
+const colors = {'Disponible': '#9fbfc5', 'Apartado': '#f2b134', 'Vendido': '#ea776f'};
+const saleStates = {sold: 'Vendido', reserved: 'Apartado', unsold: 'Disponible'};
+const stateOf = {'Vendido': 'sold', 'Apartado': 'reserved', 'Disponible': 'unsold'};
 const salesEndpoint = window.quintasSalesEndpoint;
 const salesCacheKey = 'quintas-estados-compartidos-v1';
 let sales = {};
 try { sales = JSON.parse(localStorage.getItem(salesCacheKey)) || {}; } catch {}
-const currentStatus = feature => sales[feature.properties.id] === 'sold' ? 'Vendido'
-  : sales[feature.properties.id] === 'unsold' ? 'No vendido' : feature.properties.estado;
+const currentStatus = feature => saleStates[sales[feature.properties.id]]
+  || (feature.properties.estado === 'Vendido' ? 'Vendido' : 'Disponible');
 const useColors = {'Áreas verdes': '#61b171', 'Negocios hospitalarios': '#b27bc1',
   'Amenidades': '#dfaa53', 'Cuerpos de agua': '#64b5d9', 'Reservas': '#b4a277'};
 const ratio = Math.cos(24.1 * Math.PI / 180);
@@ -191,7 +194,6 @@ function drawParcelLabels() {
   }
   context.textAlign = 'start';
 }
-const customerStatus = status => status === 'Sin verificar' ? 'Consultar disponibilidad' : status;
 function showFeature(feature, center = false, announce = true) {
   selected = feature;
   $('edit-status').hidden = !salesEndpoint || feature?.properties.capa !== 'lote';
@@ -203,7 +205,7 @@ function showFeature(feature, center = false, announce = true) {
     const head = document.createElement('h2');
     head.textContent = lotName(p);
     const info = document.createElement('p');
-    info.textContent = [customerStatus(currentStatus(feature)), number.format(p.area_m2) + ' m²',
+    info.textContent = [currentStatus(feature), number.format(p.area_m2) + ' m²',
       p.estilo_civil === 'LOTES COMERCIALES' ? 'Lote comercial' : ''].filter(Boolean).join(' · ');
     section.append(head, info);
     if (center) fit(lotBounds.get(feature));
@@ -221,11 +223,10 @@ function filter() {
   schedule();
 }
 function list() {
-  const sold = shown.filter(f => currentStatus(f) === 'Vendido').length;
-  const unsold = shown.filter(f => currentStatus(f) === 'No vendido').length;
+  const count = status => shown.filter(f => currentStatus(f) === status).length;
   $('summary').textContent = lots.length
-    ? [shown.length + ' lotes', sold + ' vendidos', unsold ? unsold + ' no vendidos' : '',
-      (shown.length - sold - unsold) + ' por consultar'].filter(Boolean).join(' · ')
+    ? [shown.length + ' lotes', count('Disponible') + ' disponibles', count('Apartado') + ' apartados',
+      count('Vendido') + ' vendidos'].join(' · ')
     : 'No se encontró el archivo local de parcelas.';
   const querying = Boolean($('query').value.trim());
   $('list').hidden = !querying;
@@ -233,7 +234,7 @@ function list() {
   $('list').replaceChildren(...(querying ? identified.slice(0, 40) : []).map(f => {
     const button = document.createElement('button');
     const name = document.createElement('span'), state = document.createElement('span');
-    name.textContent = lotName(f); state.textContent = customerStatus(currentStatus(f));
+    name.textContent = lotName(f.properties); state.textContent = currentStatus(f);
     button.type = 'button'; button.append(name, state);
     button.addEventListener('click', () => showFeature(f, true));
     return button;
@@ -347,7 +348,7 @@ function speak(feature) {
   const id = feature.properties.id;
   const lotStatus = currentStatus(feature);
   const status = window.audioAlternos?.clips?.[id]
-    ? {'Vendido': 'sold', 'No vendido': 'unsold'}[lotStatus] || 'consult'
+    ? {'Vendido': 'sold', 'Apartado': 'reserved'}[lotStatus] || 'available'
     : null;
   const key = id + ':' + (status || 'base');
   if (!(status || window.audioOtinapa?.clips?.[id]) || pendingAudio?.key === key || activeId === key) return;
@@ -454,7 +455,7 @@ const statusDialog = $('status-dialog');
 let editId, syncGeneration = 0, saving = false, refreshing = false;
 function applySales(next) {
   const before = selected && currentStatus(selected);
-  sales = Object.fromEntries(Object.entries(next).filter(([,state]) => state === 'sold' || state === 'unsold'));
+  sales = Object.fromEntries(Object.entries(next).filter(([,state]) => state in saleStates));
   try { localStorage.setItem(salesCacheKey, JSON.stringify(sales)); } catch {}
   list();
   if (selected && currentStatus(selected) !== before) showFeature(selected, false, false);
@@ -503,7 +504,7 @@ $('edit-status').onclick = () => {
   if (!salesEndpoint || saving || selected?.properties.capa !== 'lote') return;
   editId = selected.properties.id;
   $('status-lot').textContent = lotName(selected.properties);
-  $('sales-status').value = currentStatus(selected) === 'Vendido' ? 'sold' : 'unsold';
+  $('sales-status').value = stateOf[currentStatus(selected)];
   $('sales-pin').value = '';
   $('status-result').textContent = '';
   statusDialog.showModal();

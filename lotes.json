@@ -1,0 +1,5529 @@
+{
+ "version": "8d26bfae9105",
+ "generado": "2026-12-18T19:42:06.062Z",
+ "lotes": [
+  {
+   "LoteID": "CAD-A798",
+   "Manzana": 1,
+   "Lote": 1,
+   "Superficie": 2994.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A79A",
+   "Manzana": 1,
+   "Lote": 2,
+   "Superficie": 2698.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-186AF",
+   "Manzana": 1,
+   "Lote": 3,
+   "Superficie": 2887.58,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A79E",
+   "Manzana": 1,
+   "Lote": 4,
+   "Superficie": 1006.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7A0",
+   "Manzana": 1,
+   "Lote": 5,
+   "Superficie": 1132.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7A2",
+   "Manzana": 1,
+   "Lote": 6,
+   "Superficie": 1550.1,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7A4",
+   "Manzana": 1,
+   "Lote": 7,
+   "Superficie": 1577.67,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7A6",
+   "Manzana": 1,
+   "Lote": 8,
+   "Superficie": 1069.36,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A780",
+   "Manzana": 2,
+   "Lote": 1,
+   "Superficie": 1139.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A782",
+   "Manzana": 2,
+   "Lote": 2,
+   "Superficie": 1028.4,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A784",
+   "Manzana": 2,
+   "Lote": 3,
+   "Superficie": 1363.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A786",
+   "Manzana": 2,
+   "Lote": 4,
+   "Superficie": 1027.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A788",
+   "Manzana": 2,
+   "Lote": 5,
+   "Superficie": 1139.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A78A",
+   "Manzana": 2,
+   "Lote": 6,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A78C",
+   "Manzana": 2,
+   "Lote": 7,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A78E",
+   "Manzana": 2,
+   "Lote": 8,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A790",
+   "Manzana": 2,
+   "Lote": 9,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A792",
+   "Manzana": 2,
+   "Lote": 10,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A794",
+   "Manzana": 2,
+   "Lote": 11,
+   "Superficie": 1030.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7AA",
+   "Manzana": 3,
+   "Lote": 1,
+   "Superficie": 1922.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7AC",
+   "Manzana": 3,
+   "Lote": 2,
+   "Superficie": 1668.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7AE",
+   "Manzana": 3,
+   "Lote": 3,
+   "Superficie": 1470.74,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7B0",
+   "Manzana": 3,
+   "Lote": 4,
+   "Superficie": 1926.96,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A76A",
+   "Manzana": 4,
+   "Lote": 1,
+   "Superficie": 1467.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A76C",
+   "Manzana": 4,
+   "Lote": 2,
+   "Superficie": 1383.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A76E",
+   "Manzana": 4,
+   "Lote": 3,
+   "Superficie": 1799.39,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A770",
+   "Manzana": 4,
+   "Lote": 4,
+   "Superficie": 1500,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A772",
+   "Manzana": 4,
+   "Lote": 5,
+   "Superficie": 2804.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A774",
+   "Manzana": 4,
+   "Lote": 6,
+   "Superficie": 3187.21,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A776",
+   "Manzana": 4,
+   "Lote": 7,
+   "Superficie": 2036.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A778",
+   "Manzana": 4,
+   "Lote": 8,
+   "Superficie": 1034.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A77A",
+   "Manzana": 4,
+   "Lote": 9,
+   "Superficie": 2845.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A756",
+   "Manzana": 5,
+   "Lote": 1,
+   "Superficie": 2492.75,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A758",
+   "Manzana": 5,
+   "Lote": 2,
+   "Superficie": 2492.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A75A",
+   "Manzana": 5,
+   "Lote": 3,
+   "Superficie": 4985.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A75C",
+   "Manzana": 5,
+   "Lote": 4,
+   "Superficie": 4985.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A75E",
+   "Manzana": 5,
+   "Lote": 5,
+   "Superficie": 6199.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A760",
+   "Manzana": 5,
+   "Lote": 6,
+   "Superficie": 2659.55,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A762",
+   "Manzana": 5,
+   "Lote": 7,
+   "Superficie": 5443.54,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A764",
+   "Manzana": 5,
+   "Lote": 8,
+   "Superficie": 2452.75,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A766",
+   "Manzana": 5,
+   "Lote": 9,
+   "Superficie": 3157.3,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6C0",
+   "Manzana": 6,
+   "Lote": 1,
+   "Superficie": 3633.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6C2",
+   "Manzana": 6,
+   "Lote": 2,
+   "Superficie": 2637.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6C4",
+   "Manzana": 6,
+   "Lote": 3,
+   "Superficie": 2271.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6C6",
+   "Manzana": 6,
+   "Lote": 4,
+   "Superficie": 2780.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6C8",
+   "Manzana": 6,
+   "Lote": 5,
+   "Superficie": 2335.77,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6CA",
+   "Manzana": 6,
+   "Lote": 6,
+   "Superficie": 1459.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6CC",
+   "Manzana": 6,
+   "Lote": 7,
+   "Superficie": 1232.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6CE",
+   "Manzana": 6,
+   "Lote": 8,
+   "Superficie": 1095.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6D0",
+   "Manzana": 6,
+   "Lote": 9,
+   "Superficie": 1140.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6D2",
+   "Manzana": 6,
+   "Lote": 10,
+   "Superficie": 1485.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6A8",
+   "Manzana": 7,
+   "Lote": 1,
+   "Superficie": 1168.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6AA",
+   "Manzana": 7,
+   "Lote": 2,
+   "Superficie": 1075.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6AC",
+   "Manzana": 7,
+   "Lote": 3,
+   "Superficie": 1262.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6AE",
+   "Manzana": 7,
+   "Lote": 4,
+   "Superficie": 1735.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6B0",
+   "Manzana": 7,
+   "Lote": 5,
+   "Superficie": 1901.26,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6B2",
+   "Manzana": 7,
+   "Lote": 6,
+   "Superficie": 1381.24,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6B4",
+   "Manzana": 7,
+   "Lote": 7,
+   "Superficie": 1594.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6B6",
+   "Manzana": 7,
+   "Lote": 8,
+   "Superficie": 947.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6B8",
+   "Manzana": 7,
+   "Lote": 9,
+   "Superficie": 1541.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6BA",
+   "Manzana": 7,
+   "Lote": 10,
+   "Superficie": 2447.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6BC",
+   "Manzana": 7,
+   "Lote": 11,
+   "Superficie": 2865.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A696",
+   "Manzana": 8,
+   "Lote": 1,
+   "Superficie": 1367.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A698",
+   "Manzana": 8,
+   "Lote": 2,
+   "Superficie": 1291.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A69A",
+   "Manzana": 8,
+   "Lote": 3,
+   "Superficie": 1329.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A69C",
+   "Manzana": 8,
+   "Lote": 4,
+   "Superficie": 2294.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A69E",
+   "Manzana": 8,
+   "Lote": 5,
+   "Superficie": 2437.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6A0",
+   "Manzana": 8,
+   "Lote": 6,
+   "Superficie": 1503.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6A2",
+   "Manzana": 8,
+   "Lote": 7,
+   "Superficie": 1066.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A6A4",
+   "Manzana": 8,
+   "Lote": 8,
+   "Superficie": 2501.3,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A953",
+   "Manzana": 9,
+   "Lote": 1,
+   "Superficie": 1326.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A955",
+   "Manzana": 9,
+   "Lote": 2,
+   "Superficie": 1310.25,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A957",
+   "Manzana": 9,
+   "Lote": 3,
+   "Superficie": 1520.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A95B",
+   "Manzana": 10,
+   "Lote": 1,
+   "Superficie": 1489.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A95D",
+   "Manzana": 10,
+   "Lote": 2,
+   "Superficie": 1489.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A95F",
+   "Manzana": 10,
+   "Lote": 3,
+   "Superficie": 1489.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7B4",
+   "Manzana": 11,
+   "Lote": 1,
+   "Superficie": 1186.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7B6",
+   "Manzana": 11,
+   "Lote": 2,
+   "Superficie": 1504.68,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7B8",
+   "Manzana": 11,
+   "Lote": 3,
+   "Superficie": 1914.96,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7BA",
+   "Manzana": 11,
+   "Lote": 4,
+   "Superficie": 1914.96,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7BC",
+   "Manzana": 11,
+   "Lote": 5,
+   "Superficie": 1367.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1859F",
+   "Manzana": 11,
+   "Lote": 6,
+   "Superficie": 1063.25,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-18557",
+   "Manzana": 11,
+   "Lote": 7,
+   "Superficie": 3100.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7C4",
+   "Manzana": 11,
+   "Lote": 8,
+   "Superficie": 3019.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7C6",
+   "Manzana": 11,
+   "Lote": 9,
+   "Superficie": 2720.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A83A",
+   "Manzana": 12,
+   "Lote": 1,
+   "Superficie": 1999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A83C",
+   "Manzana": 12,
+   "Lote": 2,
+   "Superficie": 1129.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A83E",
+   "Manzana": 12,
+   "Lote": 3,
+   "Superficie": 1484.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A840",
+   "Manzana": 12,
+   "Lote": 4,
+   "Superficie": 1288.99,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A842",
+   "Manzana": 12,
+   "Lote": 5,
+   "Superficie": 1389.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A846",
+   "Manzana": 13,
+   "Lote": 1,
+   "Superficie": 1822.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A848",
+   "Manzana": 13,
+   "Lote": 2,
+   "Superficie": 1916.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A84A",
+   "Manzana": 13,
+   "Lote": 3,
+   "Superficie": 1483.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A84C",
+   "Manzana": 13,
+   "Lote": 4,
+   "Superficie": 1550.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-19091",
+   "Manzana": 14,
+   "Lote": 1,
+   "Superficie": 9999.99,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-19093",
+   "Manzana": 14,
+   "Lote": 2,
+   "Superficie": 10000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-19095",
+   "Manzana": 14,
+   "Lote": 3,
+   "Superficie": 10000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-19097",
+   "Manzana": 14,
+   "Lote": 4,
+   "Superficie": 10000.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-19099",
+   "Manzana": 14,
+   "Lote": 5,
+   "Superficie": 9999.99,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1909B",
+   "Manzana": 14,
+   "Lote": 6,
+   "Superficie": 10000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1909D",
+   "Manzana": 14,
+   "Lote": 7,
+   "Superficie": 10000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1909F",
+   "Manzana": 14,
+   "Lote": 8,
+   "Superficie": 1046.58,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-190A1",
+   "Manzana": 14,
+   "Lote": 9,
+   "Superficie": 1381.24,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-190A3",
+   "Manzana": 14,
+   "Lote": 10,
+   "Superficie": 1136.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A882",
+   "Manzana": 15,
+   "Lote": 1,
+   "Superficie": 4712.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A884",
+   "Manzana": 15,
+   "Lote": 2,
+   "Superficie": 2602.52,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A886",
+   "Manzana": 15,
+   "Lote": 3,
+   "Superficie": 2171.58,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A888",
+   "Manzana": 15,
+   "Lote": 4,
+   "Superficie": 2104.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A88A",
+   "Manzana": 15,
+   "Lote": 5,
+   "Superficie": 2150.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A88C",
+   "Manzana": 15,
+   "Lote": 6,
+   "Superficie": 2246.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A88E",
+   "Manzana": 15,
+   "Lote": 7,
+   "Superficie": 2400.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A890",
+   "Manzana": 15,
+   "Lote": 8,
+   "Superficie": 2429.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A892",
+   "Manzana": 15,
+   "Lote": 9,
+   "Superficie": 2323.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A894",
+   "Manzana": 15,
+   "Lote": 10,
+   "Superficie": 2202,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A896",
+   "Manzana": 15,
+   "Lote": 11,
+   "Superficie": 2209.26,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8B0",
+   "Manzana": 16,
+   "Lote": 1,
+   "Superficie": 1503.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8B2",
+   "Manzana": 16,
+   "Lote": 2,
+   "Superficie": 1503.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8B4",
+   "Manzana": 16,
+   "Lote": 3,
+   "Superficie": 1503.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8B6",
+   "Manzana": 16,
+   "Lote": 4,
+   "Superficie": 1503.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8BA",
+   "Manzana": 17,
+   "Lote": 1,
+   "Superficie": 2299.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8BC",
+   "Manzana": 17,
+   "Lote": 2,
+   "Superficie": 1497.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8BE",
+   "Manzana": 17,
+   "Lote": 3,
+   "Superficie": 1281.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8C0",
+   "Manzana": 17,
+   "Lote": 4,
+   "Superficie": 1596.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8C2",
+   "Manzana": 17,
+   "Lote": 5,
+   "Superficie": 2238.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8C4",
+   "Manzana": 17,
+   "Lote": 6,
+   "Superficie": 2068.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8C6",
+   "Manzana": 17,
+   "Lote": 7,
+   "Superficie": 2068.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8C8",
+   "Manzana": 17,
+   "Lote": 8,
+   "Superficie": 2068.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8CA",
+   "Manzana": 17,
+   "Lote": 9,
+   "Superficie": 2068.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8CC",
+   "Manzana": 17,
+   "Lote": 10,
+   "Superficie": 2068.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8D0",
+   "Manzana": 18,
+   "Lote": 1,
+   "Superficie": 2687.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8D2",
+   "Manzana": 18,
+   "Lote": 2,
+   "Superficie": 1948.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8D4",
+   "Manzana": 18,
+   "Lote": 3,
+   "Superficie": 2220.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8D6",
+   "Manzana": 18,
+   "Lote": 4,
+   "Superficie": 2349.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8D8",
+   "Manzana": 18,
+   "Lote": 5,
+   "Superficie": 2622.39,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8DA",
+   "Manzana": 18,
+   "Lote": 6,
+   "Superficie": 1883.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A89A",
+   "Manzana": 19,
+   "Lote": 1,
+   "Superficie": 2073.02,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A89C",
+   "Manzana": 19,
+   "Lote": 2,
+   "Superficie": 2370.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A89E",
+   "Manzana": 19,
+   "Lote": 3,
+   "Superficie": 2140.02,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8A0",
+   "Manzana": 19,
+   "Lote": 4,
+   "Superficie": 1602,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8A2",
+   "Manzana": 19,
+   "Lote": 5,
+   "Superficie": 2422.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8A4",
+   "Manzana": 19,
+   "Lote": 6,
+   "Superficie": 2422.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8A6",
+   "Manzana": 19,
+   "Lote": 7,
+   "Superficie": 2348.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8A8",
+   "Manzana": 19,
+   "Lote": 8,
+   "Superficie": 2348.14,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A8AA",
+   "Manzana": 19,
+   "Lote": 9,
+   "Superficie": 2348.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A868",
+   "Manzana": 20,
+   "Lote": 1,
+   "Superficie": 1718.46,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A86A",
+   "Manzana": 20,
+   "Lote": 2,
+   "Superficie": 1468.68,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A86C",
+   "Manzana": 20,
+   "Lote": 3,
+   "Superficie": 2067.55,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A86E",
+   "Manzana": 20,
+   "Lote": 4,
+   "Superficie": 1969.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A870",
+   "Manzana": 20,
+   "Lote": 5,
+   "Superficie": 1605.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A872",
+   "Manzana": 20,
+   "Lote": 6,
+   "Superficie": 1605.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A874",
+   "Manzana": 20,
+   "Lote": 7,
+   "Superficie": 1800.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A876",
+   "Manzana": 20,
+   "Lote": 8,
+   "Superficie": 1800.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A878",
+   "Manzana": 20,
+   "Lote": 9,
+   "Superficie": 2171.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A87A",
+   "Manzana": 20,
+   "Lote": 10,
+   "Superficie": 2171.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A87C",
+   "Manzana": 20,
+   "Lote": 11,
+   "Superficie": 1416.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A87E",
+   "Manzana": 20,
+   "Lote": 12,
+   "Superficie": 1416.42,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DA35",
+   "Manzana": 20,
+   "Lote": 13,
+   "Superficie": 1845.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-D8F2",
+   "Manzana": 21,
+   "Lote": 1,
+   "Superficie": 9172.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A658",
+   "Manzana": 22,
+   "Lote": 1,
+   "Superficie": 1544.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A65A",
+   "Manzana": 22,
+   "Lote": 2,
+   "Superficie": 1779.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A65C",
+   "Manzana": 22,
+   "Lote": 3,
+   "Superficie": 1778.74,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A65E",
+   "Manzana": 22,
+   "Lote": 4,
+   "Superficie": 1786.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A660",
+   "Manzana": 22,
+   "Lote": 5,
+   "Superficie": 1781.56,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A662",
+   "Manzana": 22,
+   "Lote": 6,
+   "Superficie": 1779.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A664",
+   "Manzana": 22,
+   "Lote": 7,
+   "Superficie": 1803.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A666",
+   "Manzana": 22,
+   "Lote": 8,
+   "Superficie": 1836.22,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A668",
+   "Manzana": 22,
+   "Lote": 9,
+   "Superficie": 1868.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A66A",
+   "Manzana": 22,
+   "Lote": 10,
+   "Superficie": 1842.4,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A66C",
+   "Manzana": 22,
+   "Lote": 11,
+   "Superficie": 1796.96,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A66E",
+   "Manzana": 22,
+   "Lote": 12,
+   "Superficie": 1806.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A670",
+   "Manzana": 22,
+   "Lote": 13,
+   "Superficie": 1809.4,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A672",
+   "Manzana": 22,
+   "Lote": 14,
+   "Superficie": 1772.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A674",
+   "Manzana": 22,
+   "Lote": 15,
+   "Superficie": 2085.46,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A676",
+   "Manzana": 22,
+   "Lote": 16,
+   "Superficie": 1507.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A678",
+   "Manzana": 22,
+   "Lote": 17,
+   "Superficie": 1819.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A67A",
+   "Manzana": 22,
+   "Lote": 18,
+   "Superficie": 1783.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A67C",
+   "Manzana": 22,
+   "Lote": 19,
+   "Superficie": 1786.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A67E",
+   "Manzana": 22,
+   "Lote": 20,
+   "Superficie": 1795.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A680",
+   "Manzana": 22,
+   "Lote": 21,
+   "Superficie": 1750.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A682",
+   "Manzana": 22,
+   "Lote": 22,
+   "Superficie": 1723.66,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A684",
+   "Manzana": 22,
+   "Lote": 23,
+   "Superficie": 1756.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A686",
+   "Manzana": 22,
+   "Lote": 24,
+   "Superficie": 1788.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A688",
+   "Manzana": 22,
+   "Lote": 25,
+   "Superficie": 1812.75,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A68A",
+   "Manzana": 22,
+   "Lote": 26,
+   "Superficie": 1811.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A68C",
+   "Manzana": 22,
+   "Lote": 27,
+   "Superficie": 1806.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A68E",
+   "Manzana": 22,
+   "Lote": 28,
+   "Superficie": 1813.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A690",
+   "Manzana": 22,
+   "Lote": 29,
+   "Superficie": 1812.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A692",
+   "Manzana": 22,
+   "Lote": 30,
+   "Superficie": 2048.16,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A626",
+   "Manzana": 23,
+   "Lote": 1,
+   "Superficie": 3196.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A628",
+   "Manzana": 23,
+   "Lote": 2,
+   "Superficie": 2187.28,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A62A",
+   "Manzana": 23,
+   "Lote": 3,
+   "Superficie": 2210.7,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A62C",
+   "Manzana": 23,
+   "Lote": 4,
+   "Superficie": 2201.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A62E",
+   "Manzana": 23,
+   "Lote": 5,
+   "Superficie": 1599.95,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A630",
+   "Manzana": 23,
+   "Lote": 6,
+   "Superficie": 1599.95,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A632",
+   "Manzana": 23,
+   "Lote": 7,
+   "Superficie": 1380.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A634",
+   "Manzana": 23,
+   "Lote": 8,
+   "Superficie": 1397.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A636",
+   "Manzana": 23,
+   "Lote": 9,
+   "Superficie": 1430.46,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A638",
+   "Manzana": 23,
+   "Lote": 10,
+   "Superficie": 1484.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A63A",
+   "Manzana": 23,
+   "Lote": 11,
+   "Superficie": 1562.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A63C",
+   "Manzana": 23,
+   "Lote": 12,
+   "Superficie": 1605.07,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A63E",
+   "Manzana": 23,
+   "Lote": 13,
+   "Superficie": 1487.54,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A640",
+   "Manzana": 23,
+   "Lote": 14,
+   "Superficie": 2046.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A642",
+   "Manzana": 23,
+   "Lote": 15,
+   "Superficie": 1500,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A644",
+   "Manzana": 23,
+   "Lote": 16,
+   "Superficie": 1738.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A646",
+   "Manzana": 23,
+   "Lote": 17,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A648",
+   "Manzana": 23,
+   "Lote": 18,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A64A",
+   "Manzana": 23,
+   "Lote": 19,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A64C",
+   "Manzana": 23,
+   "Lote": 20,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A64E",
+   "Manzana": 23,
+   "Lote": 21,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A650",
+   "Manzana": 23,
+   "Lote": 22,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A652",
+   "Manzana": 23,
+   "Lote": 23,
+   "Superficie": 1384.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5BE",
+   "Manzana": 24,
+   "Lote": 1,
+   "Superficie": 2373.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5C0",
+   "Manzana": 24,
+   "Lote": 2,
+   "Superficie": 2050.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5C2",
+   "Manzana": 24,
+   "Lote": 3,
+   "Superficie": 3185.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5C4",
+   "Manzana": 24,
+   "Lote": 4,
+   "Superficie": 2021.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5C6",
+   "Manzana": 24,
+   "Lote": 5,
+   "Superficie": 2021.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5C8",
+   "Manzana": 24,
+   "Lote": 6,
+   "Superficie": 4070.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5CA",
+   "Manzana": 24,
+   "Lote": 7,
+   "Superficie": 1846.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5CC",
+   "Manzana": 24,
+   "Lote": 8,
+   "Superficie": 2262.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5CE",
+   "Manzana": 24,
+   "Lote": 9,
+   "Superficie": 1998.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5D0",
+   "Manzana": 24,
+   "Lote": 10,
+   "Superficie": 2171.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5D2",
+   "Manzana": 24,
+   "Lote": 11,
+   "Superficie": 2171.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5D4",
+   "Manzana": 24,
+   "Lote": 12,
+   "Superficie": 4299.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5D6",
+   "Manzana": 24,
+   "Lote": 13,
+   "Superficie": 3041.66,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5D8",
+   "Manzana": 24,
+   "Lote": 14,
+   "Superficie": 2572.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5DA",
+   "Manzana": 24,
+   "Lote": 15,
+   "Superficie": 2037.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5DC",
+   "Manzana": 24,
+   "Lote": 16,
+   "Superficie": 1741.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5DE",
+   "Manzana": 24,
+   "Lote": 17,
+   "Superficie": 1741.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5E0",
+   "Manzana": 24,
+   "Lote": 18,
+   "Superficie": 1741.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5E4",
+   "Manzana": 25,
+   "Lote": 1,
+   "Superficie": 1964.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5E6",
+   "Manzana": 25,
+   "Lote": 2,
+   "Superficie": 1328.26,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5E8",
+   "Manzana": 25,
+   "Lote": 3,
+   "Superficie": 1167.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5EA",
+   "Manzana": 25,
+   "Lote": 4,
+   "Superficie": 1831.77,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5EC",
+   "Manzana": 25,
+   "Lote": 5,
+   "Superficie": 1707.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5EE",
+   "Manzana": 25,
+   "Lote": 6,
+   "Superficie": 1492.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5F0",
+   "Manzana": 25,
+   "Lote": 7,
+   "Superficie": 2112,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5F2",
+   "Manzana": 25,
+   "Lote": 8,
+   "Superficie": 2146.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5F4",
+   "Manzana": 25,
+   "Lote": 9,
+   "Superficie": 2260.85,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5F6",
+   "Manzana": 25,
+   "Lote": 10,
+   "Superficie": 2251.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5F8",
+   "Manzana": 25,
+   "Lote": 11,
+   "Superficie": 2197.14,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5FA",
+   "Manzana": 25,
+   "Lote": 12,
+   "Superficie": 2029.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5FC",
+   "Manzana": 25,
+   "Lote": 13,
+   "Superficie": 1946.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5FE",
+   "Manzana": 25,
+   "Lote": 14,
+   "Superficie": 1804.71,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A600",
+   "Manzana": 25,
+   "Lote": 15,
+   "Superficie": 2001.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A602",
+   "Manzana": 25,
+   "Lote": 16,
+   "Superficie": 2001.66,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A604",
+   "Manzana": 25,
+   "Lote": 17,
+   "Superficie": 2001.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A60A",
+   "Manzana": 26,
+   "Lote": 1,
+   "Superficie": 6113.14,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A60C",
+   "Manzana": 26,
+   "Lote": 2,
+   "Superficie": 6000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A60E",
+   "Manzana": 26,
+   "Lote": 3,
+   "Superficie": 5999.99,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A610",
+   "Manzana": 26,
+   "Lote": 4,
+   "Superficie": 6000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A612",
+   "Manzana": 26,
+   "Lote": 5,
+   "Superficie": 1000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A614",
+   "Manzana": 26,
+   "Lote": 6,
+   "Superficie": 2012.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A616",
+   "Manzana": 26,
+   "Lote": 7,
+   "Superficie": 1324.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A618",
+   "Manzana": 26,
+   "Lote": 8,
+   "Superficie": 1698.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A61A",
+   "Manzana": 26,
+   "Lote": 9,
+   "Superficie": 6071.72,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A61C",
+   "Manzana": 26,
+   "Lote": 10,
+   "Superficie": 6070.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A61E",
+   "Manzana": 26,
+   "Lote": 11,
+   "Superficie": 6070.69,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A620",
+   "Manzana": 26,
+   "Lote": 12,
+   "Superficie": 9446.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D99",
+   "Manzana": 27,
+   "Lote": 1,
+   "Superficie": 2120,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D9B",
+   "Manzana": 27,
+   "Lote": 2,
+   "Superficie": 2219.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DA30",
+   "Manzana": 27,
+   "Lote": 3,
+   "Superficie": 1562.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D9F",
+   "Manzana": 27,
+   "Lote": 4,
+   "Superficie": 1562.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DA1",
+   "Manzana": 27,
+   "Lote": 5,
+   "Superficie": 1000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DA3",
+   "Manzana": 27,
+   "Lote": 6,
+   "Superficie": 1441.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DA5",
+   "Manzana": 27,
+   "Lote": 7,
+   "Superficie": 1441.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DA7",
+   "Manzana": 27,
+   "Lote": 8,
+   "Superficie": 1441.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DA9",
+   "Manzana": 27,
+   "Lote": 9,
+   "Superficie": 1441.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DAB",
+   "Manzana": 27,
+   "Lote": 10,
+   "Superficie": 1441.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DAD",
+   "Manzana": 27,
+   "Lote": 11,
+   "Superficie": 1441.58,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DAF",
+   "Manzana": 27,
+   "Lote": 12,
+   "Superficie": 1532.83,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DB1",
+   "Manzana": 27,
+   "Lote": 13,
+   "Superficie": 1500,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DB3",
+   "Manzana": 27,
+   "Lote": 14,
+   "Superficie": 1494.63,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DB5",
+   "Manzana": 27,
+   "Lote": 15,
+   "Superficie": 2386.56,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DB7",
+   "Manzana": 27,
+   "Lote": 16,
+   "Superficie": 2421.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DB9",
+   "Manzana": 27,
+   "Lote": 17,
+   "Superficie": 1041.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DBB",
+   "Manzana": 27,
+   "Lote": 18,
+   "Superficie": 1499.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D5C",
+   "Manzana": 28,
+   "Lote": 1,
+   "Superficie": 2030.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D5E",
+   "Manzana": 28,
+   "Lote": 2,
+   "Superficie": 2156.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D60",
+   "Manzana": 28,
+   "Lote": 3,
+   "Superficie": 2692.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D62",
+   "Manzana": 28,
+   "Lote": 4,
+   "Superficie": 2472.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D64",
+   "Manzana": 28,
+   "Lote": 5,
+   "Superficie": 2502.48,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D66",
+   "Manzana": 28,
+   "Lote": 6,
+   "Superficie": 2362.69,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D68",
+   "Manzana": 28,
+   "Lote": 7,
+   "Superficie": 3091.16,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D6A",
+   "Manzana": 28,
+   "Lote": 8,
+   "Superficie": 1627.91,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D6C",
+   "Manzana": 28,
+   "Lote": 9,
+   "Superficie": 1967.67,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D6E",
+   "Manzana": 28,
+   "Lote": 10,
+   "Superficie": 2155.26,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D12",
+   "Manzana": 29,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D14",
+   "Manzana": 29,
+   "Lote": 2,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D16",
+   "Manzana": 29,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D18",
+   "Manzana": 29,
+   "Lote": 4,
+   "Superficie": 2892.32,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D1A",
+   "Manzana": 29,
+   "Lote": 5,
+   "Superficie": 2115.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D1C",
+   "Manzana": 29,
+   "Lote": 6,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D1E",
+   "Manzana": 29,
+   "Lote": 7,
+   "Superficie": 2000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D20",
+   "Manzana": 29,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D22",
+   "Manzana": 29,
+   "Lote": 9,
+   "Superficie": 2000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D24",
+   "Manzana": 29,
+   "Lote": 10,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D26",
+   "Manzana": 29,
+   "Lote": 11,
+   "Superficie": 1647.77,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D28",
+   "Manzana": 29,
+   "Lote": 12,
+   "Superficie": 1647.96,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D85",
+   "Manzana": 30,
+   "Lote": 1,
+   "Superficie": 2695.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D87",
+   "Manzana": 30,
+   "Lote": 2,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D89",
+   "Manzana": 30,
+   "Lote": 3,
+   "Superficie": 2235.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9D8B",
+   "Manzana": 30,
+   "Lote": 4,
+   "Superficie": 2229.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D8D",
+   "Manzana": 30,
+   "Lote": 5,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D8F",
+   "Manzana": 30,
+   "Lote": 6,
+   "Superficie": 2242.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D91",
+   "Manzana": 30,
+   "Lote": 7,
+   "Superficie": 1982.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D93",
+   "Manzana": 30,
+   "Lote": 8,
+   "Superficie": 1982.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9D95",
+   "Manzana": 30,
+   "Lote": 9,
+   "Superficie": 1982.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DC1",
+   "Manzana": 31,
+   "Lote": 1,
+   "Superficie": 2232.09,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DC3",
+   "Manzana": 31,
+   "Lote": 2,
+   "Superficie": 2232.09,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DE1",
+   "Manzana": 32,
+   "Lote": 1,
+   "Superficie": 1176.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DE3",
+   "Manzana": 32,
+   "Lote": 2,
+   "Superficie": 2099.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DE5",
+   "Manzana": 32,
+   "Lote": 3,
+   "Superficie": 2099.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DE7",
+   "Manzana": 32,
+   "Lote": 4,
+   "Superficie": 2099.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DE9",
+   "Manzana": 32,
+   "Lote": 5,
+   "Superficie": 2099.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DEB",
+   "Manzana": 32,
+   "Lote": 6,
+   "Superficie": 2099.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DED",
+   "Manzana": 32,
+   "Lote": 7,
+   "Superficie": 2099.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DEF",
+   "Manzana": 32,
+   "Lote": 8,
+   "Superficie": 1683.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DF1",
+   "Manzana": 32,
+   "Lote": 9,
+   "Superficie": 2100.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DF3",
+   "Manzana": 32,
+   "Lote": 10,
+   "Superficie": 2100.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DF5",
+   "Manzana": 32,
+   "Lote": 11,
+   "Superficie": 2100.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DF7",
+   "Manzana": 32,
+   "Lote": 12,
+   "Superficie": 2100.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DC7",
+   "Manzana": 34,
+   "Lote": 1,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DC9",
+   "Manzana": 34,
+   "Lote": 2,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DCB",
+   "Manzana": 34,
+   "Lote": 3,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DCD",
+   "Manzana": 34,
+   "Lote": 4,
+   "Superficie": 2229.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DCF",
+   "Manzana": 34,
+   "Lote": 5,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DD1",
+   "Manzana": 34,
+   "Lote": 6,
+   "Superficie": 2242.08,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DD7",
+   "Manzana": 35,
+   "Lote": 1,
+   "Superficie": 2537.84,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DD9",
+   "Manzana": 35,
+   "Lote": 2,
+   "Superficie": 2537.84,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9DDB",
+   "Manzana": 35,
+   "Lote": 3,
+   "Superficie": 2264.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9DDD",
+   "Manzana": 35,
+   "Lote": 4,
+   "Superficie": 2264.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E45",
+   "Manzana": 36,
+   "Lote": 1,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E47",
+   "Manzana": 36,
+   "Lote": 2,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E49",
+   "Manzana": 36,
+   "Lote": 3,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E4B",
+   "Manzana": 36,
+   "Lote": 4,
+   "Superficie": 2229.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E4D",
+   "Manzana": 36,
+   "Lote": 5,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E4F",
+   "Manzana": 36,
+   "Lote": 6,
+   "Superficie": 2242.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E53",
+   "Manzana": 37,
+   "Lote": 1,
+   "Superficie": 1968.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E55",
+   "Manzana": 37,
+   "Lote": 2,
+   "Superficie": 2263.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E57",
+   "Manzana": 37,
+   "Lote": 3,
+   "Superficie": 1975.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E03",
+   "Manzana": 38,
+   "Lote": 1,
+   "Superficie": 1857.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E05",
+   "Manzana": 38,
+   "Lote": 2,
+   "Superficie": 2289.71,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E07",
+   "Manzana": 38,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E09",
+   "Manzana": 38,
+   "Lote": 4,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E0B",
+   "Manzana": 38,
+   "Lote": 5,
+   "Superficie": 1457.13,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E0D",
+   "Manzana": 38,
+   "Lote": 6,
+   "Superficie": 2007.16,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E0F",
+   "Manzana": 38,
+   "Lote": 7,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E11",
+   "Manzana": 38,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E1F",
+   "Manzana": 39,
+   "Lote": 1,
+   "Superficie": 1857.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E21",
+   "Manzana": 39,
+   "Lote": 2,
+   "Superficie": 2289.71,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E23",
+   "Manzana": 39,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E25",
+   "Manzana": 39,
+   "Lote": 4,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E27",
+   "Manzana": 39,
+   "Lote": 5,
+   "Superficie": 1564.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E29",
+   "Manzana": 39,
+   "Lote": 6,
+   "Superficie": 2006.6,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E2B",
+   "Manzana": 39,
+   "Lote": 7,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E2D",
+   "Manzana": 39,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E33",
+   "Manzana": 40,
+   "Lote": 1,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E35",
+   "Manzana": 40,
+   "Lote": 2,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E37",
+   "Manzana": 40,
+   "Lote": 3,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E39",
+   "Manzana": 40,
+   "Lote": 4,
+   "Superficie": 2229.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E3B",
+   "Manzana": 40,
+   "Lote": 5,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1A0AC",
+   "Manzana": 40,
+   "Lote": 6,
+   "Superficie": 2242.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E61",
+   "Manzana": 42,
+   "Lote": 1,
+   "Superficie": 1862.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E63",
+   "Manzana": 42,
+   "Lote": 2,
+   "Superficie": 2296.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E65",
+   "Manzana": 42,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E67",
+   "Manzana": 42,
+   "Lote": 4,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E69",
+   "Manzana": 42,
+   "Lote": 5,
+   "Superficie": 1557.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E6B",
+   "Manzana": 42,
+   "Lote": 6,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E6D",
+   "Manzana": 42,
+   "Lote": 7,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E6F",
+   "Manzana": 42,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E99",
+   "Manzana": 43,
+   "Lote": 1,
+   "Superficie": 1236,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9E9B",
+   "Manzana": 43,
+   "Lote": 2,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9E9D",
+   "Manzana": 43,
+   "Lote": 3,
+   "Superficie": 2235.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9E9F",
+   "Manzana": 43,
+   "Lote": 4,
+   "Superficie": 2235.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EA1",
+   "Manzana": 43,
+   "Lote": 5,
+   "Superficie": 1888.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EA3",
+   "Manzana": 43,
+   "Lote": 6,
+   "Superficie": 2235.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9EA5",
+   "Manzana": 43,
+   "Lote": 7,
+   "Superficie": 2242.08,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9ECE",
+   "Manzana": 44,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9ED0",
+   "Manzana": 44,
+   "Lote": 2,
+   "Superficie": 1538.52,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9ED2",
+   "Manzana": 44,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9ED4",
+   "Manzana": 44,
+   "Lote": 4,
+   "Superficie": 1547.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9ED6",
+   "Manzana": 44,
+   "Lote": 5,
+   "Superficie": 1961.84,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9ED8",
+   "Manzana": 44,
+   "Lote": 6,
+   "Superficie": 1547.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EDA",
+   "Manzana": 44,
+   "Lote": 7,
+   "Superficie": 1547.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EDE",
+   "Manzana": 44,
+   "Lote": 9,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9EDC",
+   "Manzana": 44,
+   "Lote": 15,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9E73",
+   "Manzana": 45,
+   "Lote": 1,
+   "Superficie": 2121.55,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E91",
+   "Manzana": 46,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9E93",
+   "Manzana": 46,
+   "Lote": 2,
+   "Superficie": 2006.13,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD6A",
+   "Manzana": 46,
+   "Lote": 3,
+   "Superficie": 2310.85,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EF6",
+   "Manzana": 47,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EF8",
+   "Manzana": 47,
+   "Lote": 2,
+   "Superficie": 2193.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EFA",
+   "Manzana": 47,
+   "Lote": 3,
+   "Superficie": 2193.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EFE",
+   "Manzana": 47,
+   "Lote": 4,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD67",
+   "Manzana": 47,
+   "Lote": 5,
+   "Superficie": 2166.55,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EE2",
+   "Manzana": 48,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EE4",
+   "Manzana": 48,
+   "Lote": 2,
+   "Superficie": 1319.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EE6",
+   "Manzana": 48,
+   "Lote": 3,
+   "Superficie": 1999.85,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EE8",
+   "Manzana": 48,
+   "Lote": 4,
+   "Superficie": 1999.85,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EEA",
+   "Manzana": 48,
+   "Lote": 5,
+   "Superficie": 2022.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EEC",
+   "Manzana": 48,
+   "Lote": 6,
+   "Superficie": 2022.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EEE",
+   "Manzana": 48,
+   "Lote": 7,
+   "Superficie": 2022.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EF0",
+   "Manzana": 48,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9EF2",
+   "Manzana": 48,
+   "Lote": 9,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F02",
+   "Manzana": 49,
+   "Lote": 1,
+   "Superficie": 2197.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F04",
+   "Manzana": 49,
+   "Lote": 2,
+   "Superficie": 2272.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F06",
+   "Manzana": 49,
+   "Lote": 3,
+   "Superficie": 2272.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F08",
+   "Manzana": 49,
+   "Lote": 4,
+   "Superficie": 2277.74,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F0A",
+   "Manzana": 49,
+   "Lote": 5,
+   "Superficie": 2197.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F0C",
+   "Manzana": 49,
+   "Lote": 6,
+   "Superficie": 2197.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F11",
+   "Manzana": 50,
+   "Lote": 1,
+   "Superficie": 1792.79,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F13",
+   "Manzana": 50,
+   "Lote": 2,
+   "Superficie": 2300,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F15",
+   "Manzana": 50,
+   "Lote": 3,
+   "Superficie": 1341.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F17",
+   "Manzana": 50,
+   "Lote": 4,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F19",
+   "Manzana": 50,
+   "Lote": 5,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-14371",
+   "Manzana": 50,
+   "Lote": 6,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F1D",
+   "Manzana": 50,
+   "Lote": 7,
+   "Superficie": 1765.59,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-162F9",
+   "Manzana": 50,
+   "Lote": 8,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F27",
+   "Manzana": 51,
+   "Lote": 1,
+   "Superficie": 2043.85,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F29",
+   "Manzana": 51,
+   "Lote": 2,
+   "Superficie": 1002.06,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F2B",
+   "Manzana": 51,
+   "Lote": 3,
+   "Superficie": 2292.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F2D",
+   "Manzana": 51,
+   "Lote": 4,
+   "Superficie": 1347.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F2F",
+   "Manzana": 51,
+   "Lote": 5,
+   "Superficie": 1347.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F31",
+   "Manzana": 51,
+   "Lote": 6,
+   "Superficie": 2317.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F33",
+   "Manzana": 51,
+   "Lote": 7,
+   "Superficie": 2317.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F37",
+   "Manzana": 52,
+   "Lote": 1,
+   "Superficie": 2475.21,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F39",
+   "Manzana": 52,
+   "Lote": 2,
+   "Superficie": 1660.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F3B",
+   "Manzana": 52,
+   "Lote": 3,
+   "Superficie": 1543.67,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F3D",
+   "Manzana": 52,
+   "Lote": 4,
+   "Superficie": 1564.48,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F3F",
+   "Manzana": 52,
+   "Lote": 5,
+   "Superficie": 2678.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F43",
+   "Manzana": 53,
+   "Lote": 1,
+   "Superficie": 2368.85,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F45",
+   "Manzana": 53,
+   "Lote": 2,
+   "Superficie": 1598.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F47",
+   "Manzana": 53,
+   "Lote": 3,
+   "Superficie": 1598.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F4D",
+   "Manzana": 54,
+   "Lote": 1,
+   "Superficie": 3260.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A52A",
+   "Manzana": 60,
+   "Lote": 1,
+   "Superficie": 6328.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A52C",
+   "Manzana": 60,
+   "Lote": 2,
+   "Superficie": 2091.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A52E",
+   "Manzana": 60,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A530",
+   "Manzana": 60,
+   "Lote": 4,
+   "Superficie": 1999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A532",
+   "Manzana": 60,
+   "Lote": 5,
+   "Superficie": 2000.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A534",
+   "Manzana": 60,
+   "Lote": 6,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A536",
+   "Manzana": 60,
+   "Lote": 7,
+   "Superficie": 1999.58,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A538",
+   "Manzana": 60,
+   "Lote": 8,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A53A",
+   "Manzana": 60,
+   "Lote": 9,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A53C",
+   "Manzana": 60,
+   "Lote": 10,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A53E",
+   "Manzana": 60,
+   "Lote": 11,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A540",
+   "Manzana": 60,
+   "Lote": 12,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A542",
+   "Manzana": 60,
+   "Lote": 13,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A544",
+   "Manzana": 60,
+   "Lote": 14,
+   "Superficie": 1441.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A546",
+   "Manzana": 60,
+   "Lote": 15,
+   "Superficie": 1086.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A548",
+   "Manzana": 60,
+   "Lote": 16,
+   "Superficie": 1065.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A54A",
+   "Manzana": 60,
+   "Lote": 17,
+   "Superficie": 1025.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A54C",
+   "Manzana": 60,
+   "Lote": 18,
+   "Superficie": 1223.21,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A54E",
+   "Manzana": 60,
+   "Lote": 19,
+   "Superficie": 1624.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A584",
+   "Manzana": 61,
+   "Lote": 1,
+   "Superficie": 2924.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A586",
+   "Manzana": 61,
+   "Lote": 2,
+   "Superficie": 1981.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A588",
+   "Manzana": 61,
+   "Lote": 3,
+   "Superficie": 1334.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A58A",
+   "Manzana": 61,
+   "Lote": 4,
+   "Superficie": 1707.07,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A58C",
+   "Manzana": 61,
+   "Lote": 5,
+   "Superficie": 1962.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A58E",
+   "Manzana": 61,
+   "Lote": 6,
+   "Superficie": 1750.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A592",
+   "Manzana": 61,
+   "Lote": 7,
+   "Superficie": 1739.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A594",
+   "Manzana": 61,
+   "Lote": 8,
+   "Superficie": 1793.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A596",
+   "Manzana": 61,
+   "Lote": 9,
+   "Superficie": 1269.95,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4F2",
+   "Manzana": 62,
+   "Lote": 1,
+   "Superficie": 2024.06,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4F4",
+   "Manzana": 62,
+   "Lote": 2,
+   "Superficie": 2024.06,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4F6",
+   "Manzana": 62,
+   "Lote": 3,
+   "Superficie": 2314.95,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4F8",
+   "Manzana": 62,
+   "Lote": 4,
+   "Superficie": 2310.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4FA",
+   "Manzana": 62,
+   "Lote": 5,
+   "Superficie": 3685.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4FC",
+   "Manzana": 62,
+   "Lote": 6,
+   "Superficie": 2897.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4FE",
+   "Manzana": 62,
+   "Lote": 7,
+   "Superficie": 3636.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A500",
+   "Manzana": 62,
+   "Lote": 8,
+   "Superficie": 3354.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4E0",
+   "Manzana": 63,
+   "Lote": 1,
+   "Superficie": 2070.69,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4E2",
+   "Manzana": 63,
+   "Lote": 2,
+   "Superficie": 2077.06,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4E4",
+   "Manzana": 63,
+   "Lote": 3,
+   "Superficie": 2061.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4E6",
+   "Manzana": 63,
+   "Lote": 4,
+   "Superficie": 2057.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4E8",
+   "Manzana": 63,
+   "Lote": 5,
+   "Superficie": 3676.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4EA",
+   "Manzana": 63,
+   "Lote": 6,
+   "Superficie": 2919.47,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4EC",
+   "Manzana": 63,
+   "Lote": 7,
+   "Superficie": 3602.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4EE",
+   "Manzana": 63,
+   "Lote": 8,
+   "Superficie": 3691.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4CE",
+   "Manzana": 64,
+   "Lote": 1,
+   "Superficie": 2075.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4D0",
+   "Manzana": 64,
+   "Lote": 2,
+   "Superficie": 2081.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4D2",
+   "Manzana": 64,
+   "Lote": 3,
+   "Superficie": 1870.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4D4",
+   "Manzana": 64,
+   "Lote": 4,
+   "Superficie": 1870,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4D6",
+   "Manzana": 64,
+   "Lote": 5,
+   "Superficie": 3852.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4D8",
+   "Manzana": 64,
+   "Lote": 6,
+   "Superficie": 2981.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4DA",
+   "Manzana": 64,
+   "Lote": 7,
+   "Superficie": 3445.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4DC",
+   "Manzana": 64,
+   "Lote": 8,
+   "Superficie": 3929.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4C4",
+   "Manzana": 65,
+   "Lote": 1,
+   "Superficie": 2180.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4C6",
+   "Manzana": 65,
+   "Lote": 2,
+   "Superficie": 2062.34,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4C8",
+   "Manzana": 65,
+   "Lote": 3,
+   "Superficie": 2196.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4B2",
+   "Manzana": 66,
+   "Lote": 1,
+   "Superficie": 1905.25,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4B4",
+   "Manzana": 66,
+   "Lote": 2,
+   "Superficie": 3052.41,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4B6",
+   "Manzana": 66,
+   "Lote": 3,
+   "Superficie": 2300.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4B8",
+   "Manzana": 66,
+   "Lote": 4,
+   "Superficie": 2300.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4BA",
+   "Manzana": 66,
+   "Lote": 5,
+   "Superficie": 2300.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4BC",
+   "Manzana": 66,
+   "Lote": 6,
+   "Superficie": 2300.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4A8",
+   "Manzana": 67,
+   "Lote": 1,
+   "Superficie": 2343.06,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4AA",
+   "Manzana": 67,
+   "Lote": 2,
+   "Superficie": 2474.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4AC",
+   "Manzana": 67,
+   "Lote": 3,
+   "Superficie": 2165.42,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4AE",
+   "Manzana": 67,
+   "Lote": 4,
+   "Superficie": 2389.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A48C",
+   "Manzana": 68,
+   "Lote": 1,
+   "Superficie": 1545.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A48E",
+   "Manzana": 68,
+   "Lote": 2,
+   "Superficie": 1570.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A490",
+   "Manzana": 68,
+   "Lote": 3,
+   "Superficie": 1570.5,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-1062C",
+   "Manzana": 68,
+   "Lote": 4,
+   "Superficie": 1570.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A494",
+   "Manzana": 68,
+   "Lote": 5,
+   "Superficie": 1498.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A496",
+   "Manzana": 68,
+   "Lote": 6,
+   "Superficie": 2155.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A478",
+   "Manzana": 69,
+   "Lote": 1,
+   "Superficie": 1899.91,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A47A",
+   "Manzana": 69,
+   "Lote": 2,
+   "Superficie": 1992.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A47C",
+   "Manzana": 69,
+   "Lote": 3,
+   "Superficie": 1925.6,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A47E",
+   "Manzana": 69,
+   "Lote": 4,
+   "Superficie": 1853.72,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A480",
+   "Manzana": 69,
+   "Lote": 5,
+   "Superficie": 1684.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A482",
+   "Manzana": 69,
+   "Lote": 6,
+   "Superficie": 1587.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A484",
+   "Manzana": 69,
+   "Lote": 7,
+   "Superficie": 1587.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A486",
+   "Manzana": 69,
+   "Lote": 8,
+   "Superficie": 1587.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A488",
+   "Manzana": 69,
+   "Lote": 9,
+   "Superficie": 1700.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A504",
+   "Manzana": 70,
+   "Lote": 1,
+   "Superficie": 1513.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A506",
+   "Manzana": 70,
+   "Lote": 2,
+   "Superficie": 1513.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A508",
+   "Manzana": 70,
+   "Lote": 3,
+   "Superficie": 1513.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A50A",
+   "Manzana": 70,
+   "Lote": 4,
+   "Superficie": 1513.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A50C",
+   "Manzana": 70,
+   "Lote": 5,
+   "Superficie": 2146.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A50E",
+   "Manzana": 70,
+   "Lote": 6,
+   "Superficie": 1865.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A510",
+   "Manzana": 70,
+   "Lote": 7,
+   "Superficie": 1865.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A512",
+   "Manzana": 70,
+   "Lote": 8,
+   "Superficie": 1865.32,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A514",
+   "Manzana": 70,
+   "Lote": 9,
+   "Superficie": 2593.45,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A552",
+   "Manzana": 71,
+   "Lote": 1,
+   "Superficie": 1399.46,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A554",
+   "Manzana": 71,
+   "Lote": 2,
+   "Superficie": 1336.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A556",
+   "Manzana": 71,
+   "Lote": 3,
+   "Superficie": 1431.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A558",
+   "Manzana": 71,
+   "Lote": 4,
+   "Superficie": 1586.57,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A55A",
+   "Manzana": 71,
+   "Lote": 5,
+   "Superficie": 1617.72,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A55C",
+   "Manzana": 71,
+   "Lote": 6,
+   "Superficie": 1768.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A55E",
+   "Manzana": 71,
+   "Lote": 7,
+   "Superficie": 1508.87,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A560",
+   "Manzana": 71,
+   "Lote": 8,
+   "Superficie": 1602.18,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A562",
+   "Manzana": 71,
+   "Lote": 9,
+   "Superficie": 1377.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A564",
+   "Manzana": 71,
+   "Lote": 10,
+   "Superficie": 1376.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A566",
+   "Manzana": 71,
+   "Lote": 11,
+   "Superficie": 1156.77,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A59A",
+   "Manzana": 72,
+   "Lote": 1,
+   "Superficie": 1682.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A59C",
+   "Manzana": 72,
+   "Lote": 2,
+   "Superficie": 1616.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A59E",
+   "Manzana": 72,
+   "Lote": 3,
+   "Superficie": 1898.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5A0",
+   "Manzana": 72,
+   "Lote": 4,
+   "Superficie": 1668.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5A2",
+   "Manzana": 72,
+   "Lote": 5,
+   "Superficie": 2234.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5A6",
+   "Manzana": 73,
+   "Lote": 1,
+   "Superficie": 2540.65,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5A8",
+   "Manzana": 73,
+   "Lote": 2,
+   "Superficie": 1793.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5AA",
+   "Manzana": 73,
+   "Lote": 3,
+   "Superficie": 1793.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5AC",
+   "Manzana": 73,
+   "Lote": 4,
+   "Superficie": 3021.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5AE",
+   "Manzana": 73,
+   "Lote": 5,
+   "Superficie": 2181.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5B0",
+   "Manzana": 73,
+   "Lote": 6,
+   "Superficie": 1842.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5B2",
+   "Manzana": 73,
+   "Lote": 7,
+   "Superficie": 2362.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5B4",
+   "Manzana": 73,
+   "Lote": 8,
+   "Superficie": 1636.13,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5B6",
+   "Manzana": 73,
+   "Lote": 9,
+   "Superficie": 1991,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5B8",
+   "Manzana": 73,
+   "Lote": 10,
+   "Superficie": 2120.7,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A5BA",
+   "Manzana": 73,
+   "Lote": 11,
+   "Superficie": 2376.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A56C",
+   "Manzana": 74,
+   "Lote": 1,
+   "Superficie": 1645.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A56E",
+   "Manzana": 74,
+   "Lote": 2,
+   "Superficie": 1594.34,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A570",
+   "Manzana": 74,
+   "Lote": 3,
+   "Superficie": 1531.18,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A572",
+   "Manzana": 74,
+   "Lote": 4,
+   "Superficie": 1855.6,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A574",
+   "Manzana": 74,
+   "Lote": 5,
+   "Superficie": 1289.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A578",
+   "Manzana": 74,
+   "Lote": 6,
+   "Superficie": 1401.67,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A57A",
+   "Manzana": 74,
+   "Lote": 7,
+   "Superficie": 1666.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A57C",
+   "Manzana": 74,
+   "Lote": 8,
+   "Superficie": 1551.55,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A57E",
+   "Manzana": 74,
+   "Lote": 9,
+   "Superficie": 1552.39,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A580",
+   "Manzana": 74,
+   "Lote": 10,
+   "Superficie": 1623.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A51A",
+   "Manzana": 75,
+   "Lote": 1,
+   "Superficie": 1082.53,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A51C",
+   "Manzana": 75,
+   "Lote": 2,
+   "Superficie": 1000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A51E",
+   "Manzana": 75,
+   "Lote": 3,
+   "Superficie": 1027.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A520",
+   "Manzana": 75,
+   "Lote": 4,
+   "Superficie": 1027.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A522",
+   "Manzana": 75,
+   "Lote": 5,
+   "Superficie": 1027.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A524",
+   "Manzana": 75,
+   "Lote": 6,
+   "Superficie": 1980.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A526",
+   "Manzana": 75,
+   "Lote": 7,
+   "Superficie": 2001.07,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A49A",
+   "Manzana": 76,
+   "Lote": 1,
+   "Superficie": 1500,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A49C",
+   "Manzana": 76,
+   "Lote": 2,
+   "Superficie": 1501.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A49E",
+   "Manzana": 76,
+   "Lote": 3,
+   "Superficie": 1498.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4A0",
+   "Manzana": 76,
+   "Lote": 4,
+   "Superficie": 1916.59,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4A2",
+   "Manzana": 76,
+   "Lote": 5,
+   "Superficie": 1272.52,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A4A4",
+   "Manzana": 76,
+   "Lote": 6,
+   "Superficie": 1270.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F5F",
+   "Manzana": 81,
+   "Lote": 1,
+   "Superficie": 1614.74,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F61",
+   "Manzana": 81,
+   "Lote": 2,
+   "Superficie": 1606.39,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-F72C",
+   "Manzana": 81,
+   "Lote": 3,
+   "Superficie": 1500,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-F72E",
+   "Manzana": 81,
+   "Lote": 4,
+   "Superficie": 1714.18,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F67",
+   "Manzana": 81,
+   "Lote": 5,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F69",
+   "Manzana": 81,
+   "Lote": 6,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F6B",
+   "Manzana": 81,
+   "Lote": 7,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F6D",
+   "Manzana": 81,
+   "Lote": 8,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F6F",
+   "Manzana": 81,
+   "Lote": 9,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F71",
+   "Manzana": 81,
+   "Lote": 10,
+   "Superficie": 1607.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F73",
+   "Manzana": 81,
+   "Lote": 11,
+   "Superficie": 1340.24,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F75",
+   "Manzana": 81,
+   "Lote": 12,
+   "Superficie": 1572.63,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F77",
+   "Manzana": 81,
+   "Lote": 13,
+   "Superficie": 1656.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F79",
+   "Manzana": 81,
+   "Lote": 14,
+   "Superficie": 4430.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A12A",
+   "Manzana": 82,
+   "Lote": 1,
+   "Superficie": 1598.87,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A12C",
+   "Manzana": 82,
+   "Lote": 2,
+   "Superficie": 1137.7,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A12E",
+   "Manzana": 82,
+   "Lote": 3,
+   "Superficie": 1998.89,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A130",
+   "Manzana": 82,
+   "Lote": 4,
+   "Superficie": 1999.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A132",
+   "Manzana": 82,
+   "Lote": 5,
+   "Superficie": 1966.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A134",
+   "Manzana": 82,
+   "Lote": 6,
+   "Superficie": 1999.62,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A136",
+   "Manzana": 82,
+   "Lote": 7,
+   "Superficie": 1999.95,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A138",
+   "Manzana": 82,
+   "Lote": 8,
+   "Superficie": 1999.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A13A",
+   "Manzana": 82,
+   "Lote": 9,
+   "Superficie": 1999.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A13C",
+   "Manzana": 82,
+   "Lote": 10,
+   "Superficie": 1999.72,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A13E",
+   "Manzana": 82,
+   "Lote": 11,
+   "Superficie": 1999.62,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A140",
+   "Manzana": 82,
+   "Lote": 12,
+   "Superficie": 1999.62,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A142",
+   "Manzana": 82,
+   "Lote": 13,
+   "Superficie": 2343.97,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F97",
+   "Manzana": 83,
+   "Lote": 1,
+   "Superficie": 1385.59,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F99",
+   "Manzana": 83,
+   "Lote": 2,
+   "Superficie": 1378.43,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F9B",
+   "Manzana": 83,
+   "Lote": 3,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F9D",
+   "Manzana": 83,
+   "Lote": 4,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F9F",
+   "Manzana": 83,
+   "Lote": 5,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FA1",
+   "Manzana": 83,
+   "Lote": 6,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FA3",
+   "Manzana": 83,
+   "Lote": 7,
+   "Superficie": 1441.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD56",
+   "Manzana": 83,
+   "Lote": 8,
+   "Superficie": 2234.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD58",
+   "Manzana": 83,
+   "Lote": 9,
+   "Superficie": 2000.16,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD5A",
+   "Manzana": 83,
+   "Lote": 10,
+   "Superficie": 1999.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD5C",
+   "Manzana": 83,
+   "Lote": 11,
+   "Superficie": 2000.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD5E",
+   "Manzana": 83,
+   "Lote": 12,
+   "Superficie": 1999.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD60",
+   "Manzana": 83,
+   "Lote": 13,
+   "Superficie": 1999.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD62",
+   "Manzana": 83,
+   "Lote": 14,
+   "Superficie": 2744.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FC1",
+   "Manzana": 83,
+   "Lote": 24,
+   "Superficie": 1317.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FC3",
+   "Manzana": 83,
+   "Lote": 25,
+   "Superficie": 1000.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FC5",
+   "Manzana": 83,
+   "Lote": 26,
+   "Superficie": 1000.35,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FC7",
+   "Manzana": 83,
+   "Lote": 27,
+   "Superficie": 1000.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9FC9",
+   "Manzana": 83,
+   "Lote": 28,
+   "Superficie": 1000.47,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A084",
+   "Manzana": 84,
+   "Lote": 1,
+   "Superficie": 2097.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A086",
+   "Manzana": 84,
+   "Lote": 6,
+   "Superficie": 1250.8,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A088",
+   "Manzana": 84,
+   "Lote": 9,
+   "Superficie": 1029.17,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A08A",
+   "Manzana": 84,
+   "Lote": 10,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A08C",
+   "Manzana": 84,
+   "Lote": 11,
+   "Superficie": 999.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A08E",
+   "Manzana": 84,
+   "Lote": 15,
+   "Superficie": 1163.66,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A090",
+   "Manzana": 84,
+   "Lote": 16,
+   "Superficie": 1168.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A092",
+   "Manzana": 84,
+   "Lote": 17,
+   "Superficie": 999.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A094",
+   "Manzana": 84,
+   "Lote": 18,
+   "Superficie": 999.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A096",
+   "Manzana": 84,
+   "Lote": 19,
+   "Superficie": 1000.09,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A098",
+   "Manzana": 84,
+   "Lote": 20,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A09A",
+   "Manzana": 84,
+   "Lote": 21,
+   "Superficie": 1000.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A09C",
+   "Manzana": 84,
+   "Lote": 22,
+   "Superficie": 1129.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A09E",
+   "Manzana": 84,
+   "Lote": 25,
+   "Superficie": 2625.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0A0",
+   "Manzana": 84,
+   "Lote": 27,
+   "Superficie": 1478.12,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0A2",
+   "Manzana": 84,
+   "Lote": 28,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0A8",
+   "Manzana": 85,
+   "Lote": 1,
+   "Superficie": 1430.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0AA",
+   "Manzana": 85,
+   "Lote": 2,
+   "Superficie": 1000.02,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0AC",
+   "Manzana": 85,
+   "Lote": 3,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0AE",
+   "Manzana": 85,
+   "Lote": 4,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0B0",
+   "Manzana": 85,
+   "Lote": 5,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0B2",
+   "Manzana": 85,
+   "Lote": 6,
+   "Superficie": 1271.21,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0B4",
+   "Manzana": 85,
+   "Lote": 8,
+   "Superficie": 1237.1,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0B6",
+   "Manzana": 85,
+   "Lote": 9,
+   "Superficie": 999.94,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0B8",
+   "Manzana": 85,
+   "Lote": 10,
+   "Superficie": 999.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0BA",
+   "Manzana": 85,
+   "Lote": 11,
+   "Superficie": 999.97,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0BC",
+   "Manzana": 85,
+   "Lote": 12,
+   "Superficie": 999.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0BE",
+   "Manzana": 85,
+   "Lote": 13,
+   "Superficie": 999.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0C0",
+   "Manzana": 85,
+   "Lote": 14,
+   "Superficie": 1174.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0C2",
+   "Manzana": 85,
+   "Lote": 15,
+   "Superficie": 1163.61,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0C4",
+   "Manzana": 85,
+   "Lote": 19,
+   "Superficie": 999.75,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0C6",
+   "Manzana": 85,
+   "Lote": 20,
+   "Superficie": 1000.2,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0C8",
+   "Manzana": 85,
+   "Lote": 21,
+   "Superficie": 1235.37,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0CA",
+   "Manzana": 85,
+   "Lote": 23,
+   "Superficie": 1273.9,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0CC",
+   "Manzana": 85,
+   "Lote": 24,
+   "Superficie": 1000.05,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0D2",
+   "Manzana": 86,
+   "Lote": 1,
+   "Superficie": 1493.4,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0D4",
+   "Manzana": 86,
+   "Lote": 2,
+   "Superficie": 1616.62,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A0D6",
+   "Manzana": 86,
+   "Lote": 3,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0D8",
+   "Manzana": 86,
+   "Lote": 4,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0DA",
+   "Manzana": 86,
+   "Lote": 5,
+   "Superficie": 1000.16,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0DC",
+   "Manzana": 86,
+   "Lote": 6,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0DE",
+   "Manzana": 86,
+   "Lote": 7,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0E0",
+   "Manzana": 86,
+   "Lote": 8,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0E2",
+   "Manzana": 86,
+   "Lote": 9,
+   "Superficie": 1000.15,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0E4",
+   "Manzana": 86,
+   "Lote": 10,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0E6",
+   "Manzana": 86,
+   "Lote": 11,
+   "Superficie": 1000.14,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0E8",
+   "Manzana": 86,
+   "Lote": 12,
+   "Superficie": 1000.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0EA",
+   "Manzana": 86,
+   "Lote": 13,
+   "Superficie": 999.99,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0EC",
+   "Manzana": 86,
+   "Lote": 14,
+   "Superficie": 1175.03,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0EE",
+   "Manzana": 86,
+   "Lote": 15,
+   "Superficie": 1168.69,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0F0",
+   "Manzana": 86,
+   "Lote": 16,
+   "Superficie": 999.66,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0F2",
+   "Manzana": 86,
+   "Lote": 17,
+   "Superficie": 999.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0F4",
+   "Manzana": 86,
+   "Lote": 18,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0F6",
+   "Manzana": 86,
+   "Lote": 19,
+   "Superficie": 999.81,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0F8",
+   "Manzana": 86,
+   "Lote": 20,
+   "Superficie": 1000.02,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0FA",
+   "Manzana": 86,
+   "Lote": 21,
+   "Superficie": 1000.08,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0FC",
+   "Manzana": 86,
+   "Lote": 22,
+   "Superficie": 1000.13,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A0FE",
+   "Manzana": 86,
+   "Lote": 23,
+   "Superficie": 1000.18,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A100",
+   "Manzana": 86,
+   "Lote": 24,
+   "Superficie": 1000.22,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A102",
+   "Manzana": 86,
+   "Lote": 25,
+   "Superficie": 1000.28,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A104",
+   "Manzana": 86,
+   "Lote": 26,
+   "Superficie": 1000.33,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F7F",
+   "Manzana": 87,
+   "Lote": 5,
+   "Superficie": 1594.54,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F81",
+   "Manzana": 87,
+   "Lote": 6,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F83",
+   "Manzana": 87,
+   "Lote": 7,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F85",
+   "Manzana": 87,
+   "Lote": 8,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F87",
+   "Manzana": 87,
+   "Lote": 9,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F89",
+   "Manzana": 87,
+   "Lote": 10,
+   "Superficie": 1009.27,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F8B",
+   "Manzana": 87,
+   "Lote": 12,
+   "Superficie": 999.97,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-9F8D",
+   "Manzana": 87,
+   "Lote": 13,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F8F",
+   "Manzana": 87,
+   "Lote": 14,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F91",
+   "Manzana": 87,
+   "Lote": 15,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-9F93",
+   "Manzana": 87,
+   "Lote": 16,
+   "Superficie": 1860.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A024",
+   "Manzana": 88,
+   "Lote": 1,
+   "Superficie": 1014.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A026",
+   "Manzana": 88,
+   "Lote": 2,
+   "Superficie": 1007.85,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A028",
+   "Manzana": 88,
+   "Lote": 3,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A02A",
+   "Manzana": 88,
+   "Lote": 4,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A02C",
+   "Manzana": 88,
+   "Lote": 7,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A02E",
+   "Manzana": 88,
+   "Lote": 8,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A030",
+   "Manzana": 88,
+   "Lote": 9,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A032",
+   "Manzana": 88,
+   "Lote": 10,
+   "Superficie": 1160.99,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A034",
+   "Manzana": 88,
+   "Lote": 11,
+   "Superficie": 1169.04,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A036",
+   "Manzana": 88,
+   "Lote": 12,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A038",
+   "Manzana": 88,
+   "Lote": 13,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A03A",
+   "Manzana": 88,
+   "Lote": 14,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A03C",
+   "Manzana": 88,
+   "Lote": 15,
+   "Superficie": 1011.51,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A03E",
+   "Manzana": 88,
+   "Lote": 17,
+   "Superficie": 1026.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A040",
+   "Manzana": 88,
+   "Lote": 18,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A057",
+   "Manzana": 89,
+   "Lote": 1,
+   "Superficie": 1003.11,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A059",
+   "Manzana": 89,
+   "Lote": 2,
+   "Superficie": 1008.31,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A05B",
+   "Manzana": 89,
+   "Lote": 3,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A05D",
+   "Manzana": 89,
+   "Lote": 4,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A05F",
+   "Manzana": 89,
+   "Lote": 5,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A061",
+   "Manzana": 89,
+   "Lote": 7,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A063",
+   "Manzana": 89,
+   "Lote": 8,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A065",
+   "Manzana": 89,
+   "Lote": 9,
+   "Superficie": 1175.12,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A067",
+   "Manzana": 89,
+   "Lote": 10,
+   "Superficie": 1169.04,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A069",
+   "Manzana": 89,
+   "Lote": 11,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A06B",
+   "Manzana": 89,
+   "Lote": 12,
+   "Superficie": 999.98,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A06D",
+   "Manzana": 89,
+   "Lote": 14,
+   "Superficie": 999.92,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A06F",
+   "Manzana": 89,
+   "Lote": 15,
+   "Superficie": 999.72,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A071",
+   "Manzana": 89,
+   "Lote": 16,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A108",
+   "Manzana": 90,
+   "Lote": 1,
+   "Superficie": 1015.12,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A10A",
+   "Manzana": 90,
+   "Lote": 2,
+   "Superficie": 1008.27,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A10C",
+   "Manzana": 90,
+   "Lote": 3,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A10E",
+   "Manzana": 90,
+   "Lote": 4,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A110",
+   "Manzana": 90,
+   "Lote": 5,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A112",
+   "Manzana": 90,
+   "Lote": 6,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A114",
+   "Manzana": 90,
+   "Lote": 7,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A116",
+   "Manzana": 90,
+   "Lote": 8,
+   "Superficie": 1514.6,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A118",
+   "Manzana": 90,
+   "Lote": 10,
+   "Superficie": 1218.96,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A11A",
+   "Manzana": 90,
+   "Lote": 11,
+   "Superficie": 1219.3,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A11C",
+   "Manzana": 90,
+   "Lote": 13,
+   "Superficie": 1514.6,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A11E",
+   "Manzana": 90,
+   "Lote": 14,
+   "Superficie": 999.98,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A120",
+   "Manzana": 90,
+   "Lote": 15,
+   "Superficie": 999.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A122",
+   "Manzana": 90,
+   "Lote": 16,
+   "Superficie": 999.82,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A124",
+   "Manzana": 90,
+   "Lote": 17,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A126",
+   "Manzana": 90,
+   "Lote": 18,
+   "Superficie": 999.82,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A148",
+   "Manzana": 91,
+   "Lote": 2,
+   "Superficie": 2023.43,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A14A",
+   "Manzana": 91,
+   "Lote": 3,
+   "Superficie": 1999.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A14C",
+   "Manzana": 91,
+   "Lote": 4,
+   "Superficie": 1999.64,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A14E",
+   "Manzana": 91,
+   "Lote": 5,
+   "Superficie": 1999.83,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A150",
+   "Manzana": 91,
+   "Lote": 6,
+   "Superficie": 1314.86,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A152",
+   "Manzana": 91,
+   "Lote": 7,
+   "Superficie": 1241.73,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A154",
+   "Manzana": 91,
+   "Lote": 8,
+   "Superficie": 1000.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A418",
+   "Manzana": 93,
+   "Lote": 1,
+   "Superficie": 2874.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A41A",
+   "Manzana": 93,
+   "Lote": 2,
+   "Superficie": 1915.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A41C",
+   "Manzana": 93,
+   "Lote": 3,
+   "Superficie": 1915.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A41E",
+   "Manzana": 93,
+   "Lote": 4,
+   "Superficie": 1915.78,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A420",
+   "Manzana": 93,
+   "Lote": 5,
+   "Superficie": 2867.67,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A424",
+   "Manzana": 93,
+   "Lote": 7,
+   "Superficie": 2343.34,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A426",
+   "Manzana": 93,
+   "Lote": 8,
+   "Superficie": 2532.04,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A428",
+   "Manzana": 93,
+   "Lote": 9,
+   "Superficie": 2239.92,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A43E",
+   "Manzana": 94,
+   "Lote": 1,
+   "Superficie": 2008.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A43C",
+   "Manzana": 94,
+   "Lote": 2,
+   "Superficie": 2008.88,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A437",
+   "Manzana": 94,
+   "Lote": 3,
+   "Superficie": 2343.48,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A43F",
+   "Manzana": 94,
+   "Lote": 14,
+   "Superficie": 2789.42,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A444",
+   "Manzana": 95,
+   "Lote": 1,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A446",
+   "Manzana": 95,
+   "Lote": 2,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A448",
+   "Manzana": 95,
+   "Lote": 3,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A44A",
+   "Manzana": 95,
+   "Lote": 4,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A44C",
+   "Manzana": 95,
+   "Lote": 5,
+   "Superficie": 2000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A44E",
+   "Manzana": 95,
+   "Lote": 6,
+   "Superficie": 1658.13,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A450",
+   "Manzana": 95,
+   "Lote": 7,
+   "Superficie": 1048.49,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A452",
+   "Manzana": 95,
+   "Lote": 8,
+   "Superficie": 2418.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A454",
+   "Manzana": 95,
+   "Lote": 9,
+   "Superficie": 2418.38,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A456",
+   "Manzana": 95,
+   "Lote": 10,
+   "Superficie": 2418.39,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A458",
+   "Manzana": 95,
+   "Lote": 11,
+   "Superficie": 1500,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7CC",
+   "Manzana": 96,
+   "Lote": 1,
+   "Superficie": 1244.74,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A7CE",
+   "Manzana": 96,
+   "Lote": 2,
+   "Superficie": 1000,
+   "Estatus": "Vendido"
+  },
+  {
+   "LoteID": "CAD-A7D0",
+   "Manzana": 96,
+   "Lote": 3,
+   "Superficie": 1798.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A836",
+   "Manzana": 96,
+   "Lote": 4,
+   "Superficie": 1798.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7D4",
+   "Manzana": 96,
+   "Lote": 5,
+   "Superficie": 1798.44,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7D6",
+   "Manzana": 96,
+   "Lote": 6,
+   "Superficie": 1471.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7D8",
+   "Manzana": 96,
+   "Lote": 7,
+   "Superficie": 1471.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7DA",
+   "Manzana": 96,
+   "Lote": 8,
+   "Superficie": 2149.29,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7DC",
+   "Manzana": 96,
+   "Lote": 9,
+   "Superficie": 2541.93,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7DE",
+   "Manzana": 96,
+   "Lote": 10,
+   "Superficie": 1752.01,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7E0",
+   "Manzana": 96,
+   "Lote": 11,
+   "Superficie": 1507.07,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A7E2",
+   "Manzana": 96,
+   "Lote": 12,
+   "Superficie": 1568.22,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A46E",
+   "Manzana": 97,
+   "Lote": 1,
+   "Superficie": 1950.68,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A470",
+   "Manzana": 97,
+   "Lote": 2,
+   "Superficie": 1963.18,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A472",
+   "Manzana": 97,
+   "Lote": 3,
+   "Superficie": 1821.23,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD70",
+   "Manzana": 97,
+   "Lote": 4,
+   "Superficie": 2077.69,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-DD6D",
+   "Manzana": 98,
+   "Lote": 1,
+   "Superficie": 1000,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A45E",
+   "Manzana": 98,
+   "Lote": 2,
+   "Superficie": 2232.79,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A460",
+   "Manzana": 98,
+   "Lote": 3,
+   "Superficie": 2222.19,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A462",
+   "Manzana": 98,
+   "Lote": 4,
+   "Superficie": 2189.43,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A464",
+   "Manzana": 98,
+   "Lote": 5,
+   "Superficie": 2044.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A466",
+   "Manzana": 98,
+   "Lote": 6,
+   "Superficie": 2044.76,
+   "Estatus": "Disponible"
+  },
+  {
+   "LoteID": "CAD-A468",
+   "Manzana": 98,
+   "Lote": 7,
+   "Superficie": 2044.76,
+   "Estatus": "Disponible"
+  }
+ ]
+}

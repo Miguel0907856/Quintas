@@ -29,7 +29,7 @@
       <p id="guidance" role="status">Selecciona un lote para ver su ubicación.</p>
     </section>
     <div id="list" aria-label="Resultados de búsqueda" hidden></div>
-    <div class="legend" aria-label="Leyenda"><span><i class="unknown"></i>Consultar disponibilidad</span><span><i class="sold"></i>Vendido</span><span><i class="green"></i>Área verde</span><span><i class="health"></i>Negocios hospitalarios</span><span><i class="amenity"></i>Amenidad</span><span><i class="water"></i>Agua</span><span><i class="reserve"></i>Reserva</span></div>
+    <div class="legend" aria-label="Leyenda"><span><i class="available"></i>Disponible</span><span><i class="reserved"></i>Apartado</span><span><i class="sold"></i>Vendido</span><span><i class="green"></i>Área verde</span><span><i class="health"></i>Negocios hospitalarios</span><span><i class="amenity"></i>Amenidad</span><span><i class="water"></i>Agua</span><span><i class="reserve"></i>Reserva</span></div>
   </aside>
   <section class="map-stage" aria-label="Mapa del predio">
     <canvas id="map" tabindex="0" aria-label="Mapa interactivo. Usa las flechas para desplazar y más o menos para el zoom."></canvas>
@@ -43,7 +43,7 @@
     <h2 id="status-title">Cambiar estado del lote</h2>
     <p id="status-lot"></p>
     <label for="sales-status">Estado</label>
-    <select id="sales-status"><option value="sold">Vendido</option><option value="unsold">No vendido</option></select>
+    <select id="sales-status"><option value="unsold">Disponible</option><option value="reserved">Apartado</option><option value="sold">Vendido</option></select>
     <label for="sales-pin">PIN de edición</label>
     <input id="sales-pin" type="password" inputmode="numeric" autocomplete="off" minlength="6" maxlength="6" pattern="[0-9]{6}" required>
     <p id="status-result" role="status"></p>

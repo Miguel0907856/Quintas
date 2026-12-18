@@ -10,7 +10,7 @@ h1{font-size:1.5rem;line-height:1.15;margin:0}h2{font-size:1rem;margin:16px 0 6p
 fieldset{margin:14px 0 10px;border:1px solid var(--border);border-radius:8px;padding:8px 12px}legend{font-size:.875rem;font-weight:650}fieldset label{display:block}
 .map-stage{position:relative;min-height:0;background:#e7ece0}#map{display:block;width:100%;height:100%;touch-action:none;cursor:grab}#map:active{cursor:grabbing}.zoom{position:absolute;top:12px;right:12px;display:grid;gap:4px}.zoom button{font-size:1.25rem;line-height:1;min-width:40px}.attribution{position:absolute;bottom:4px;right:6px;background:#ffffffe8;padding:0 4px;color:#314235}
 .legend{margin-top:16px;padding:10px 0;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.85rem}.legend span{display:flex;align-items:center;gap:5px}.legend i{width:10px;height:10px;border:1px solid #0005;border-radius:2px}
-.unknown{background:#739caf}.sold{background:#fc6269}.green{background:#61b171}.health{background:#b27bc1}.amenity{background:#dfaa53}.water{background:#64b5d9}.reserve{background:#b4a277}
+.available{background:#9fbfc5}.reserved{background:#f2b134}.sold{background:#ea776f}.green{background:#61b171}.health{background:#b27bc1}.amenity{background:#dfaa53}.water{background:#64b5d9}.reserve{background:#b4a277}
 #field-tools{border-block:1px solid var(--border);padding:0 0 8px;margin:10px 0}
 #field-tools label{display:block;margin:8px 0 4px;font-size:.875rem;font-weight:650}
 #field-tools select{max-width:100%;display:block;margin-bottom:7px}
