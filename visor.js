@@ -140,7 +140,8 @@ function draw() {
     for (const f of uses) {
       paintPolygon(f, (useColors[f.properties.uso] || '#a89878') + 'b0', '#394940', .7);
     }
-    if (selected) paintPolygon(selected, '#ffda5180', '#132e21', 2);
+    // Seleccion: solo borde grueso oscuro, sin relleno (no confundir con el ambar de Apartado)
+    if (selected) paintPolygon(selected, 'transparent', '#0b1f16', 4);
     drawParcelLabels();
   }
   const destination = selected?.properties.destino;
