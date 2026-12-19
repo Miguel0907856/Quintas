@@ -1,6 +1,6 @@
 'use strict';
 // Modo presentación: un solo lienzo ("mundo") y una cámara (translate + scale) que viaja entre pasos.
-// Datos: ./datos/estudios.json y ./media/arquitectura/arquitectura.json.
+// Contenido y textos: los mismos de index.html; datos de ./datos/estudios.json y ./media/arquitectura/arquitectura.json.
 (() => {
   const $ = id => document.getElementById(id);
   const view = $('pz-view'), world = $('pz-world');
@@ -16,9 +16,11 @@
     return n;
   };
   const ARQ = './media/arquitectura/';
+  const VISOR = '../index.html?modo=asesor';
+  const INTERACTIVE = 'a,button,input,label,select,textarea,.pz-ui-zone';
   let estudios = [], modelos = [], steps = [], cur = 0, overview = false, portrait = null, bounds = [0, 0, 1, 1], countRaf;
 
-  // ---------- Climograma (mismo diseño que el capítulo territorial)
+  // ---------- Climograma
   function climograma(c) {
     const W = 640, H = 420, L = 46, R = 46, T = 24, B = 40, iw = W - L - R, ih = H - T - B, bw = iw / 12;
     const x = i => L + bw * i + bw / 2, yr = v => T + ih - v / 180 * ih, yt = v => T + ih - (v + 5) / 35 * ih;
@@ -41,7 +43,7 @@
     return s;
   }
 
-  // ---------- Construcción del lienzo
+  // ---------- Utilidades del lienzo
   const place = (n, x, y, w, h) => { Object.assign(n.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'}); return [x, y, w, h]; };
   const lazyImg = (parent, full, thumb, alt = '') => {
     const i = el('img', {alt, decoding: 'async'}, parent);
@@ -50,114 +52,289 @@
     return i;
   };
   const load = (img, full = true) => {
+    if (img.tagName === 'VIDEO') { if (!img.poster && img.dataset.poster) img.poster = img.dataset.poster; return; }
     const want = full ? img.dataset.full : (img.dataset.thumb || img.dataset.full);
-    if (!want || img.dataset.cur === want || (img.dataset.cur === img.dataset.full)) return;
+    if (!want || img.dataset.cur === want || img.dataset.cur === img.dataset.full) return;
     img.dataset.cur = want; img.src = want;
   };
+  const lazyVideo = (parent, src, poster, label) => {
+    const v = el('video', {muted: '', loop: '', playsinline: '', preload: 'none', 'aria-label': label || ''}, parent);
+    v.muted = true; v.dataset.src = src; v.dataset.poster = poster;
+    return v;
+  };
 
+  // ---------- Visor de imágenes / video / brochure (fuera del lienzo)
+  const box = el('div', {class: 'pz-box', hidden: '', role: 'dialog', 'aria-modal': 'true'}, document.body);
+  const boxBar = el('div', {class: 'pz-box-bar'}, box);
+  const boxTitle = el('strong', {}, boxBar);
+  const boxClose = el('button', {type: 'button', text: 'Cerrar'}, boxBar);
+  const boxBody = el('div', {class: 'pz-box-body'}, box);
+  function openBox(title, node) {
+    boxTitle.textContent = title; boxBody.replaceChildren(node); box.hidden = false;
+    pauseAll(); boxClose.focus();
+  }
+  function closeBox() {
+    boxBody.querySelectorAll('video').forEach(v => v.pause());
+    boxBody.replaceChildren(); box.hidden = true; playCurrent();
+  }
+  boxClose.onclick = closeBox;
+  box.addEventListener('click', e => { if (e.target === box) closeBox(); });
+  const openImage = (src, title) => { const i = el('img', {src, alt: title}); openBox(title, i); };
+  function openBrochure(page) {
+    const wrap = el('div', {class: 'pz-reader'});
+    const ctr = el('div', {class: 'pz-reader-ctr'}, wrap);
+    const back = el('button', {type: 'button', text: 'Anterior'}, ctr);
+    const count = el('span', {}, ctr);
+    const fwd = el('button', {type: 'button', text: 'Siguiente'}, ctr);
+    el('a', {href: './media/brochure-movil.pdf', download: 'Brochure-Quintas-de-Otinapa.pdf', text: 'Descargar PDF'}, ctr);
+    const img = el('img', {}, wrap);
+    const show = () => {
+      img.src = './media/folleto-' + String(page).padStart(2, '0') + '.jpg';
+      img.alt = 'Brochure de Quintas de Otinapa, página ' + page;
+      count.textContent = page + ' / 14'; back.disabled = page === 1; fwd.disabled = page === 14;
+    };
+    back.onclick = () => { if (page > 1) { page--; show(); } };
+    fwd.onclick = () => { if (page < 14) { page++; show(); } };
+    show(); openBox('Brochure de Quintas de Otinapa', wrap);
+  }
+  function openFilm() {
+    const v = el('video', {src: './media/quintas.mp4', controls: '', playsinline: '', poster: './media/sierra.jpg'});
+    openBox('Tu vida en la montaña comienza aquí', v); v.play().catch(() => {});
+  }
+  const btn = (parent, text, cls, fn) => { const b = el('button', {type: 'button', class: cls || 'sec', text}, parent); b.onclick = fn; return b; };
+  const link = (parent, text, href, cls) => el('a', {href, target: '_blank', rel: 'noopener', class: cls || 'pri', text}, parent);
+
+  // ---------- Construcción
   function build() {
     portrait = innerWidth < innerHeight * .9;
     document.body.classList.toggle('portrait', portrait);
     world.replaceChildren(); steps = [];
-    const CW = portrait ? 1000 : 1600, CH = portrait ? 1700 : 900, G = 140, TH = 360;
-    const add = (box, extra = {}) => { steps.push({box, imgs: [], thumbs: [], ...extra}); return steps.length - 1; };
+    const CW = portrait ? 1000 : 1600, CH = portrait ? 1700 : 900, G = 140, TH = 360, GAP = 700;
+    const all = [];
+    const step = (node, b, extra = {}) => { node.dataset.step = steps.length; steps.push({box: b, imgs: [], thumbs: [], videos: [], ...extra}); return steps[steps.length - 1]; };
+    let X = 0, Y = 0, rowH = 0;
+    const slot = (w, h) => { const p = [X, Y]; X += w + GAP; rowH = Math.max(rowH, h); return p; };
+    const newRow = () => { X = 0; Y += rowH + GAP * 1.6; rowH = 0; };
+    const slide = (cls) => { const [x, y] = slot(CW, CH); const s = el('section', {class: 'pz pz-slide ' + cls}, world); const b = place(s, x, y, CW, CH); all.push(b); return [s, b]; };
+    const copy = (s, kicker, title) => { const c = el('div', {class: 'pz-copy'}, s); el('p', {class: 'kick', text: kicker}, c); el('h2', {html: title}, c); return c; };
 
     // 1. Portada
-    const cov = el('section', {class: 'pz pz-cover', 'data-step': 0}, world);
-    const cbox = place(cov, 0, 0, CW, CH);
-    const ct = el('div', {}, cov);
-    el('img', {class: 'logo', src: './media/logo-circular.png', alt: ''}, ct);
-    el('h1', {text: 'Quintas de Otinapa'}, ct);
-    el('p', {text: 'Análisis territorial, modelos de cabaña y disponibilidad de lotes en un solo recorrido.'}, ct);
-    const cm = lazyImg(el('div', {style: 'align-self:stretch;position:relative;min-height:0'}, cov), './media/estudios/09-plan-maestro.webp', null, 'Plan maestro sobre el predio');
-    cm.className = 'map ok';
-    add(cbox, {imgs: [cm]});
-
-    // 2. Marco Territorio
-    const FX = CW + 900, FY = 0, cols = 3, rows = Math.ceil(estudios.length / cols);
-    const tw = cols * CW + (cols - 1) * G, th = TH + rows * CH + (rows - 1) * G;
-    const tf = el('section', {class: 'pz pz-frame'}, world);
-    const tbox = place(tf, FX, FY, tw, th);
-    el('p', {text: 'Datos del predio'}, tf); el('h2', {text: 'Análisis territorial'}, tf);
-    const tStep = add([FX - G, FY - G, tw + 2 * G, th + 2 * G]);
-    tf.dataset.step = tStep;
-    estudios.forEach((e, k) => {
-      const c = k % cols, r = Math.floor(k / cols);
-      const card = el('article', {class: 'pz pz-study'}, world);
-      const box = place(card, FX + c * (CW + G), FY + TH + r * (CH + G), CW, CH);
-      const t = el('div', {class: 'txt'}, card);
-      el('p', {class: 'num', text: e.id}, t);
-      el('h3', {text: e.titulo}, t);
-      const fig = el('p', {class: 'fig', text: num(e.cifra.valor, e.cifra.decimales || 0) + (e.cifra.sufijo || '')}, t);
-      el('p', {class: 'figtxt', text: e.cifra_texto}, t);
-      el('p', {class: 'frase', text: e.frase}, t);
-      const ul = el('ul', {}, t);
-      if (e.leyenda) for (const it of e.leyenda) {
-        const li = el('li', {}, ul); el('i', {style: 'background:' + it.color}, li);
-        el('span', {text: it.etiqueta}, li); el('b', {text: it.pct != null ? num(it.pct, 1) + ' %' : num(it.ha, 2) + ' ha'}, li);
-      } else if (e.climograma) {
-        ul.innerHTML = '<li><i class="ln tmax"></i><span>Temperatura máxima</span><b></b></li><li><i class="ln tmed"></i><span>Temperatura media</span><b></b></li><li><i class="ln tmin"></i><span>Temperatura mínima</span><b></b></li><li><i style="background:#8fc1d4"></i><span>Lluvia mensual (mm)</span><b></b></li>';
+    {
+      const [s, b] = slide('pz-hero');
+      const v = lazyVideo(s, './media/sierra.mp4', './media/sierra.jpg', ''); v.className = 'bg';
+      el('div', {class: 'veil'}, s);
+      const c = copy(s, 'Otinapa · Durango', 'Tu vida en la montaña<br> <em>comienza aquí.</em>');
+      const a = el('div', {class: 'acts'}, c); btn(a, 'Ver la película', 'sec', openFilm);
+      step(s, b, {videos: [v], imgs: [v]});
+    }
+    // 2. Paisaje
+    {
+      const [s, b] = slide('pz-split');
+      const c = copy(s, 'Sierra Madre Occidental', 'Entre pinos, encinos<br> y lagos.');
+      el('p', {class: 'body', text: 'En las mesetas altas de Otinapa, el bosque se abre a prados de montaña. El proyecto contempla tres lagos, recorridos al aire libre y espacios para convivir.'}, c);
+      el('div', {class: 'labels', html: '<span>Senderismo</span><span>Ciclismo de montaña</span><span>Fogatones</span></div>'}, c);
+      el('div', {class: 'stats', html: '<div><strong>250 ha</strong><span>de bosque y prados, según el brochure</span></div><div><strong>≈1 hora</strong><span>desde el centro de Durango, según el brochure</span></div>'}, c);
+      const f = el('figure', {class: 'vis'}, s);
+      const v = lazyVideo(f, './media/lago.mp4', './media/lago.jpg', 'Escena de kayak del video promocional');
+      el('figcaption', {text: 'Escena del video del proyecto'}, f);
+      step(s, b, {videos: [v], imgs: [v]});
+    }
+    // 3. Análisis territorial
+    {
+      const cols = portrait ? 2 : 3, rows = Math.ceil(estudios.length / cols);
+      const tw = cols * CW + (cols - 1) * G, th = TH + rows * CH + (rows - 1) * G;
+      const [FX, FY] = slot(tw, th);
+      const tf = el('section', {class: 'pz pz-frame'}, world);
+      const tb = place(tf, FX, FY, tw, th); all.push(tb);
+      el('p', {text: 'Datos del predio'}, tf); el('h2', {text: 'Análisis territorial'}, tf);
+      const fstep = step(tf, [FX - G, FY - G, tw + 2 * G, th + 2 * G]);
+      estudios.forEach((e, k) => {
+        const c = k % cols, r = Math.floor(k / cols);
+        const card = el('article', {class: 'pz pz-study'}, world);
+        const b = place(card, FX + c * (CW + G), FY + TH + r * (CH + G), CW, CH);
+        const t = el('div', {class: 'txt'}, card);
+        el('p', {class: 'num', text: e.id}, t);
+        el('h3', {text: e.titulo}, t);
+        const fig = el('p', {class: 'fig', text: num(e.cifra.valor, e.cifra.decimales || 0) + (e.cifra.sufijo || '')}, t);
+        el('p', {class: 'figtxt', text: e.cifra_texto}, t);
+        el('p', {class: 'frase', text: e.frase}, t);
+        const ul = el('ul', {}, t);
+        if (e.leyenda) for (const it of e.leyenda) {
+          const li = el('li', {}, ul); el('i', {style: 'background:' + it.color}, li);
+          el('span', {text: it.etiqueta}, li); el('b', {text: it.pct != null ? num(it.pct, 1) + ' %' : num(it.ha, 2) + ' ha'}, li);
+        } else if (e.climograma) {
+          ul.innerHTML = '<li><i class="ln tmax"></i><span>Temperatura máxima</span><b></b></li><li><i class="ln tmed"></i><span>Temperatura media</span><b></b></li><li><i class="ln tmin"></i><span>Temperatura mínima</span><b></b></li><li><i style="background:#8fc1d4"></i><span>Lluvia mensual (mm)</span><b></b></li>';
+        }
+        el('p', {class: 'src', text: 'Fuente: ' + e.fuente}, t);
+        const m = el('div', {class: 'map'}, card);
+        const st = step(card, b, {fig, cifra: e.cifra});
+        if (e.imagen) { const i = lazyImg(m, './' + e.imagen, null, 'Mapa de ' + e.titulo.toLowerCase()); st.imgs.push(i); fstep.imgs.push(i); }
+        if (e.climograma) { st.climo = climograma(e.climograma); m.append(st.climo); }
+      });
+    }
+    newRow();
+    // 4. Experiencias
+    {
+      const EXP = {
+        senderos: ['Recorridos de montaña', 'El proyecto contempla un circuito de 8 km y rutas para correr y practicar ciclismo de montaña.', './media/senderos.jpg', 'Prados y bosque de Otinapa', 'Paisaje del brochure de Quintas de Otinapa'],
+        lagos: ['Tres lagos en el desarrollo', 'La propuesta sitúa tres lagos dentro del plan maestro, entre el bosque y los espacios de descanso.', './media/lago.jpg', 'Reflejo del bosque sobre el agua', 'Escena del video del proyecto'],
+        convivencia: ['Tiempo para convivir', 'La Casa Club, los fogatones y las áreas de descanso se conciben como puntos de reunión dentro del desarrollo.', './media/casa-club.jpg', 'Render de la Casa Club de Quintas de Otinapa', 'Visualización arquitectónica del proyecto'],
+      };
+      const [s, b] = slide('pz-split');
+      const c = copy(s, 'Amenidades proyectadas', 'La sierra a tu ritmo.');
+      const tabs = el('div', {class: 'tabs'}, c);
+      const h = el('h3', {}, c), p = el('p', {class: 'body'}, c);
+      const a = el('div', {class: 'acts'}, c); btn(a, 'Ver amenidades en el brochure', 'sec', () => openBrochure(9));
+      const f = el('figure', {class: 'vis'}, s);
+      const img = lazyImg(f, EXP.senderos[2], null, EXP.senderos[3]);
+      const cap = el('figcaption', {}, f);
+      const set = k => {
+        const [n, t, src, alt, ca] = EXP[k];
+        [...tabs.children].forEach(x => x.setAttribute('aria-pressed', String(x.dataset.k === k)));
+        h.textContent = n; p.textContent = t; cap.textContent = ca; img.alt = alt;
+        img.dataset.full = src; if (img.dataset.cur) { img.dataset.cur = src; img.src = src; }
+      };
+      for (const [k, label] of [['senderos', 'Senderos'], ['lagos', 'Lagos'], ['convivencia', 'Convivencia']]) {
+        const bt = btn(tabs, label, 'sec', () => set(k)); bt.dataset.k = k;
       }
-      el('p', {class: 'src', text: 'Fuente: ' + e.fuente}, t);
-      const m = el('div', {class: 'map'}, card);
-      const s = {box, fig, cifra: e.cifra, imgs: [], thumbs: []};
-      if (e.imagen) { const i = lazyImg(m, './' + e.imagen, null, 'Mapa de ' + e.titulo.toLowerCase()); s.imgs.push(i); steps[tStep].imgs.push(i); }
-      if (e.climograma) { s.climo = climograma(e.climograma); m.append(s.climo); }
-      card.dataset.step = steps.length; steps.push(s);
-    });
+      set('senderos');
+      step(s, b, {imgs: [img]});
+    }
+    // 5. Arquitectura
+    {
+      const [s, b] = slide('pz-split');
+      const c = copy(s, 'Arquitectura del proyecto', 'Casa Club');
+      el('p', {class: 'body', text: 'Piedra, madera y cristal. Techumbres inclinadas y espacios de convivencia que miran al bosque.'}, c);
+      el('p', {class: 'fine', text: 'La propuesta reúne terrazas, salón de usos múltiples y áreas de descanso. El acceso al desarrollo retoma los mismos materiales y proporciones.'}, c);
+      const a = el('div', {class: 'acts'}, c);
+      btn(a, 'Ver vistas del modelo', 'sec', () => openImage('./media/brochure-11.jpg', 'Casa Club · renders y vistas del modelo'));
+      const f = el('figure', {class: 'vis'}, s);
+      const img = lazyImg(f, './media/casa-club.jpg', null, 'Render actualizado de la Casa Club con techumbre inclinada y terraza entre pinos');
+      el('figcaption', {text: 'Render de la Casa Club · brochure actualizado'}, f);
+      step(s, b, {imgs: [img]});
+    }
+    // 6. Modelos
+    {
+      const MW = CW, MH = portrait ? 1400 : 1000, IW = portrait ? 1000 : 1200, IH = Math.round(IW * .625);
+      const SW = portrait ? 480 : 520, SH = Math.round(SW * .625);
+      const ORDER = {exterior: 0, interior: 1, barda: 2, brochure: 3, planta: 4};
+      const rowsH = TH + modelos.length * (MH + G);
+      let mw = 0;
+      const [MX, MY] = slot(1, rowsH); X -= 1 + GAP;
+      const mf = el('section', {class: 'pz pz-frame'}, world);
+      el('p', {text: 'Arquitectura'}, mf); el('h2', {text: 'Modelos de cabaña'}, mf);
+      const fstep = step(mf, [0, 0, 1, 1]);
+      modelos.forEach((mo, r) => {
+        const y = MY + TH + r * (MH + G);
+        const card = el('article', {class: 'pz pz-img pz-model'}, world);
+        const b = place(card, MX, y, MW, MH);
+        const port = mo.portada || mo.imagenes[0]?.archivo;
+        const pinfo = mo.imagenes.find(i => i.archivo === port) || {};
+        const ci = lazyImg(card, ARQ + port, pinfo.miniatura ? ARQ + pinfo.miniatura : null, mo.nombre);
+        el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
+        step(card, b, {imgs: [ci]}); fstep.thumbs.push(ci);
+        const rest = mo.imagenes.filter(i => i.archivo !== port).map((im, k) => ({...im, k}))
+          .sort((a, b2) => (ORDER[a.tipo] ?? 5) - (ORDER[b2.tipo] ?? 5) || a.k - b2.k);
+        let x = MX + MW + G;
+        rest.forEach((im, k) => {
+          const route = k < 4;
+          const w = route ? IW : SW, h = route ? IH : SH;
+          const d = el('div', {class: 'pz pz-img' + (route ? '' : ' pz-extra')}, world);
+          const bx = place(d, x, y + (route ? (MH - IH) / 2 : (MH - SH) / 2), w, h);
+          const ii = lazyImg(d, ARQ + im.archivo, im.miniatura ? ARQ + im.miniatura : null, mo.nombre);
+          if (route) step(d, bx, {imgs: [ii]});
+          else {
+            d.classList.add('pz-ui-zone'); d.dataset.zoom = ARQ + im.archivo; d.dataset.title = mo.nombre;
+            fstep.thumbs.push(ii);
+          }
+          x += w + G / 2;
+        });
+        mw = Math.max(mw, x - MX);
+      });
+      place(mf, MX, MY, mw, rowsH); all.push([MX, MY, mw, rowsH]);
+      X = MX + mw + GAP; rowH = Math.max(rowH, rowsH);
+      fstep.box = [MX - G, MY - G, Math.min(mw, portrait ? MW * 1.6 : MW * 3) + 2 * G, rowsH + 2 * G];
+    }
+    newRow();
+    // 7. Plan maestro
+    {
+      const [s, b] = slide('pz-split');
+      const c = copy(s, 'Plan maestro · 3 de diciembre de 2026', 'El proyecto sobre<br> el territorio.');
+      el('p', {class: 'body', text: 'Mueve el control para alternar entre el plano y la vista con ortofoto. Ambas láminas muestran la distribución del desarrollo.'}, c);
+      const a = el('div', {class: 'acts'}, c);
+      btn(a, 'Ampliar plano', 'sec', () => openImage('./media/plano.jpg', 'Plano de lotificación · 03-12-2026'));
+      btn(a, 'Ampliar ortofoto', 'sec', () => openImage('./media/ortofoto.jpg', 'Plano con ortofoto · 03-12-2026'));
+      link(el('div', {class: 'acts'}, c), 'Abrir visor interactivo', VISOR);
+      const f = el('div', {class: 'vis cmp'}, s);
+      const wrap = el('div', {class: 'cmp-box', style: '--show:50%'}, f);
+      const i1 = lazyImg(wrap, './media/plano.jpg', null, 'Plano de lotificación del desarrollo');
+      const i2 = lazyImg(wrap, './media/ortofoto.jpg', null, 'Misma área del desarrollo sobre una ortofoto'); i2.classList.add('over');
+      el('span', {class: 'div', 'aria-hidden': 'true'}, wrap);
+      el('label', {html: '<span>Ortofoto</span><span>Plano</span>'}, f);
+      const r = el('input', {type: 'range', min: 0, max: 100, value: 50, 'aria-label': 'Proporción visible de la ortofoto'}, f);
+      r.oninput = () => wrap.style.setProperty('--show', r.value + '%');
+      step(s, b, {imgs: [i1, i2]});
+    }
+    // 8. Visor
+    {
+      const [s, b] = slide('pz-visor');
+      el('p', {class: 'kick', text: 'Disponibilidad en vivo'}, s);
+      el('h3', {text: 'Visor de lotes'}, s);
+      link(s, 'Abrir visor de lotes', VISOR);
+      step(s, b);
+    }
+    // 9. Lotes
+    {
+      const [s, b] = slide('pz-lots');
+      const c = copy(s, 'Tipologías del brochure', 'Cuatro formas de vivir<br> la montaña.');
+      el('div', {class: 'cards', html: '<div><span>Campestre</span><strong>1,000 m²</strong></div><div><span>Villa</span><strong>2,000 m²</strong></div><div><span>Estancia</span><strong>5,000 m²</strong></div><div><span>Hacienda</span><strong>10,000 m²</strong></div>'}, c);
+      el('p', {class: 'fine', text: 'Superficies según el brochure. Consulta la disponibilidad y condiciones vigentes.'}, c);
+      const a = el('div', {class: 'acts'}, c);
+      link(a, 'Explorar lotes en el mapa', VISOR);
+      btn(a, 'Ver fichas del brochure', 'sec', () => openBrochure(13));
+      step(s, b);
+    }
+    // 10. Visita
+    {
+      const [s, b] = slide('pz-hero pz-closing');
+      const bg = lazyImg(s, './media/lago.jpg', null, ''); bg.className = 'bg';
+      el('div', {class: 'veil'}, s);
+      const c = copy(s, 'Quintas de Otinapa', 'Ven a conocer<br> el lugar.');
+      const a = el('div', {class: 'acts'}, c);
+      link(a, 'Explorar el visor de lotes', VISOR);
+      btn(a, 'Leer brochure', 'sec', () => openBrochure(1));
+      const k = el('div', {class: 'contact'}, c);
+      el('span', {text: 'Ventas'}, k); el('strong', {text: '618 460 71 81'}, k); el('span', {text: 'ventas@quintadeotinapa.com'}, k);
+      const status = el('span', {role: 'status', class: 'status'});
+      btn(k, 'Copiar datos de contacto', 'sec', async () => {
+        try { await navigator.clipboard.writeText('Quintas de Otinapa · Ventas\n618 460 71 81\nventas@quintadeotinapa.com'); status.textContent = 'Datos copiados.'; }
+        catch { status.textContent = 'Selecciona los datos para copiarlos.'; }
+      });
+      k.append(status);
+      step(s, b, {imgs: [bg]});
+    }
 
-    // 3. Marco Modelos
-    const MW = CW, MH = portrait ? 1400 : 1000, IW = portrait ? 1000 : 1200, IH = Math.round(IW * .625), MX = FX, MY = FY + th + 900;
-    let mw = 0;
-    const mf = el('section', {class: 'pz pz-frame'}, world);
-    el('p', {text: 'Arquitectura'}, mf); el('h2', {text: 'Modelos de cabaña'}, mf);
-    const mStep = add([0, 0, 1, 1]); mf.dataset.step = mStep;
-    modelos.forEach((mo, r) => {
-      const y = MY + TH + r * (MH + G);
-      const card = el('article', {class: 'pz pz-img pz-model'}, world);
-      const box = place(card, MX, y, MW, MH);
-      const port = mo.portada || mo.imagenes[0]?.archivo;
-      const thumb = (mo.imagenes.find(i => i.archivo === port) || {}).miniatura;
-      const ci = lazyImg(card, ARQ + port, thumb ? ARQ + thumb : null, mo.nombre);
-      el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
-      card.dataset.step = steps.length; steps.push({box, imgs: [ci], thumbs: []});
-      steps[mStep].thumbs.push(ci);
-      let x = MX + MW + G;
-      for (const im of mo.imagenes.filter(i => i.archivo !== port)) {
-        const b = el('div', {class: 'pz pz-img'}, world);
-        const bx = place(b, x, y + (MH - IH) / 2, IW, IH);
-        const ii = lazyImg(b, ARQ + im.archivo, im.miniatura ? ARQ + im.miniatura : null, mo.nombre);
-        b.dataset.step = steps.length; steps.push({box: bx, imgs: [ii], thumbs: []});
-        x += IW + G / 2;
-      }
-      mw = Math.max(mw, x - MX);
-    });
-    const mh = TH + modelos.length * (MH + G);
-    place(mf, MX, MY, mw, mh);
-    steps[mStep].box = [MX - G, MY - G, Math.min(mw, portrait ? MW * 1.6 : MW * 3) + 2 * G, mh + 2 * G];
-
-    // 4. Visor
-    const VX = FX + tw + 900, vis = el('section', {class: 'pz pz-visor'}, world);
-    const vbox = place(vis, VX, FY + TH, CW, CH);
-    el('p', {text: 'Disponibilidad en vivo'}, vis).style.color = 'var(--green)';
-    el('h3', {text: 'Visor de lotes'}, vis);
-    el('p', {text: 'Consulta los 789 lotes, su ubicación en el predio y su estado actual.'}, vis);
-    el('a', {href: '../index.html?modo=asesor', target: '_blank', rel: 'noopener', text: 'Abrir visor de lotes'}, vis);
-    vis.dataset.step = steps.length; steps.push({box: vbox, imgs: [], thumbs: []});
-
-    const all = [cbox, tbox, [MX, MY, mw, mh], vbox];
     const x0 = Math.min(...all.map(b => b[0])), y0 = Math.min(...all.map(b => b[1]));
     const x1 = Math.max(...all.map(b => b[0] + b[2])), y1 = Math.max(...all.map(b => b[1] + b[3]));
     bounds = [x0 - 300, y0 - 300, x1 - x0 + 600, y1 - y0 + 600];
     Object.assign(world.style, {width: x1 + 'px', height: y1 + 'px'});
   }
 
-  // ---------- Cámara
+  // ---------- Cámara y videos
   function camera([x, y, w, h], pad = .9, instant = false) {
     const vw = innerWidth, vh = innerHeight, s = Math.min(vw * pad / w, vh * pad / h);
     const tx = vw / 2 - (x + w / 2) * s, ty = vh / 2 - (y + h / 2) * s;
     document.body.classList.toggle('pz-instant', instant || calm);
     world.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${s.toFixed(5)})`;
+  }
+  function pauseAll() { world.querySelectorAll('video').forEach(v => v.pause()); }
+  function playCurrent() {
+    pauseAll();
+    if (overview || !box.hidden || document.hidden) return;
+    for (const v of steps[cur]?.videos || []) {
+      if (!v.src) v.src = v.dataset.src;
+      if (!calm) v.play().catch(() => {});
+    }
   }
   function countUp(node, {valor, decimales = 0, sufijo = ''}) {
     cancelAnimationFrame(countRaf);
@@ -172,41 +349,46 @@
     overview = false;
     const s = steps[cur];
     s.imgs.forEach(im => load(im, true)); s.thumbs.forEach(im => load(im, false));
-    const n = steps[cur + 1]; if (n) { n.imgs.forEach(im => load(im, true)); n.thumbs.forEach(im => load(im, false)); }
+    const n = steps[cur + 1]; if (n) n.imgs.forEach(im => load(im, true));
     camera(s.box, .9, instant);
     if (s.fig) countUp(s.fig, s.cifra);
     if (s.climo) { s.climo.classList.remove('drawn'); setTimeout(() => s.climo.classList.add('drawn'), calm ? 0 : 700); }
+    playCurrent();
     $('pz-count').textContent = (cur + 1) + ' / ' + steps.length;
     $('pz-fill').style.width = ((cur + 1) / steps.length * 100) + '%';
     history.replaceState(null, '', '#paso-' + (cur + 1));
   }
   function showOverview() {
-    overview = true;
-    steps.forEach(s => s.thumbs.forEach(im => load(im, false)));
+    overview = true; pauseAll();
     camera(bounds, .96);
   }
+  const hint = () => $('pz-hint').classList.add('off');
   const next = () => { hint(); overview ? go(cur) : go(cur + 1); };
   const prev = () => { hint(); overview ? go(cur) : go(cur - 1); };
-  const hint = () => $('pz-hint').classList.add('off');
 
   // ---------- Controles
   addEventListener('keydown', e => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
-    if (['ArrowRight', ' ', 'PageDown', 'Enter'].includes(e.key) && !e.target.closest?.('a,button')) { next(); e.preventDefault(); }
-    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { prev(); e.preventDefault(); }
+    if (!box.hidden) { if (e.key === 'Escape') closeBox(); return; }
+    if (e.target.closest?.('input,select,textarea')) return;
+    if (['ArrowRight', ' ', 'PageDown'].includes(e.key) && !e.target.closest?.('a,button')) { next(); e.preventDefault(); }
+    else if (e.key === 'Enter' && !e.target.closest?.('a,button')) { next(); e.preventDefault(); }
+    else if (['ArrowLeft', 'PageUp'].includes(e.key)) { prev(); e.preventDefault(); }
     else if (e.key === 'Escape' || e.key === 'o' || e.key === 'O') { overview ? go(cur) : showOverview(); hint(); }
     else if (e.key === 'Home') go(0); else if (e.key === 'End') go(steps.length - 1);
   });
   let swiped = false;
   view.addEventListener('click', e => {
     if (swiped) { swiped = false; return; }
-    if (e.target.closest('a,button')) return;
     if (overview) { const t = e.target.closest('[data-step]'); go(t ? +t.dataset.step : cur); hint(); return; }
+    const z = e.target.closest('[data-zoom]');
+    if (z) { openImage(z.dataset.zoom, z.dataset.title); return; }
+    if (e.target.closest(INTERACTIVE)) return;
     next();
   });
   $('pz-ov').onclick = () => { overview ? go(cur) : showOverview(); hint(); };
   let t0 = null;
-  view.addEventListener('touchstart', e => { t0 = e.touches.length === 1 ? {x: e.touches[0].clientX, y: e.touches[0].clientY} : null; }, {passive: true});
+  view.addEventListener('touchstart', e => { t0 = e.touches.length === 1 && !e.target.closest('input') ? {x: e.touches[0].clientX, y: e.touches[0].clientY} : null; }, {passive: true});
   view.addEventListener('touchend', e => {
     if (!t0) return; const p = e.changedTouches[0], dx = p.clientX - t0.x, dy = p.clientY - t0.y; t0 = null;
     if (Math.max(Math.abs(dx), Math.abs(dy)) < 45) return;
@@ -220,6 +402,7 @@
     const now = performance.now(); if (now < wheelLock || Math.abs(e.deltaY) + Math.abs(e.deltaX) < 25) return;
     wheelLock = now + 900; (e.deltaY || e.deltaX) > 0 ? next() : prev();
   }, {passive: false});
+  document.addEventListener('visibilitychange', playCurrent);
   let rt;
   addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => {
     const p = innerWidth < innerHeight * .9;
@@ -229,7 +412,7 @@
 
   // ---------- Inicio
   Promise.all([
-    fetch('./datos/estudios.json').then(r => r.json()),
+    fetch('./datos/estudios.json').then(r => r.json()).catch(() => ({estudios: []})),
     fetch(ARQ + 'arquitectura.json').then(r => r.ok ? r.json() : {modelos: []}).catch(() => ({modelos: []})),
   ]).then(([d, a]) => {
     estudios = d.estudios || [];
@@ -237,7 +420,5 @@
     build();
     const h = /#paso-(\d+)/.exec(location.hash);
     go(h ? +h[1] - 1 : 0, true);
-  }).catch(() => {
-    world.innerHTML = '<p style="position:absolute;left:40px;top:40px;font-size:20px">No se pudieron cargar los datos. <a href="./index.html" style="color:#d4e1bd">Volver al recorrido</a></p>';
   });
 })();
