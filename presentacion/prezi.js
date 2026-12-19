@@ -120,24 +120,24 @@
 
     // 1. Portada
     {
-      const [s, b] = slide('pz-hero');
+      const [s, b] = slide('pz-hero pz-full');
       const v = lazyVideo(s, './media/sierra.mp4', './media/sierra.jpg', ''); v.className = 'bg';
       el('div', {class: 'veil'}, s);
       const c = copy(s, 'Otinapa · Durango', 'Tu vida en la montaña<br> <em>comienza aquí.</em>');
       const a = el('div', {class: 'acts'}, c); btn(a, 'Ver la película', 'sec', openFilm);
-      step(s, b, {videos: [v], imgs: [v]});
+      step(s, b, {videos: [v], imgs: [v], full: true});
     }
     // 2. Paisaje
     {
-      const [s, b] = slide('pz-split');
+      const [s, b] = slide('pz-hero pz-full');
+      const v = lazyVideo(s, './media/lago.mp4', './media/lago.jpg', 'Escena de kayak del video promocional'); v.className = 'bg';
+      el('div', {class: 'veil'}, s);
+      el('p', {class: 'cap', text: 'Escena del video del proyecto'}, s);
       const c = copy(s, 'Sierra Madre Occidental', 'Entre pinos, encinos<br> y lagos.');
       el('p', {class: 'body', text: 'En las mesetas altas de Otinapa, el bosque se abre a prados de montaña. El proyecto contempla tres lagos, recorridos al aire libre y espacios para convivir.'}, c);
       el('div', {class: 'labels', html: '<span>Senderismo</span><span>Ciclismo de montaña</span><span>Fogatones</span></div>'}, c);
       el('div', {class: 'stats', html: '<div><strong>250 ha</strong><span>de bosque y prados, según el brochure</span></div><div><strong>≈1 hora</strong><span>desde el centro de Durango, según el brochure</span></div>'}, c);
-      const f = el('figure', {class: 'vis'}, s);
-      const v = lazyVideo(f, './media/lago.mp4', './media/lago.jpg', 'Escena de kayak del video promocional');
-      el('figcaption', {text: 'Escena del video del proyecto'}, f);
-      step(s, b, {videos: [v], imgs: [v]});
+      step(s, b, {videos: [v], imgs: [v], full: true});
     }
     // 3. Análisis territorial
     {
@@ -170,6 +170,13 @@
         const st = step(card, b, {fig, cifra: e.cifra});
         if (e.imagen) { const i = lazyImg(m, './' + e.imagen, null, 'Mapa de ' + e.titulo.toLowerCase()); st.imgs.push(i); fstep.imgs.push(i); }
         if (e.climograma) { st.climo = climograma(e.climograma); m.append(st.climo); }
+        if (e.slug === 'hidrologia') {
+          const vb = el('div', {class: 'pz pz-reveal pz-iber'}, world);
+          const vbox = place(vb, b[0], b[1], CW, CH);
+          const v = lazyVideo(vb, './media/estudios/iber-tr50-v2.mp4', '', 'Simulación hidráulica Iber, tormenta de 50 años');
+          el('p', {class: 'cap', text: 'Simulación hidráulica Iber · Tr50 años · tirante de agua'}, vb);
+          step(vb, vbox, {videos: [v], full: true, reveal: vb});
+        }
       });
     }
     newRow();
@@ -202,16 +209,16 @@
     }
     // 5. Arquitectura
     {
-      const [s, b] = slide('pz-split');
+      const [s, b] = slide('pz-hero pz-full');
+      const img = lazyImg(s, './media/casa-club.jpg', null, 'Render actualizado de la Casa Club con techumbre inclinada y terraza entre pinos'); img.classList.add('bg');
+      el('div', {class: 'veil'}, s);
+      el('p', {class: 'cap', text: 'Render de la Casa Club · brochure actualizado'}, s);
       const c = copy(s, 'Arquitectura del proyecto', 'Casa Club');
       el('p', {class: 'body', text: 'Piedra, madera y cristal. Techumbres inclinadas y espacios de convivencia que miran al bosque.'}, c);
       el('p', {class: 'fine', text: 'La propuesta reúne terrazas, salón de usos múltiples y áreas de descanso. El acceso al desarrollo retoma los mismos materiales y proporciones.'}, c);
       const a = el('div', {class: 'acts'}, c);
       btn(a, 'Ver vistas del modelo', 'sec', () => openImage('./media/brochure-11.jpg', 'Casa Club · renders y vistas del modelo'));
-      const f = el('figure', {class: 'vis'}, s);
-      const img = lazyImg(f, './media/casa-club.jpg', null, 'Render actualizado de la Casa Club con techumbre inclinada y terraza entre pinos');
-      el('figcaption', {text: 'Render de la Casa Club · brochure actualizado'}, f);
-      step(s, b, {imgs: [img]});
+      step(s, b, {imgs: [img], full: true});
     }
     // 6. Modelos
     {
@@ -232,7 +239,7 @@
         const pinfo = mo.imagenes.find(i => i.archivo === port) || {};
         const ci = lazyImg(card, ARQ + port, pinfo.miniatura ? ARQ + pinfo.miniatura : null, mo.nombre);
         el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
-        step(card, b, {imgs: [ci]}); fstep.thumbs.push(ci);
+        card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true}); fstep.thumbs.push(ci);
         const rest = mo.imagenes.filter(i => i.archivo !== port).map((im, k) => ({...im, k}))
           .sort((a, b2) => (ORDER[a.tipo] ?? 5) - (ORDER[b2.tipo] ?? 5) || a.k - b2.k);
         let x = MX + MW + G;
@@ -242,7 +249,7 @@
           const d = el('div', {class: 'pz pz-img' + (route ? '' : ' pz-extra')}, world);
           const bx = place(d, x, y + (route ? (MH - IH) / 2 : (MH - SH) / 2), w, h);
           const ii = lazyImg(d, ARQ + im.archivo, im.miniatura ? ARQ + im.miniatura : null, mo.nombre);
-          if (route) step(d, bx, {imgs: [ii]});
+          if (route) { d.classList.add('pz-full'); step(d, bx, {imgs: [ii], full: true}); }
           else {
             d.classList.add('pz-ui-zone'); d.dataset.zoom = ARQ + im.archivo; d.dataset.title = mo.nombre;
             fstep.thumbs.push(ii);
@@ -296,8 +303,8 @@
     }
     // 10. Visita
     {
-      const [s, b] = slide('pz-hero pz-closing');
-      const bg = lazyImg(s, './media/lago.jpg', null, ''); bg.className = 'bg';
+      const [s, b] = slide('pz-hero pz-closing pz-full');
+      const bg = lazyImg(s, './media/lago.jpg', null, ''); bg.classList.add('bg');
       el('div', {class: 'veil'}, s);
       const c = copy(s, 'Quintas de Otinapa', 'Ven a conocer<br> el lugar.');
       const a = el('div', {class: 'acts'}, c);
@@ -311,7 +318,7 @@
         catch { status.textContent = 'Selecciona los datos para copiarlos.'; }
       });
       k.append(status);
-      step(s, b, {imgs: [bg]});
+      step(s, b, {imgs: [bg], full: true});
     }
 
     const x0 = Math.min(...all.map(b => b[0])), y0 = Math.min(...all.map(b => b[1]));
@@ -322,7 +329,7 @@
 
   // ---------- Cámara y videos
   function camera([x, y, w, h], pad = .9, instant = false) {
-    const vw = innerWidth, vh = innerHeight, s = Math.min(vw * pad / w, vh * pad / h);
+    const vw = innerWidth, vh = innerHeight, s = pad === 'full' ? Math.max(vw / w, vh / h) : Math.min(vw * pad / w, vh * pad / h);
     const tx = vw / 2 - (x + w / 2) * s, ty = vh / 2 - (y + h / 2) * s;
     document.body.classList.toggle('pz-instant', instant || calm);
     world.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${s.toFixed(5)})`;
@@ -350,7 +357,9 @@
     const s = steps[cur];
     s.imgs.forEach(im => load(im, true)); s.thumbs.forEach(im => load(im, false));
     const n = steps[cur + 1]; if (n) n.imgs.forEach(im => load(im, true));
-    camera(s.box, .9, instant);
+    camera(s.box, s.full ? 'full' : .9, instant);
+    world.querySelectorAll('.pz-reveal.on').forEach(x => x.classList.remove('on'));
+    s.reveal?.classList.add('on');
     if (s.fig) countUp(s.fig, s.cifra);
     if (s.climo) { s.climo.classList.remove('drawn'); setTimeout(() => s.climo.classList.add('drawn'), calm ? 0 : 700); }
     playCurrent();
