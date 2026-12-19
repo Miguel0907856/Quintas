@@ -38,8 +38,18 @@ function updateMotion() {
   }));
 }
 
+let leaveTimer;
 function show(i, fromNavigation = false) {
+  const before = index;
   index = Math.max(0, Math.min(i, slides.length - 1));
+  // Transición de zoom: la escena anterior se aleja mientras la nueva entra.
+  slides.forEach(slide => slide.classList.remove('leaving'));
+  if (before !== index && !paused && document.body.classList.contains('scene-ready')) {
+    document.body.dataset.dir = index > before ? 'fwd' : 'back';
+    slides[before].classList.add('leaving');
+    clearTimeout(leaveTimer);
+    leaveTimer = setTimeout(() => slides.forEach(slide => slide.classList.remove('leaving')), 760);
+  }
   slides.forEach((slide, j) => {
     slide.classList.toggle('shown', j === index);
     slide.setAttribute('aria-hidden', String(j !== index));
@@ -51,7 +61,9 @@ function show(i, fromNavigation = false) {
   $('prev').disabled = index === 0;
   $('next').disabled = index === slides.length - 1;
   $('progress').value = index + 1;
-  $('position').textContent = (index + 1) + ' de ' + slides.length;
+  $('position').textContent = String(index + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+  document.documentElement.style.setProperty('--avance', ((index + 1) / slides.length * 100) + '%');
+  window.dispatchEvent(new CustomEvent('quintas:slide', {detail: index}));
   if (fromNavigation) window.scrollTo(0, 0);
   updateMotion();
 }
@@ -179,4 +191,7 @@ dialog.addEventListener('close', () => {
 });
 $('reveal').oninput = event => $('comparison').style.setProperty('--show', event.target.value + '%');
 fromHash();
+setTimeout(() => document.body.classList.add('scene-ready'), 60);
+window.quintasShow = i => { if (slides[i]) location.hash = '#' + slides[i].id; };
+window.quintasMove = move;
 updateAmbience();

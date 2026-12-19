@@ -409,6 +409,64 @@
    "fuente": "SMN-CONAGUA, Normal climatológica 1991–2020, estación 10051 Otinapa (2,400 msnm), a 11.7 km del predio."
   },
   {
+   "id": "06",
+   "slug": "asoleamiento",
+   "titulo": "Asoleamiento",
+   "imagen": "media/estudios/06-asoleamiento.webp",
+   "cifra": {
+    "valor": 84.6,
+    "decimales": 1,
+    "sufijo": " %"
+   },
+   "cifra_texto": "del predio recibe más de 1,967 kWh/m² al año",
+   "frase": "Sol parejo en casi todo el terreno: la mitad del predio recibe entre 1,967 y 2,001 kWh/m² al año, y solo el 4.9 % queda por debajo de 1,933, en laderas con menos sol.",
+   "extras": [
+    {
+     "valor": "1,995",
+     "texto": "kWh/m² al año, valor mediano en el predio"
+    },
+    {
+     "valor": "1,933 – 2,022",
+     "texto": "kWh/m² al año en el 90 % central del predio"
+    }
+   ],
+   "leyenda_titulo": "Radiación solar anual (kWh/m²)",
+   "leyenda": [
+    {
+     "color": "#3a465c",
+     "etiqueta": "< 1,899",
+     "ha": 4.98,
+     "pct": 2.0
+    },
+    {
+     "color": "#706e78",
+     "etiqueta": "1,899 – 1,933",
+     "ha": 7.22,
+     "pct": 2.9
+    },
+    {
+     "color": "#b2966e",
+     "etiqueta": "1,933 – 1,967",
+     "ha": 26.15,
+     "pct": 10.5
+    },
+    {
+     "color": "#e0b868",
+     "etiqueta": "1,967 – 2,001",
+     "ha": 121.8,
+     "pct": 48.9
+    },
+    {
+     "color": "#f6de96",
+     "etiqueta": "> 2,001",
+     "ha": 88.92,
+     "pct": 35.7
+    }
+   ],
+   "fuente": "Area Solar Radiation (ArcGIS Pro), año 2026, intervalo de 14 días y 0.5 h, modelo de cielo uniforme, proporción difusa 0.3 y transmitividad 0.5 (valores por defecto); MDT 2 m.",
+   "nota": "Radiación teórica de cielo despejado según el relieve: no considera nubosidad real ni la sombra de los árboles. Clases de igual intervalo entre los percentiles 1 y 99."
+  },
+  {
    "id": "09",
    "slug": "plan-maestro",
    "titulo": "Plan maestro",

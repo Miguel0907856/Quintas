@@ -129,8 +129,40 @@
     }
     $('t-src').textContent = 'Fuente: ' + est.fuente + (est.nota ? ' ' + est.nota : '');
     $('t-video').hidden = est.slug !== 'hidrologia';
+    if ($('t-ndvi-btn')) $('t-ndvi-btn').hidden = est.slug !== 'vegetacion';
+    ndvi(false, false);
     $('t-count').textContent = (i + 1) + ' / ' + data.estudios.length;
   }
+
+  // Comparador NDVI 1992 (Landsat 5) vs 2026 (Sentinel-2): mismo encuadre, misma rampa, deslizador vertical.
+  const NDVI_LEY = [['#8a6d46', '< 0.15'], ['#b39a5e', '0.15 – 0.20'], ['#c9c27e', '0.20 – 0.25'], ['#8fae6a', '0.25 – 0.30'], ['#4f8a4f', '≥ 0.30']];
+  let ndviOn = false, savedLegend = null, savedSrc = '';
+  function ndvi(on, restore = true) {
+    const box = $('t-ndvi'), btn = $('t-ndvi-btn');
+    if (!box || on === ndviOn) return;
+    ndviOn = on;
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? 'Volver al mapa de vegetación' : 'Comparar NDVI 1992 · 2026';
+    $('t-stage').classList.toggle('is-ndvi', on);
+    box.hidden = !on;
+    const lg = $('t-legend'), src = $('t-src');
+    if (on) {
+      box.querySelectorAll('img[data-src]').forEach(im => { im.src = im.dataset.src; delete im.dataset.src; });
+      savedLegend = [...lg.childNodes]; savedSrc = src.textContent;
+      lg.replaceChildren();
+      const h = el('li', {class: 'lg-title'}); h.textContent = 'NDVI (misma escala en ambos años)'; lg.append(h);
+      for (const [c, t] of NDVI_LEY) { const li = el('li'); const i = el('i'); i.style.background = c; const s = el('span'); s.textContent = t; li.append(i, s, el('b')); lg.append(li); }
+      src.textContent = 'Fuente: NDVI de Landsat 5 TM (14 may 1992) y Sentinel-2 L2A (1 may 2026), recortados al predio y sombreado del MDT. ' +
+        'Advertencia: son sensores distintos (resolución de 30 m y 10 m, bandas y calibración diferentes) y ambas escenas son de época seca; ' +
+        'la comparación es orientativa, no una medición de cambio. NDVI medio del predio: 0.27 en 1992 y 0.14 en 2026.';
+      if (!calm) box.animate([{opacity: 0}, {opacity: 1}], {duration: 500});
+    } else {
+      if (restore && savedLegend) { lg.replaceChildren(...savedLegend); src.textContent = savedSrc; }
+      savedLegend = null;
+    }
+  }
+  $('t-ndvi-btn')?.addEventListener('click', () => ndvi(!ndviOn));
+  $('t-ndvi-x')?.addEventListener('input', e => $('t-ndvi').style.setProperty('--x', e.target.value + '%'));
 
   function start() {
     if (started || !section) return;
@@ -157,14 +189,14 @@
   $('t-next')?.addEventListener('click', () => step(1));
   // gesto de deslizar en celular
   let x0 = null;
-  $('t-stage')?.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  $('t-stage')?.addEventListener('touchstart', e => { x0 = e.target.closest('input') ? null : e.touches[0].clientX; }, {passive: true});
   $('t-stage')?.addEventListener('touchend', e => {
     if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
     if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
   });
   $('t-video')?.addEventListener('click', () => {
     const v = document.createElement('video');
-    v.src = './media/estudios/iber-tr50.mp4'; v.controls = true; v.playsInline = true; v.muted = true;
+    v.src = './media/estudios/iber-tr50-v2.mp4'; v.controls = true; v.playsInline = true; v.muted = true;
     window.quintasOpenViewer?.('Simulación hidráulica Iber · tormenta de 50 años (preliminar)', v);
     v.play().catch(() => {});
   });

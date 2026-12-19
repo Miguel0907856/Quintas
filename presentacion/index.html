@@ -6,11 +6,12 @@
   <meta name="theme-color" content="#12221a">
   <meta name="description" content="Recorrido interactivo por el paisaje, la arquitectura y el plan maestro de Quintas de Otinapa.">
   <title>Quintas de Otinapa | Recorrido</title>
-  <link rel="stylesheet" href="./estilo.css?v=8-territorio">
+  <link rel="stylesheet" href="./estilo.css?v=9-escena">
   <link rel="icon" href="./media/logo-circular.png">
   <link rel="preload" href="./media/sierra.jpg" as="image">
-  <script src="./recorrido.js?v=8-territorio" defer></script>
-  <script src="./territorio.js?v=8-territorio" defer></script>
+  <script src="./recorrido.js?v=9-escena" defer></script>
+  <script src="./territorio.js?v=9-escena" defer></script>
+  <script src="./escena.js?v=9-escena" defer></script>
 </head>
 <body>
   <header class="top">
@@ -42,7 +43,7 @@
       <figure class="visual"><video class="motion-video" src="./media/lago.mp4" poster="./media/lago.jpg" muted loop playsinline preload="none" aria-label="Escena de kayak del video promocional"></video><figcaption>Escena del video del proyecto</figcaption></figure>
     </section>
 
-    <section id="territorio" class="slide terr" aria-labelledby="terr-titulo">
+    <section id="territorio" data-ov="./media/estudios/01-topografia.webp" class="slide terr" aria-labelledby="terr-titulo">
       <div class="terr-copy" id="t-copy">
         <p class="kicker">Análisis territorial · datos del predio</p>
         <p class="terr-num" id="t-num">01</p>
@@ -89,14 +90,13 @@
         <p class="body">Piedra, madera y cristal. Techumbres inclinadas y espacios de convivencia que miran al bosque.</p>
         <p class="fine">La propuesta reúne terrazas, salón de usos múltiples y áreas de descanso. El acceso al desarrollo retoma los mismos materiales y proporciones.</p>
         <div class="actions">
-          <button type="button" class="secondary" data-image="./media/modelo.gif" data-title="Casa Club · visualización en movimiento">Modelo en movimiento</button>
           <button type="button" class="secondary" data-image="./media/brochure-11.jpg" data-title="Casa Club · renders y vistas del modelo">Ver vistas del modelo</button>
         </div>
       </div>
       <figure class="visual"><div class="model-window"><img src="./media/casa-club.jpg" alt="Render actualizado de la Casa Club con techumbre inclinada y terraza entre pinos" loading="lazy"></div><figcaption>Render de la Casa Club · brochure actualizado</figcaption></figure>
     </section>
 
-    <section id="galeria" class="slide gallery" aria-labelledby="g-name">
+    <section id="galeria" data-ov="./media/arquitectura/el-cielo/cantilevered-forest-cabin-at-golden-hour-3-t.webp" class="slide gallery" aria-labelledby="g-name">
       <div class="g-head">
         <p class="kicker">Modelos de cabaña</p>
         <h2 id="g-name">Arquitectura</h2>
@@ -125,7 +125,7 @@
       </div>
     </section>
 
-    <section id="visor" class="slide visor-slide" aria-labelledby="visor-titulo">
+    <section id="visor" data-ov="./media/estudios/09-plan-maestro.webp" class="slide visor-slide" aria-labelledby="visor-titulo">
       <div class="visor-head">
         <div><p class="kicker">Disponibilidad en vivo</p><h2 id="visor-titulo">Visor de lotes</h2></div>
         <a class="button" href="../index.html" target="_blank" rel="noopener">Abrir visor completo</a>
