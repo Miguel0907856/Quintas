@@ -175,3 +175,5 @@ body.overview{overflow:hidden}
 .overview-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));max-width:none;padding-inline:max(clamp(24px,5vw,80px),calc((100vw - 1500px)/2))}
 .ov-card{background-color:#1a2a20}
 @media(max-width:680px){.overview-grid{grid-template-columns:1fr 1fr}}
+
+.pz-link{font-size:.78rem;color:var(--stone);text-decoration:none;white-space:nowrap;border:1px solid var(--line);border-radius:4px;padding:6px 10px;margin-left:8px}.pz-link:hover{color:#fff}@media(max-width:680px){.pz-link{display:none}}
