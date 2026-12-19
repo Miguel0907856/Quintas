@@ -1,0 +1,459 @@
+{
+ "generado": "2026-12-19",
+ "encuadre_utm13n": [
+  500105.0,
+  2670308.0,
+  502601.0,
+  2672988.0
+ ],
+ "viewBox": "0 0 2496 2680",
+ "predio_ha": 249.07,
+ "estudios": [
+  {
+   "id": "01",
+   "slug": "topografia",
+   "titulo": "Topografía",
+   "imagen": "media/estudios/01-topografia.webp",
+   "cifra": {
+    "valor": 55,
+    "decimales": 0,
+    "sufijo": " m"
+   },
+   "cifra_texto": "de desnivel en el predio, de 2,323 a 2,378 msnm",
+   "frase": "El 65 % del predio está entre 2,340 y 2,360 msnm: un lomerío suave, con pocas zonas abruptas.",
+   "leyenda_titulo": "Altitud (msnm)",
+   "leyenda": [
+    {
+     "color": "#33503c",
+     "etiqueta": "< 2,340 m",
+     "ha": 34.56,
+     "pct": 13.9
+    },
+    {
+     "color": "#5a7a55",
+     "etiqueta": "2,340 – 2,350 m",
+     "ha": 80.87,
+     "pct": 32.5
+    },
+    {
+     "color": "#8ea476",
+     "etiqueta": "2,350 – 2,360 m",
+     "ha": 81.53,
+     "pct": 32.7
+    },
+    {
+     "color": "#c2c99c",
+     "etiqueta": "2,360 – 2,370 m",
+     "ha": 39.67,
+     "pct": 15.9
+    },
+    {
+     "color": "#ece6c8",
+     "etiqueta": "> 2,370 m",
+     "ha": 12.46,
+     "pct": 5.0
+    }
+   ],
+   "nota": "Mínimo tomado en el percentil 0.01 del MDT: se excluye un hueco puntual de 35 m² (2,283.6 m) que no representa el terreno. Curvas cada 5 m, maestras cada 25 m.",
+   "fuente": "Modelo digital de terreno del proyecto (0.45 m), remuestreado a 2 m. Límite: polígono de escrituras (249.07 ha). UTM 13N, EPSG:32613."
+  },
+  {
+   "id": "02",
+   "slug": "pendientes",
+   "titulo": "Pendientes",
+   "imagen": "media/estudios/02-pendientes.webp",
+   "cifra": {
+    "valor": 88.7,
+    "decimales": 1,
+    "sufijo": " %"
+   },
+   "cifra_texto": "del predio tiene pendiente menor a 10 %",
+   "frase": "Casi nueve de cada diez metros del predio son terreno cómodo para construir y recorrer a pie.",
+   "extras": [
+    {
+     "valor": "15 de 789",
+     "texto": "lotes con pendiente media mayor a 15 %"
+    },
+    {
+     "valor": "3.7 %",
+     "texto": "del predio supera 15 % (9.2 ha)"
+    }
+   ],
+   "leyenda_titulo": "Pendiente",
+   "leyenda": [
+    {
+     "color": "#3d6b4a",
+     "etiqueta": "0–5 %",
+     "ha": 129.61,
+     "pct": 52.4
+    },
+    {
+     "color": "#8ea476",
+     "etiqueta": "5–10 %",
+     "ha": 89.87,
+     "pct": 36.3
+    },
+    {
+     "color": "#e0d49a",
+     "etiqueta": "10–15 %",
+     "ha": 18.85,
+     "pct": 7.6
+    },
+    {
+     "color": "#d9915a",
+     "etiqueta": "15–25 %",
+     "ha": 6.81,
+     "pct": 2.8
+    },
+    {
+     "color": "#b5523b",
+     "etiqueta": "> 25 %",
+     "ha": 2.44,
+     "pct": 1.0
+    }
+   ],
+   "lotes_mayor_15": [
+    {
+     "manzana": "M-22",
+     "lote": 1.0,
+     "pendiente_media_pct": 21.9,
+     "d": "M1554.4 1995.4 L1560.9 2038.9 L1557.5 2038.9 L1554.0 2038.9 L1550.6 2038.8 L1547.1 2038.8 L1543.7 2038.7 L1540.2 2038.6 L1536.8 2038.4 L1533.3 2038.2 L1529.9 2038.1 L1526.4 2037.8 L1523.0 2037.6 L1520.5 2031.8 L1511.3 2008.7 L1511.1 2008.3 L1554.4 1995.4 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 2.0,
+     "pendiente_media_pct": 19.2,
+     "d": "M1544.9 1959.1 L1554.4 1995.4 L1511.1 2008.3 L1502.1 1984.9 L1500.8 1982.5 L1499.6 1980.2 L1498.3 1977.8 L1496.9 1975.1 L1496.1 1973.7 L1544.9 1959.1 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 5.0,
+     "pendiente_media_pct": 18.6,
+     "d": "M1455.8 1919.2 L1454.5 1917.7 L1452.0 1914.6 L1449.5 1911.6 L1447.2 1908.7 L1445.0 1905.8 L1442.9 1903.1 L1440.8 1900.3 L1438.8 1897.6 L1436.7 1894.9 L1436.3 1894.4 L1493.8 1877.2 L1514.5 1901.7 L1455.8 1919.2 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 6.0,
+     "pendiente_media_pct": 18.6,
+     "d": "M1436.3 1894.4 L1434.7 1892.1 L1432.5 1889.3 L1430.2 1886.4 L1427.8 1883.4 L1425.2 1880.3 L1422.4 1877.0 L1419.4 1873.6 L1416.0 1870.0 L1413.9 1867.8 L1464.1 1852.8 L1493.8 1877.2 L1436.3 1894.4 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 4.0,
+     "pendiente_media_pct": 18.5,
+     "d": "M1477.1 1944.5 L1476.3 1943.4 L1473.1 1939.5 L1469.9 1935.6 L1466.6 1931.8 L1463.4 1928.1 L1460.3 1924.5 L1457.3 1921.0 L1455.8 1919.2 L1514.5 1901.7 L1531.4 1928.3 L1477.1 1944.5 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 7.0,
+     "pendiente_media_pct": 18.5,
+     "d": "M1413.9 1867.8 L1412.5 1866.4 L1408.9 1862.7 L1405.2 1858.9 L1401.6 1855.3 L1398.2 1851.8 L1394.9 1848.5 L1391.9 1845.4 L1389.3 1842.6 L1387.0 1840.1 L1384.9 1837.8 L1384.9 1837.7 L1427.7 1825.0 L1464.1 1852.8 L1413.9 1867.8 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 3.0,
+     "pendiente_media_pct": 18.3,
+     "d": "M1531.4 1928.3 L1544.9 1959.1 L1496.1 1973.7 L1495.3 1972.2 L1493.6 1969.1 L1491.8 1965.8 L1489.7 1962.4 L1487.5 1958.8 L1485.0 1955.1 L1482.3 1951.2 L1479.4 1947.4 L1477.1 1944.5 L1531.4 1928.3 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 21.0,
+     "pendiente_media_pct": 18.3,
+     "d": "M1364.2 1706.9 L1368.8 1713.8 L1373.2 1720.3 L1377.6 1726.5 L1381.9 1732.5 L1386.0 1738.1 L1386.0 1738.1 L1358.6 1746.3 L1316.1 1706.6 L1356.1 1694.6 L1359.3 1699.5 L1364.2 1706.9 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 20.0,
+     "pendiente_media_pct": 17.8,
+     "d": "M1342.5 1670.7 L1348.4 1681.8 L1354.0 1691.3 L1356.1 1694.6 L1316.1 1706.6 L1293.4 1669.2 L1335.7 1656.6 L1336.2 1657.7 L1342.5 1670.7 Z"
+    },
+    {
+     "manzana": "M-27",
+     "lote": 16.0,
+     "pendiente_media_pct": 17.5,
+     "d": "M721.7 1149.2 L711.6 1206.3 L670.9 1199.2 L680.3 1141.9 L721.7 1149.2 Z"
+    },
+    {
+     "manzana": "M-72",
+     "lote": 5.0,
+     "pendiente_media_pct": 17.2,
+     "d": "M1386.3 789.8 L1388.7 814.8 L1406.8 830.4 L1407.8 832.2 L1407.7 832.2 L1407.6 832.1 L1407.5 832.0 L1407.5 831.9 L1407.4 831.9 L1407.3 831.8 L1407.3 831.7 L1407.2 831.7 L1407.1 831.6 L1407.0 831.6 L1406.9 831.5 L1406.9 831.4 L1406.8 831.4 L1406.7 831.3 L1406.6 831.2 L1406.5 831.2 L1406.5 831.1 L1406.4 831.1 L1406.3 831.0 L1406.2 831.0 L1406.1 830.9 L1406.0 830.9 L1406.0 830.8 L1405.9 830.8 L1405.8 830.7 L1405.7 830.7 L1405.6 830.6 L1405.5 830.6 L1405.4 830.5 L1405.3 830.5 L1405.2 830.4 L1405.2 830.4 L1405.1 830.4 L1405.0 830.3 L1404.9 830.3 L1404.8 830.2 L1404.7 830.2 L1404.6 830.2 L1404.5 830.1 L1404.4 830.1 L1404.3 830.1 L1404.2 830.0 L1404.1 830.0 L1404.0 830.0 L1403.9 829.9 L1403.8 829.9 L1403.7 829.9 L1403.6 829.9 L1403.6 829.8 L1403.5 829.8 L1403.4 829.8 L1403.3 829.8 L1403.2 829.7 L1403.1 829.7 L1403.0 829.7 L1402.9 829.7 L1402.8 829.7 L1402.7 829.7 L1402.6 829.6 L1402.5 829.6 L1402.4 829.6 L1402.3 829.6 L1402.2 829.6 L1402.1 829.6 L1402.0 829.6 L1401.9 829.6 L1401.8 829.6 L1401.7 829.6 L1401.6 829.6 L1401.5 829.6 L1401.4 829.6 L1401.3 829.6 L1401.2 829.6 L1401.1 829.6 L1401.0 829.6 L1400.9 829.6 L1400.8 829.6 L1400.7 829.6 L1400.6 829.6 L1400.5 829.6 L1400.4 829.6 L1400.3 829.7 L1400.2 829.7 L1400.1 829.7 L1400.0 829.7 L1399.9 829.7 L1399.8 829.7 L1399.7 829.8 L1399.6 829.8 L1399.5 829.8 L1399.4 829.8 L1399.3 829.8 L1399.2 829.9 L1399.1 829.9 L1399.0 829.9 L1398.9 829.9 L1398.8 830.0 L1398.7 830.0 L1398.6 830.0 L1398.5 830.1 L1398.4 830.1 L1398.3 830.1 L1398.2 830.2 L1398.1 830.2 L1398.1 830.2 L1398.0 830.3 L1397.9 830.3 L1397.8 830.4 L1397.7 830.4 L1397.6 830.4 L1397.5 830.5 L1397.4 830.5 L1397.3 830.6 L1397.2 830.6 L1397.2 830.7 L1397.1 830.7 L1397.0 830.8 L1396.9 830.8 L1396.8 830.9 L1396.7 830.9 L1396.6 831.0 L1396.6 831.0 L1396.5 831.1 L1396.4 831.1 L1396.4 831.2 L1396.3 831.3 L1396.3 831.4 L1396.3 831.5 L1396.3 831.6 L1396.3 831.7 L1396.2 831.8 L1396.2 831.9 L1396.2 832.0 L1396.1 832.1 L1396.1 832.2 L1396.1 832.3 L1396.0 832.4 L1396.0 832.5 L1396.0 832.6 L1395.9 832.7 L1395.9 832.8 L1395.9 832.9 L1395.8 833.0 L1395.8 833.1 L1395.7 833.2 L1395.7 833.3 L1395.7 833.4 L1395.6 833.5 L1395.6 833.5 L1395.5 833.6 L1395.5 833.7 L1395.4 833.8 L1395.4 833.9 L1395.3 834.0 L1395.3 834.1 L1395.2 834.2 L1395.2 834.3 L1395.1 834.3 L1395.1 834.4 L1395.0 834.5 L1395.0 834.6 L1394.9 834.7 L1394.8 834.8 L1394.8 834.8 L1394.7 834.9 L1394.7 835.0 L1394.6 835.1 L1394.5 835.2 L1394.5 835.3 L1394.4 835.3 L1394.4 835.4 L1394.3 835.5 L1394.2 835.6 L1394.2 835.6 L1394.1 835.7 L1394.0 835.8 L1394.0 835.9 L1393.9 835.9 L1393.8 836.0 L1393.7 836.1 L1393.7 836.2 L1393.6 836.2 L1393.5 836.3 L1383.2 844.3 L1374.0 852.5 L1367.8 859.1 L1359.2 824.0 L1356.4 785.6 L1360.7 766.6 L1386.3 789.8 Z"
+    },
+    {
+     "manzana": "M-50",
+     "lote": 8.0,
+     "pendiente_media_pct": 16.8,
+     "d": "M727.0 1188.4 L766.4 1195.4 L762.0 1220.0 L722.6 1213.0 L727.0 1188.4 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 30.0,
+     "pendiente_media_pct": 16.7,
+     "d": "M1598.3 1993.8 L1598.6 2005.7 L1598.8 2017.6 L1598.8 2029.5 L1598.8 2037.3 L1595.4 2037.6 L1591.9 2037.8 L1588.5 2038.0 L1585.0 2038.2 L1581.6 2038.4 L1578.2 2038.5 L1574.7 2038.6 L1571.3 2038.7 L1567.8 2038.8 L1564.4 2038.9 L1560.9 2038.9 L1554.4 1995.4 L1597.7 1982.4 L1598.3 1993.8 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 8.0,
+     "pendiente_media_pct": 16.3,
+     "d": "M1389.2 1792.0 L1427.7 1825.0 L1384.9 1837.7 L1383.0 1835.6 L1381.2 1833.6 L1379.3 1831.8 L1377.5 1829.9 L1375.6 1828.2 L1373.6 1826.6 L1371.6 1825.0 L1369.6 1823.5 L1367.6 1822.1 L1365.7 1820.6 L1363.9 1819.1 L1362.2 1817.6 L1360.6 1816.0 L1359.0 1814.3 L1357.5 1812.3 L1356.0 1810.2 L1354.4 1808.0 L1352.9 1805.6 L1351.4 1803.3 L1389.2 1792.0 Z"
+    },
+    {
+     "manzana": "M-22",
+     "lote": 9.0,
+     "pendiente_media_pct": 15.5,
+     "d": "M1358.6 1746.3 L1389.2 1792.0 L1351.4 1803.3 L1351.4 1803.2 L1349.8 1800.6 L1348.2 1798.0 L1346.6 1795.4 L1345.0 1792.9 L1343.5 1790.4 L1342.1 1787.9 L1340.8 1785.5 L1339.6 1783.1 L1338.6 1780.7 L1337.8 1778.4 L1337.1 1776.0 L1336.6 1773.5 L1336.1 1770.9 L1335.7 1768.2 L1335.2 1765.5 L1334.6 1762.8 L1333.9 1760.1 L1332.9 1757.4 L1331.4 1754.8 L1331.1 1754.4 L1358.6 1746.3 Z"
+    }
+   ],
+   "fuente": "Pendiente en % calculada en ArcGIS Pro (Slope) sobre el MDT del proyecto remuestreado a 2 m; pendiente media por lote con Zonal Statistics. Lotes: proyecto.js (789)."
+  },
+  {
+   "id": "03",
+   "slug": "hidrologia",
+   "titulo": "Hidrología",
+   "imagen": "media/estudios/03-hidrologia.webp",
+   "cifra": {
+    "valor": 2.1,
+    "decimales": 1,
+    "sufijo": " %"
+   },
+   "cifra_texto": "del predio con más de 5 cm de agua en una tormenta de 50 años (5.2 ha)",
+   "frase": "El agua de una tormenta extraordinaria corre por cauces definidos; el resto del predio queda seco.",
+   "extras": [
+    {
+     "valor": "0.47 m",
+     "texto": "tirante percentil 95 en la zona mojada"
+    },
+    {
+     "valor": "2.98 m/s",
+     "texto": "velocidad percentil 95 en la zona mojada"
+    },
+    {
+     "valor": "4 · 4.9 ha",
+     "texto": "cuerpos de agua del proyecto"
+    }
+   ],
+   "leyenda_titulo": "Tirante máximo Tr50",
+   "leyenda": [
+    {
+     "color": "#cfe3ea",
+     "etiqueta": "0.05 – 0.10 m",
+     "ha": 3.06
+    },
+    {
+     "color": "#8fc1d4",
+     "etiqueta": "0.10 – 0.25 m",
+     "ha": 1.5
+    },
+    {
+     "color": "#4f97b8",
+     "etiqueta": "0.25 – 0.50 m",
+     "ha": 0.46
+    },
+    {
+     "color": "#2a6a96",
+     "etiqueta": "0.50 – 1.00 m",
+     "ha": 0.22
+    },
+    {
+     "color": "#173f6b",
+     "etiqueta": "> 1.00 m",
+     "ha": 0.01
+    }
+   ],
+   "nota": "Celdas con tirante máximo > 0.05 m; velocidad evaluada solo en esas celdas (sin el máximo crudo).",
+   "fuente": "Modelación hidráulica 2D del proyecto en Iber, periodo de retorno de 50 años (tirante y velocidad máximos, celda 2 m)."
+  },
+  {
+   "id": "04",
+   "slug": "vegetacion",
+   "titulo": "Vegetación",
+   "imagen": "media/estudios/04-vegetacion.webp",
+   "cifra": {
+    "valor": 19.8,
+    "decimales": 1,
+    "sufijo": " %"
+   },
+   "cifra_texto": "del predio es bosque de pino y pino-encino",
+   "frase": "Una quinta parte del predio es bosque; el resto es pastizal abierto, con vistas largas a la sierra.",
+   "extras": [
+    {
+     "valor": "54.8 %",
+     "texto": "zonificado como área no forestal (CONAFOR)"
+    },
+    {
+     "valor": "25.3 %",
+     "texto": "zonificado para restauración (CONAFOR)"
+    }
+   ],
+   "leyenda_titulo": "Uso de suelo y vegetación",
+   "leyenda": [
+    {
+     "color": "#c9b87a",
+     "etiqueta": "Pastizal inducido",
+     "ha": 199.8,
+     "pct": 80.2
+    },
+    {
+     "color": "#56804f",
+     "etiqueta": "Bosque de pino-encino",
+     "ha": 26.07,
+     "pct": 10.5
+    },
+    {
+     "color": "#2c583c",
+     "etiqueta": "Bosque de pino",
+     "ha": 23.21,
+     "pct": 9.3
+    }
+   ],
+   "fuente": "INEGI, Uso de suelo y vegetación Serie VI (1:250 000); CONAFOR, Zonificación forestal. Recortes al predio."
+  },
+  {
+   "id": "05",
+   "slug": "clima",
+   "titulo": "Clima",
+   "imagen": null,
+   "cifra": {
+    "valor": 11.5,
+    "decimales": 1,
+    "sufijo": " °C"
+   },
+   "cifra_texto": "temperatura media anual (normal 1991–2020)",
+   "frase": "Clima templado de montaña: días frescos todo el año y lluvias concentradas de junio a septiembre.",
+   "extras": [
+    {
+     "valor": "681.6 mm",
+     "texto": "de lluvia al año; 79.7 % cae de junio a septiembre"
+    },
+    {
+     "valor": "-15 °C",
+     "texto": "mínima diaria extrema registrada (enero de 2006 y marzo de 2008)"
+    },
+    {
+     "valor": "88 mm",
+     "texto": "lluvia máxima en 24 h registrada"
+    }
+   ],
+   "climograma": {
+    "meses": [
+     "ENE",
+     "FEB",
+     "MAR",
+     "ABR",
+     "MAY",
+     "JUN",
+     "JUL",
+     "AGO",
+     "SEP",
+     "OCT",
+     "NOV",
+     "DIC"
+    ],
+    "tmax": [
+     16.7,
+     17.9,
+     19.9,
+     22.4,
+     24.0,
+     23.4,
+     21.1,
+     20.6,
+     19.5,
+     19.9,
+     19.0,
+     17.2
+    ],
+    "tmin": [
+     -3.2,
+     -1.4,
+     0.0,
+     2.4,
+     4.6,
+     7.5,
+     7.7,
+     7.2,
+     6.9,
+     3.5,
+     0.2,
+     -1.8
+    ],
+    "tmed": [
+     6.7,
+     8.3,
+     9.9,
+     12.4,
+     14.3,
+     15.5,
+     14.4,
+     13.9,
+     13.2,
+     11.7,
+     9.6,
+     7.7
+    ],
+    "lluvia": [
+     17.4,
+     16.1,
+     8.9,
+     4.3,
+     9.4,
+     91.6,
+     162.9,
+     156.1,
+     132.7,
+     43.3,
+     17.4,
+     21.5
+    ]
+   },
+   "fuente": "SMN-CONAGUA, Normal climatológica 1991–2020, estación 10051 Otinapa (2,400 msnm), a 11.7 km del predio."
+  },
+  {
+   "id": "09",
+   "slug": "plan-maestro",
+   "titulo": "Plan maestro",
+   "imagen": "media/estudios/09-plan-maestro.webp",
+   "cifra": {
+    "valor": 789,
+    "decimales": 0,
+    "sufijo": " lotes"
+   },
+   "cifra_texto": "en 86 manzanas, sobre 152.9 ha",
+   "frase": "Casi el 40 % del predio se queda fuera de los lotes: lagos, áreas verdes, reservas y vialidades.",
+   "leyenda_titulo": "Usos del plan maestro",
+   "leyenda": [
+    {
+     "color": "#d4e1bd",
+     "etiqueta": "Lotes residenciales",
+     "ha": 152.89,
+     "pct": 61.4
+    },
+    {
+     "color": "#56804f",
+     "etiqueta": "Áreas verdes y reservas",
+     "ha": 29.48,
+     "pct": 11.8
+    },
+    {
+     "color": "#4f97b8",
+     "etiqueta": "Cuerpos de agua",
+     "ha": 4.9,
+     "pct": 2.0
+    },
+    {
+     "color": "#d6aa60",
+     "etiqueta": "Amenidades y hospitalidad",
+     "ha": 14.79,
+     "pct": 5.9
+    },
+    {
+     "color": "#787f70",
+     "etiqueta": "Vialidades",
+     "ha": 46.82,
+     "pct": 18.8
+    }
+   ],
+   "fuente": "Plan maestro del proyecto (proyecto.js: 789 lotes y 71 usos); vialidades interpretadas (VIALIDADES_FINAL)."
+  }
+ ]
+}

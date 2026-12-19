@@ -93,11 +93,12 @@ function openViewer(title, element) {
   updateMotion();
   $('close').focus();
 }
+window.quintasOpenViewer = openViewer;
 for (const button of document.querySelectorAll('[data-map]')) {
   button.onclick = () => {
     const frame = document.createElement('iframe');
     frame.title = 'Visor de lotes de Quintas de Otinapa';
-    frame.src = '../';
+    frame.src = '../index.html?modo=asesor';
     frame.allow = 'geolocation';
     frame.className = 'map-frame';
     openViewer('Visor interactivo de Quintas de Otinapa', frame);

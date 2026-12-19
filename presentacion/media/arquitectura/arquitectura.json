@@ -1,0 +1,620 @@
+{
+ "modelos": [
+  {
+   "id": "el-cielo",
+   "nombre": "Cabaña El Cielo",
+   "portada": "el-cielo/cantilevered-forest-cabin-at-golden-hour-3.webp",
+   "imagenes": [
+    {
+     "archivo": "el-cielo/cantilevered-forest-cabin-at-golden-hour-3.webp",
+     "miniatura": "el-cielo/cantilevered-forest-cabin-at-golden-hour-3-t.webp",
+     "tipo": "exterior",
+     "ancho": 1710,
+     "alto": 920,
+     "kb": 523,
+     "kb_mini": 101
+    },
+    {
+     "archivo": "el-cielo/cantilevered-forest-cabin-at-golden-hour-4.webp",
+     "miniatura": "el-cielo/cantilevered-forest-cabin-at-golden-hour-4-t.webp",
+     "tipo": "exterior",
+     "ancho": 1782,
+     "alto": 883,
+     "kb": 384,
+     "kb_mini": 69
+    },
+    {
+     "archivo": "el-cielo/cantilevered-forest-cabin-at-golden-hour.webp",
+     "miniatura": "el-cielo/cantilevered-forest-cabin-at-golden-hour-t.webp",
+     "tipo": "exterior",
+     "ancho": 1714,
+     "alto": 918,
+     "kb": 415,
+     "kb_mini": 78
+    },
+    {
+     "archivo": "el-cielo/cantilevered-hillside-cabin-at-golden-hour-1.webp",
+     "miniatura": "el-cielo/cantilevered-hillside-cabin-at-golden-hour-1-t.webp",
+     "tipo": "exterior",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 325,
+     "kb_mini": 76
+    },
+    {
+     "archivo": "el-cielo/golden-hour-elevated-forest-retreat.webp",
+     "miniatura": "el-cielo/golden-hour-elevated-forest-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1715,
+     "alto": 917,
+     "kb": 482,
+     "kb_mini": 93
+    },
+    {
+     "archivo": "el-cielo/golden-hour-forest-cabin-retreat.webp",
+     "miniatura": "el-cielo/golden-hour-forest-cabin-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1705,
+     "alto": 922,
+     "kb": 495,
+     "kb_mini": 98
+    },
+    {
+     "archivo": "el-cielo/modern-forest-cabin-retreat.webp",
+     "miniatura": "el-cielo/modern-forest-cabin-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 468,
+     "kb_mini": 100
+    },
+    {
+     "archivo": "el-cielo/modern-rustic-cabin-bedroom-retreat.webp",
+     "miniatura": "el-cielo/modern-rustic-cabin-bedroom-retreat-t.webp",
+     "tipo": "interior",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 272,
+     "kb_mini": 62
+    },
+    {
+     "archivo": "el-cielo/modern-rustic-house-floor-plan.webp",
+     "miniatura": "el-cielo/modern-rustic-house-floor-plan-t.webp",
+     "tipo": "planta",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 371,
+     "kb_mini": 64
+    },
+    {
+     "archivo": "el-cielo/brochure.webp",
+     "miniatura": "el-cielo/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1224,
+     "alto": 1285,
+     "kb": 468,
+     "kb_mini": 131
+    }
+   ]
+  },
+  {
+   "id": "el-refugio",
+   "nombre": "Cabaña El Refugio",
+   "portada": "el-refugio/golden-hour-countryside-retreat.webp",
+   "imagenes": [
+    {
+     "archivo": "el-refugio/golden-hour-countryside-retreat.webp",
+     "miniatura": "el-refugio/golden-hour-countryside-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 301,
+     "kb_mini": 62
+    },
+    {
+     "archivo": "el-refugio/golden-hour-mountain-retreat.webp",
+     "miniatura": "el-refugio/golden-hour-mountain-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 365,
+     "kb_mini": 76
+    },
+    {
+     "archivo": "el-refugio/modern-mountain-cabin-at-golden-hour.webp",
+     "miniatura": "el-refugio/modern-mountain-cabin-at-golden-hour-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 343,
+     "kb_mini": 72
+    },
+    {
+     "archivo": "el-refugio/modern-mountain-cabin-in-sunlit-meadow.webp",
+     "miniatura": "el-refugio/modern-mountain-cabin-in-sunlit-meadow-t.webp",
+     "tipo": "exterior",
+     "ancho": 1681,
+     "alto": 936,
+     "kb": 321,
+     "kb_mini": 66
+    },
+    {
+     "archivo": "el-refugio/modern-rustic-forest-retreat.webp",
+     "miniatura": "el-refugio/modern-rustic-forest-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 359,
+     "kb_mini": 76
+    },
+    {
+     "archivo": "el-refugio/rustic-mountain-house-and-stone-fence.webp",
+     "miniatura": "el-refugio/rustic-mountain-house-and-stone-fence-t.webp",
+     "tipo": "exterior",
+     "ancho": 1676,
+     "alto": 938,
+     "kb": 307,
+     "kb_mini": 64
+    },
+    {
+     "archivo": "el-refugio/cozy-modern-spa-bathroom-interior.webp",
+     "miniatura": "el-refugio/cozy-modern-spa-bathroom-interior-t.webp",
+     "tipo": "interior",
+     "ancho": 1671,
+     "alto": 941,
+     "kb": 160,
+     "kb_mini": 36
+    },
+    {
+     "archivo": "el-refugio/golden-rustic-kitchen-haven.webp",
+     "miniatura": "el-refugio/golden-rustic-kitchen-haven-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 173,
+     "kb_mini": 38
+    },
+    {
+     "archivo": "el-refugio/golden-sunlight-in-a-rustic-loft.webp",
+     "miniatura": "el-refugio/golden-sunlight-in-a-rustic-loft-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 214,
+     "kb_mini": 50
+    },
+    {
+     "archivo": "el-refugio/rustic-mountain-kitchen-and-dining-retreat.webp",
+     "miniatura": "el-refugio/rustic-mountain-kitchen-and-dining-retreat-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 222,
+     "kb_mini": 46
+    },
+    {
+     "archivo": "el-refugio/sunlit-mountain-cabin-bedroom.webp",
+     "miniatura": "el-refugio/sunlit-mountain-cabin-bedroom-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 209,
+     "kb_mini": 47
+    },
+    {
+     "archivo": "el-refugio/sunlit-rustic-loft-overlooking-the-lake.webp",
+     "miniatura": "el-refugio/sunlit-rustic-loft-overlooking-the-lake-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 224,
+     "kb_mini": 48
+    },
+    {
+     "archivo": "el-refugio/sunlit-rustic-loft-retreat.webp",
+     "miniatura": "el-refugio/sunlit-rustic-loft-retreat-t.webp",
+     "tipo": "interior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 220,
+     "kb_mini": 46
+    },
+    {
+     "archivo": "el-refugio/brochure.webp",
+     "miniatura": "el-refugio/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1223,
+     "alto": 1286,
+     "kb": 426,
+     "kb_mini": 118
+    }
+   ]
+  },
+  {
+   "id": "forest-brick",
+   "nombre": "Cabaña Forest Brick",
+   "portada": "forest-brick/golden-hour-hillside-glass-cabin.webp",
+   "imagenes": [
+    {
+     "archivo": "forest-brick/golden-hour-hillside-glass-cabin.webp",
+     "miniatura": "forest-brick/golden-hour-hillside-glass-cabin-t.webp",
+     "tipo": "exterior",
+     "ancho": 1857,
+     "alto": 847,
+     "kb": 378,
+     "kb_mini": 70
+    },
+    {
+     "archivo": "forest-brick/luxury-cantilevered-forest-retreat.webp",
+     "miniatura": "forest-brick/luxury-cantilevered-forest-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1676,
+     "alto": 939,
+     "kb": 373,
+     "kb_mini": 81
+    },
+    {
+     "archivo": "forest-brick/luxury-mountain-terrace-at-golden-hour.webp",
+     "miniatura": "forest-brick/luxury-mountain-terrace-at-golden-hour-t.webp",
+     "tipo": "exterior",
+     "ancho": 1673,
+     "alto": 940,
+     "kb": 259,
+     "kb_mini": 57
+    },
+    {
+     "archivo": "forest-brick/modern-forest-hillside-cabin-retreat.webp",
+     "miniatura": "forest-brick/modern-forest-hillside-cabin-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1674,
+     "alto": 939,
+     "kb": 402,
+     "kb_mini": 84
+    },
+    {
+     "archivo": "forest-brick/modern-mountain-lodge-terrace.webp",
+     "miniatura": "forest-brick/modern-mountain-lodge-terrace-t.webp",
+     "tipo": "exterior",
+     "ancho": 1677,
+     "alto": 938,
+     "kb": 248,
+     "kb_mini": 55
+    },
+    {
+     "archivo": "forest-brick/warm-rustic-terrace-overlooking-mountain-pines.webp",
+     "miniatura": "forest-brick/warm-rustic-terrace-overlooking-mountain-pines-t.webp",
+     "tipo": "exterior",
+     "ancho": 1690,
+     "alto": 931,
+     "kb": 226,
+     "kb_mini": 51
+    },
+    {
+     "archivo": "forest-brick/brochure.webp",
+     "miniatura": "forest-brick/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1223,
+     "alto": 1286,
+     "kb": 333,
+     "kb_mini": 90
+    }
+   ]
+  },
+  {
+   "id": "fortaleza",
+   "nombre": "Cabaña Fortaleza",
+   "portada": "fortaleza/golden-hour-modern-forest-cabin.webp",
+   "imagenes": [
+    {
+     "archivo": "fortaleza/golden-hour-modern-forest-cabin.webp",
+     "miniatura": "fortaleza/golden-hour-modern-forest-cabin-t.webp",
+     "tipo": "exterior",
+     "ancho": 1515,
+     "alto": 1038,
+     "kb": 333,
+     "kb_mini": 82
+    },
+    {
+     "archivo": "fortaleza/golden-hour-modern-rustic-cabin.webp",
+     "miniatura": "fortaleza/golden-hour-modern-rustic-cabin-t.webp",
+     "tipo": "exterior",
+     "ancho": 1515,
+     "alto": 1038,
+     "kb": 331,
+     "kb_mini": 86
+    },
+    {
+     "archivo": "fortaleza/golden-hour-rustic-mountain-cabin.webp",
+     "miniatura": "fortaleza/golden-hour-rustic-mountain-cabin-t.webp",
+     "tipo": "exterior",
+     "ancho": 1515,
+     "alto": 1038,
+     "kb": 390,
+     "kb_mini": 97
+    },
+    {
+     "archivo": "fortaleza/cozy-modern-rustic-fireplace-living-room.webp",
+     "miniatura": "fortaleza/cozy-modern-rustic-fireplace-living-room-t.webp",
+     "tipo": "interior",
+     "ancho": 1462,
+     "alto": 1076,
+     "kb": 233,
+     "kb_mini": 56
+    },
+    {
+     "archivo": "fortaleza/sunlit-modern-rustic-kitchen-retreat.webp",
+     "miniatura": "fortaleza/sunlit-modern-rustic-kitchen-retreat-t.webp",
+     "tipo": "interior",
+     "ancho": 1445,
+     "alto": 1089,
+     "kb": 199,
+     "kb_mini": 52
+    },
+    {
+     "archivo": "fortaleza/sunlit-rustic-dining-room-retreat.webp",
+     "miniatura": "fortaleza/sunlit-rustic-dining-room-retreat-t.webp",
+     "tipo": "interior",
+     "ancho": 1495,
+     "alto": 1052,
+     "kb": 183,
+     "kb_mini": 52
+    },
+    {
+     "archivo": "fortaleza/sunlit-rustic-twin-bedroom.webp",
+     "miniatura": "fortaleza/sunlit-rustic-twin-bedroom-t.webp",
+     "tipo": "interior",
+     "ancho": 1445,
+     "alto": 1089,
+     "kb": 214,
+     "kb_mini": 56
+    },
+    {
+     "archivo": "fortaleza/brochure.webp",
+     "miniatura": "fortaleza/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1223,
+     "alto": 1286,
+     "kb": 421,
+     "kb_mini": 121
+    }
+   ]
+  },
+  {
+   "id": "mirador-otinapa-paraiso",
+   "nombre": "Cabañas Mirador, Otinapa y Paraíso",
+   "portada": "mirador-otinapa-paraiso/golden-hour-a-frame-forest-cabin.webp",
+   "imagenes": [
+    {
+     "archivo": "mirador-otinapa-paraiso/golden-hour-a-frame-forest-cabin.webp",
+     "miniatura": "mirador-otinapa-paraiso/golden-hour-a-frame-forest-cabin-t.webp",
+     "tipo": "exterior",
+     "ancho": 1620,
+     "alto": 971,
+     "kb": 403,
+     "kb_mini": 89
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/sunlit-rustic-cabin-in-pine-forest.webp",
+     "miniatura": "mirador-otinapa-paraiso/sunlit-rustic-cabin-in-pine-forest-t.webp",
+     "tipo": "exterior",
+     "ancho": 1639,
+     "alto": 959,
+     "kb": 382,
+     "kb_mini": 86
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/sunlit-rustic-cabin-in-the-pines.webp",
+     "miniatura": "mirador-otinapa-paraiso/sunlit-rustic-cabin-in-the-pines-t.webp",
+     "tipo": "exterior",
+     "ancho": 1752,
+     "alto": 897,
+     "kb": 464,
+     "kb_mini": 89
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/cabana-mirador-cozy-forest-loft.webp",
+     "miniatura": "mirador-otinapa-paraiso/cabana-mirador-cozy-forest-loft-t.webp",
+     "tipo": "planta",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 340,
+     "kb_mini": 75
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/cabana-otinapa-planta-baja-en-el-bosque.webp",
+     "miniatura": "mirador-otinapa-paraiso/cabana-otinapa-planta-baja-en-el-bosque-t.webp",
+     "tipo": "planta",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 498,
+     "kb_mini": 91
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/isometric-cabin-paradise-floorplan.webp",
+     "miniatura": "mirador-otinapa-paraiso/isometric-cabin-paradise-floorplan-t.webp",
+     "tipo": "planta",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 471,
+     "kb_mini": 90
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/rustic-cabin-loft-floor-plan.webp",
+     "miniatura": "mirador-otinapa-paraiso/rustic-cabin-loft-floor-plan-t.webp",
+     "tipo": "planta",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 357,
+     "kb_mini": 71
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/rustic-forest-cabin-floor-plan.webp",
+     "miniatura": "mirador-otinapa-paraiso/rustic-forest-cabin-floor-plan-t.webp",
+     "tipo": "planta",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 479,
+     "kb_mini": 85
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/brochure.webp",
+     "miniatura": "mirador-otinapa-paraiso/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 349,
+     "kb_mini": 72
+    },
+    {
+     "archivo": "mirador-otinapa-paraiso/tres-cabanas.webp",
+     "miniatura": "mirador-otinapa-paraiso/tres-cabanas-t.webp",
+     "tipo": "brochure",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 347,
+     "kb_mini": 67
+    }
+   ]
+  },
+  {
+   "id": "outdoor-kitchen",
+   "nombre": "Outdoor Kitchen",
+   "portada": "outdoor-kitchen/golden-hour-garden-lounge-retreat.webp",
+   "imagenes": [
+    {
+     "archivo": "outdoor-kitchen/golden-hour-garden-lounge-retreat.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-garden-lounge-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 402,
+     "kb_mini": 83
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-garden-pavilion-retreat-1.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-garden-pavilion-retreat-1-t.webp",
+     "tipo": "exterior",
+     "ancho": 1677,
+     "alto": 938,
+     "kb": 407,
+     "kb_mini": 82
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-garden-pavilion-retreat.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-garden-pavilion-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 940,
+     "kb": 379,
+     "kb_mini": 80
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion-t.webp",
+     "tipo": "exterior",
+     "ancho": 1675,
+     "alto": 939,
+     "kb": 279,
+     "kb_mini": 64
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-lakeside-fire-pit-retreat.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-lakeside-fire-pit-retreat-t.webp",
+     "tipo": "exterior",
+     "ancho": 1674,
+     "alto": 940,
+     "kb": 313,
+     "kb_mini": 65
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-modern-patio-kitchen.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-modern-patio-kitchen-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 176,
+     "kb_mini": 42
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-outdoor-kitchen-pavilion.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-outdoor-kitchen-pavilion-t.webp",
+     "tipo": "exterior",
+     "ancho": 1673,
+     "alto": 940,
+     "kb": 156,
+     "kb_mini": 37
+    },
+    {
+     "archivo": "outdoor-kitchen/golden-hour-slatted-pavilion-dining.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-slatted-pavilion-dining-t.webp",
+     "tipo": "exterior",
+     "ancho": 1672,
+     "alto": 941,
+     "kb": 206,
+     "kb_mini": 49
+    },
+    {
+     "archivo": "outdoor-kitchen/luxurious-sunlit-outdoor-kitchen.webp",
+     "miniatura": "outdoor-kitchen/luxurious-sunlit-outdoor-kitchen-t.webp",
+     "tipo": "exterior",
+     "ancho": 1690,
+     "alto": 931,
+     "kb": 189,
+     "kb_mini": 42
+    },
+    {
+     "archivo": "outdoor-kitchen/brochure.webp",
+     "miniatura": "outdoor-kitchen/brochure-t.webp",
+     "tipo": "brochure",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 368,
+     "kb_mini": 72
+    }
+   ]
+  },
+  {
+   "id": "bardas",
+   "nombre": "Bardas y cercados",
+   "portada": "bardas/0-40.webp",
+   "imagenes": [
+    {
+     "archivo": "bardas/0-40.webp",
+     "miniatura": "bardas/0-40-t.webp",
+     "tipo": "barda",
+     "ancho": 1920,
+     "alto": 1080,
+     "kb": 328,
+     "kb_mini": 60
+    },
+    {
+     "archivo": "bardas/cochera-y-puerta-de-entrada.webp",
+     "miniatura": "bardas/cochera-y-puerta-de-entrada-t.webp",
+     "tipo": "barda",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 436,
+     "kb_mini": 83
+    },
+    {
+     "archivo": "bardas/opciones-de-bardeado.webp",
+     "miniatura": "bardas/opciones-de-bardeado-t.webp",
+     "tipo": "barda",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 433,
+     "kb_mini": 82
+    },
+    {
+     "archivo": "bardas/otras-opciones-de-cercado-1.webp",
+     "miniatura": "bardas/otras-opciones-de-cercado-1-t.webp",
+     "tipo": "barda",
+     "ancho": 1536,
+     "alto": 1024,
+     "kb": 395,
+     "kb_mini": 78
+    }
+   ]
+  }
+ ]
+}

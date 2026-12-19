@@ -10,7 +10,10 @@ const uses = features.filter(f => f.properties.capa === 'uso');
 const colors = {'Disponible': '#9fbfc5', 'Apartado': '#f2b134', 'Vendido': '#ea776f'};
 const saleStates = {sold: 'Vendido', reserved: 'Apartado', unsold: 'Disponible'};
 const stateOf = {'Vendido': 'sold', 'Apartado': 'reserved', 'Disponible': 'unsold'};
+// ?modo=asesor: visor de solo lectura (oculta "Cambiar estado"; el PIN sigue siendo obligatorio en el visor normal).
+const modoAsesor = new URLSearchParams(location.search).get('modo') === 'asesor';
 const salesEndpoint = window.quintasSalesEndpoint;
+const puedeEditar = !modoAsesor && !!salesEndpoint;
 const salesCacheKey = 'quintas-estados-compartidos-v1';
 let sales = {};
 try { sales = JSON.parse(localStorage.getItem(salesCacheKey)) || {}; } catch {}
@@ -197,7 +200,7 @@ function drawParcelLabels() {
 }
 function showFeature(feature, center = false, announce = true) {
   selected = feature;
-  $('edit-status').hidden = !salesEndpoint || feature?.properties.capa !== 'lote';
+  $('edit-status').hidden = !puedeEditar || feature?.properties.capa !== 'lote';
   const section = $('details');
   section.replaceChildren();
   section.hidden = !feature;
@@ -502,7 +505,7 @@ $('share-app').onclick = async () => {
   }
 };
 $('edit-status').onclick = () => {
-  if (!salesEndpoint || saving || selected?.properties.capa !== 'lote') return;
+  if (!puedeEditar || saving || selected?.properties.capa !== 'lote') return;
   editId = selected.properties.id;
   $('status-lot').textContent = lotName(selected.properties);
   $('sales-status').value = stateOf[currentStatus(selected)];
@@ -515,7 +518,7 @@ statusDialog.addEventListener('cancel', event => { if (saving) event.preventDefa
 statusDialog.addEventListener('close', () => { $('sales-pin').value = ''; });
 $('status-form').onsubmit = async event => {
   event.preventDefault();
-  if (!salesEndpoint || saving || !editId) return;
+  if (!puedeEditar || saving || !editId) return;
   const pin = $('sales-pin').value;
   const state = $('sales-status').value;
   $('sales-pin').value = '';

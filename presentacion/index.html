@@ -6,16 +6,17 @@
   <meta name="theme-color" content="#12221a">
   <meta name="description" content="Recorrido interactivo por el paisaje, la arquitectura y el plan maestro de Quintas de Otinapa.">
   <title>Quintas de Otinapa | Recorrido</title>
-  <link rel="stylesheet" href="./estilo.css?v=7-capitulos">
+  <link rel="stylesheet" href="./estilo.css?v=8-territorio">
   <link rel="icon" href="./media/logo-circular.png">
   <link rel="preload" href="./media/sierra.jpg" as="image">
-  <script src="./recorrido.js?v=7-capitulos" defer></script>
+  <script src="./recorrido.js?v=8-territorio" defer></script>
+  <script src="./territorio.js?v=8-territorio" defer></script>
 </head>
 <body>
   <header class="top">
     <a class="brand" href="#bienvenida"><img src="./media/logo-circular.png" width="46" height="46" alt=""><span>Quintas de Otinapa</span></a>
     <nav aria-label="Capítulos">
-      <a href="#bienvenida">Inicio</a><a href="#paisaje">Paisaje</a><a href="#experiencias">Experiencias</a><a href="#arquitectura">Arquitectura</a><a href="#plan">Plan maestro</a><a href="#lotes">Lotes</a><a href="#visita">Visita</a>
+      <a href="#bienvenida">Inicio</a><a href="#paisaje">Paisaje</a><a href="#territorio">Territorio</a><a href="#experiencias">Experiencias</a><a href="#arquitectura">Arquitectura</a><a href="#galeria">Modelos</a><a href="#plan">Plan maestro</a><a href="#visor">Visor</a><a href="#lotes">Lotes</a><a href="#visita">Visita</a>
     </nav>
   </header>
 
@@ -41,6 +42,30 @@
       <figure class="visual"><video class="motion-video" src="./media/lago.mp4" poster="./media/lago.jpg" muted loop playsinline preload="none" aria-label="Escena de kayak del video promocional"></video><figcaption>Escena del video del proyecto</figcaption></figure>
     </section>
 
+    <section id="territorio" class="slide terr" aria-labelledby="terr-titulo">
+      <div class="terr-copy" id="t-copy">
+        <p class="kicker">Análisis territorial · datos del predio</p>
+        <p class="terr-num" id="t-num">01</p>
+        <h2 id="terr-titulo">Topografía</h2>
+        <p class="terr-fig" id="t-fig" aria-live="polite">&nbsp;</p>
+        <p class="terr-figtxt" id="t-figtxt"></p>
+        <p class="terr-frase" id="t-frase"></p>
+        <div class="terr-extras" id="t-extras"></div>
+        <ul class="terr-legend" id="t-legend"></ul>
+        <button type="button" class="secondary" id="t-video" hidden>Ver la simulación de la tormenta Tr50</button>
+        <p class="terr-src" id="t-src"></p>
+      </div>
+      <div class="terr-side">
+        <div class="terr-tabs" id="t-tabs" role="tablist" aria-label="Estudios territoriales"></div>
+        <div class="terr-stage" id="t-stage">
+          <div class="terr-maps" id="t-maps"></div>
+          <div class="terr-over" id="t-over"></div>
+          <div class="terr-climo" id="t-climo"></div>
+          <p class="terr-tip" id="t-tip" role="status" hidden></p>
+        </div>
+        <div class="terr-nav"><button type="button" id="t-prev" aria-label="Estudio anterior">←</button><span id="t-count"></span><button type="button" id="t-next" aria-label="Estudio siguiente">→</button></div>
+      </div>
+    </section>
     <section id="experiencias" class="slide split experiences" aria-labelledby="experiencias-titulo">
       <div class="copy">
         <p class="kicker">Amenidades proyectadas</p>
@@ -71,10 +96,20 @@
       <figure class="visual"><div class="model-window"><img src="./media/casa-club.jpg" alt="Render actualizado de la Casa Club con techumbre inclinada y terraza entre pinos" loading="lazy"></div><figcaption>Render de la Casa Club · brochure actualizado</figcaption></figure>
     </section>
 
-    <section id="plan" class="slide split map-slide" aria-labelledby="territorio">
+    <section id="galeria" class="slide gallery" aria-labelledby="g-name">
+      <div class="g-head">
+        <p class="kicker">Modelos de cabaña</p>
+        <h2 id="g-name">Arquitectura</h2>
+        <div class="g-tabs" id="g-tabs" role="tablist" aria-label="Modelos"></div>
+        <p class="fine" id="g-empty" hidden>Galería en preparación.</p>
+      </div>
+      <figure class="g-main"><img id="g-hero" alt="" decoding="async"></figure>
+      <div class="g-strip" id="g-strip"></div>
+    </section>
+    <section id="plan" class="slide split map-slide" aria-labelledby="plan-titulo">
       <div class="copy">
         <p class="kicker">Plan maestro · 3 de diciembre de 2026</p>
-        <h2 id="territorio">El proyecto sobre<br> el territorio.</h2>
+        <h2 id="plan-titulo">El proyecto sobre<br> el territorio.</h2>
         <p class="body">Mueve el control para alternar entre el plano y la vista con ortofoto. Ambas láminas muestran la distribución del desarrollo.</p>
         <div class="actions"><button class="secondary" type="button" data-image="./media/plano.jpg" data-title="Plano de lotificación · 03-12-2026">Ampliar plano</button><button class="secondary" type="button" data-image="./media/ortofoto.jpg" data-title="Plano con ortofoto · 03-12-2026">Ampliar ortofoto</button></div>
         <div class="actions"><button type="button" class="button" data-map>Abrir visor interactivo</button></div>
@@ -90,6 +125,13 @@
       </div>
     </section>
 
+    <section id="visor" class="slide visor-slide" aria-labelledby="visor-titulo">
+      <div class="visor-head">
+        <div><p class="kicker">Disponibilidad en vivo</p><h2 id="visor-titulo">Visor de lotes</h2></div>
+        <a class="button" href="../index.html" target="_blank" rel="noopener">Abrir visor completo</a>
+      </div>
+      <iframe id="visor-frame" class="visor-frame" title="Visor de lotes de Quintas de Otinapa (solo consulta)" loading="lazy" allow="geolocation"></iframe>
+    </section>
     <section id="lotes" class="slide lots" aria-labelledby="tierra">
       <div class="copy">
         <p class="kicker">Tipologías del brochure</p>
@@ -117,7 +159,7 @@
 
   <footer class="controls" aria-label="Controles del recorrido">
     <button id="prev" type="button">Anterior</button>
-    <div class="progress"><progress id="progress" max="7" value="1"></progress><span id="position" aria-live="polite">1 de 7</span></div>
+    <div class="progress"><progress id="progress" max="10" value="1"></progress><span id="position" aria-live="polite">1 de 10</span></div>
     <button id="next" type="button">Siguiente</button>
   </footer>
 
