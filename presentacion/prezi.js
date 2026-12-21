@@ -170,9 +170,8 @@
       step(s, b, {videos: [v], imgs: [v], ...COVER});
     }
     // 2b. Secuencia "Paisaje": fotos del sitio a pantalla completa, Ken Burns lento y una palabra.
-    const FOCO = {'lago-entre-arboles': 'foco-abajo', 'caballos-al-atardecer': 'foco-abajo'};
-    for (const [id, word] of [['niebla-sobre-la-sierra', 'Sierra'], ['lago-entre-arboles', 'Lagos'], ['pradera-y-encino', 'Praderas'],
-      ['lago-en-la-pradera', 'Agua'], ['caballos-al-atardecer', 'Vida']]) {
+    const FOCO = {'caballos-al-atardecer': 'foco-abajo'};
+    for (const [id, word] of [['niebla-sobre-la-sierra', 'Sierra'], ['lago-en-la-pradera', 'Lagos'], ['pradera-y-encino', 'Praderas'], ['caballos-al-atardecer', 'Vida']]) {
       if (!fotos[id]) continue;
       const [s, b] = slide('pz-hero pz-full pz-kb');
       const i = photo(s, id);
