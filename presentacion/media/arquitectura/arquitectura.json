@@ -254,15 +254,6 @@
      "kb_mini": 81
     },
     {
-     "archivo": "forest-brick/luxury-mountain-terrace-at-golden-hour.webp",
-     "miniatura": "forest-brick/luxury-mountain-terrace-at-golden-hour-t.webp",
-     "tipo": "exterior",
-     "ancho": 1673,
-     "alto": 940,
-     "kb": 259,
-     "kb_mini": 57
-    },
-    {
      "archivo": "forest-brick/modern-forest-hillside-cabin-retreat.webp",
      "miniatura": "forest-brick/modern-forest-hillside-cabin-retreat-t.webp",
      "tipo": "exterior",
@@ -272,9 +263,18 @@
      "kb_mini": 84
     },
     {
+     "archivo": "forest-brick/luxury-mountain-terrace-at-golden-hour.webp",
+     "miniatura": "forest-brick/luxury-mountain-terrace-at-golden-hour-t.webp",
+     "tipo": "interior",
+     "ancho": 1673,
+     "alto": 940,
+     "kb": 259,
+     "kb_mini": 57
+    },
+    {
      "archivo": "forest-brick/modern-mountain-lodge-terrace.webp",
      "miniatura": "forest-brick/modern-mountain-lodge-terrace-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1677,
      "alto": 938,
      "kb": 248,
@@ -283,7 +283,7 @@
     {
      "archivo": "forest-brick/warm-rustic-terrace-overlooking-mountain-pines.webp",
      "miniatura": "forest-brick/warm-rustic-terrace-overlooking-mountain-pines-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1690,
      "alto": 931,
      "kb": 226,
@@ -509,15 +509,6 @@
      "kb_mini": 80
     },
     {
-     "archivo": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion.webp",
-     "miniatura": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion-t.webp",
-     "tipo": "exterior",
-     "ancho": 1675,
-     "alto": 939,
-     "kb": 279,
-     "kb_mini": 64
-    },
-    {
      "archivo": "outdoor-kitchen/golden-hour-lakeside-fire-pit-retreat.webp",
      "miniatura": "outdoor-kitchen/golden-hour-lakeside-fire-pit-retreat-t.webp",
      "tipo": "exterior",
@@ -527,9 +518,18 @@
      "kb_mini": 65
     },
     {
+     "archivo": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion.webp",
+     "miniatura": "outdoor-kitchen/golden-hour-lakeside-dining-pavilion-t.webp",
+     "tipo": "interior",
+     "ancho": 1675,
+     "alto": 939,
+     "kb": 279,
+     "kb_mini": 64
+    },
+    {
      "archivo": "outdoor-kitchen/golden-hour-modern-patio-kitchen.webp",
      "miniatura": "outdoor-kitchen/golden-hour-modern-patio-kitchen-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1672,
      "alto": 941,
      "kb": 176,
@@ -538,7 +538,7 @@
     {
      "archivo": "outdoor-kitchen/golden-hour-outdoor-kitchen-pavilion.webp",
      "miniatura": "outdoor-kitchen/golden-hour-outdoor-kitchen-pavilion-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1673,
      "alto": 940,
      "kb": 156,
@@ -547,7 +547,7 @@
     {
      "archivo": "outdoor-kitchen/golden-hour-slatted-pavilion-dining.webp",
      "miniatura": "outdoor-kitchen/golden-hour-slatted-pavilion-dining-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1672,
      "alto": 941,
      "kb": 206,
@@ -556,7 +556,7 @@
     {
      "archivo": "outdoor-kitchen/luxurious-sunlit-outdoor-kitchen.webp",
      "miniatura": "outdoor-kitchen/luxurious-sunlit-outdoor-kitchen-t.webp",
-     "tipo": "exterior",
+     "tipo": "interior",
      "ancho": 1690,
      "alto": 931,
      "kb": 189,

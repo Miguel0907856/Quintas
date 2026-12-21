@@ -55,7 +55,24 @@
     if (img.tagName === 'VIDEO') { if (!img.poster && img.dataset.poster) img.poster = img.dataset.poster; return; }
     const want = full ? img.dataset.full : (img.dataset.thumb || img.dataset.full);
     if (!want || img.dataset.cur === want || img.dataset.cur === img.dataset.full) return;
+    if (want === img.dataset.full && img.dataset.srcset) { img.sizes = '100vw'; img.srcset = img.dataset.srcset; }
     img.dataset.cur = want; img.src = want;
+  };
+  // Fotos de paisaje (media/paisaje/paisaje.json): 2560 px en escritorio, 1200 px en celular vía srcset.
+  const PAI = './media/paisaje/';
+  let fotos = {};
+  const srcsetOf = f => `${PAI + f.movil} 1200w, ${PAI + f.archivo} 2560w`;
+  const photo = (parent, id, cls = 'bg') => {
+    const f = fotos[id];
+    const i = lazyImg(parent, f ? PAI + f.archivo : '', null, '');
+    i.classList.add(cls); if (f) i.dataset.srcset = srcsetOf(f);
+    return i;
+  };
+  // Cambia la foto de un <img> ya creado (pestañas de Experiencias).
+  const swapPhoto = (img, id) => {
+    const f = fotos[id]; if (!f) return;
+    img.dataset.full = PAI + f.archivo; img.dataset.srcset = srcsetOf(f);
+    if (img.dataset.cur) { img.sizes = '100vw'; img.srcset = img.dataset.srcset; img.dataset.cur = img.dataset.full; img.src = img.dataset.full; }
   };
   const lazyVideo = (parent, src, poster, label) => {
     const v = el('video', {muted: '', loop: '', playsinline: '', preload: 'none', 'aria-label': label || ''}, parent);
@@ -111,7 +128,18 @@
     world.replaceChildren(); steps = [];
     const CW = portrait ? 1000 : 1600, CH = portrait ? 1700 : 900, G = 140, TH = 360, GAP = 700;
     const all = [];
-    const step = (node, b, extra = {}) => { node.dataset.step = steps.length; steps.push({box: b, imgs: [], thumbs: [], videos: [], ...extra}); return steps[steps.length - 1]; };
+    const step = (node, b, extra = {}) => { node.dataset.step = steps.length; steps.push({node, box: b, imgs: [], thumbs: [], videos: [], ...extra}); return steps[steps.length - 1]; };
+    // Marcos con foto de fondo: el contenido se encuadra completo ('fill') y la foto se extiende más allá del marco.
+    const HERO = {full: true, fit: 'fill'};
+    const COVER = HERO;
+    // Fondo de foto para la vista de entrada a un marco grande (solo visible en ese paso).
+    const frameBg = (b, id) => {
+      const [x, y, w, h] = b, ex = w * .4, ey = h * .15;
+      const bg = el('div', {class: 'pz pz-reveal pz-framebg'}, world);
+      place(bg, x - ex, y - ey, w + 2 * ex, h + 2 * ey);
+      const i = photo(bg, id); el('div', {class: 'veil'}, bg);
+      return [bg, i];
+    };
     let X = 0, Y = 0, rowH = 0;
     const slot = (w, h) => { const p = [X, Y]; X += w + GAP; rowH = Math.max(rowH, h); return p; };
     const newRow = () => { X = 0; Y += rowH + GAP * 1.6; rowH = 0; };
@@ -121,11 +149,13 @@
     // 1. Portada
     {
       const [s, b] = slide('pz-hero pz-full');
-      const v = lazyVideo(s, './media/sierra.mp4', './media/sierra.jpg', ''); v.className = 'bg';
+      // En vertical, foto vertical del sitio en lugar del video horizontal.
+      const v = portrait ? photo(s, 'pino-hora-dorada-vertical') : lazyVideo(s, './media/sierra.mp4', './media/sierra.jpg', '');
+      v.classList.add('bg');
       el('div', {class: 'veil'}, s);
       const c = copy(s, 'Otinapa · Durango', 'Tu vida en la montaña<br> <em>comienza aquí.</em>');
       const a = el('div', {class: 'acts'}, c); btn(a, 'Ver la película', 'sec', openFilm);
-      step(s, b, {videos: [v], imgs: [v], full: true});
+      step(s, b, {videos: portrait ? [] : [v], imgs: [v], ...COVER});
     }
     // 2. Paisaje
     {
@@ -137,7 +167,20 @@
       el('p', {class: 'body', text: 'En las mesetas altas de Otinapa, el bosque se abre a prados de montaña. El proyecto contempla tres lagos, recorridos al aire libre y espacios para convivir.'}, c);
       el('div', {class: 'labels', html: '<span>Senderismo</span><span>Ciclismo de montaña</span><span>Fogatones</span></div>'}, c);
       el('div', {class: 'stats', html: '<div><strong>250 ha</strong><span>de bosque y prados, según el brochure</span></div><div><strong>≈1 hora</strong><span>desde el centro de Durango, según el brochure</span></div>'}, c);
-      step(s, b, {videos: [v], imgs: [v], full: true});
+      step(s, b, {videos: [v], imgs: [v], ...COVER});
+    }
+    // 2b. Secuencia "Paisaje": fotos del sitio a pantalla completa, Ken Burns lento y una palabra.
+    const FOCO = {'lago-entre-arboles': 'foco-abajo'};
+    for (const [id, word] of [['niebla-sobre-la-sierra', 'Sierra'], ['lago-entre-arboles', 'Lagos'], ['pinos-en-la-pradera', 'Praderas'],
+      ['camino-entre-pinos', 'Caminos'], ['lago-en-la-pradera', 'Agua'], ['caballos-al-atardecer', 'Vida']]) {
+      if (!fotos[id]) continue;
+      const [s, b] = slide('pz-hero pz-full pz-kb');
+      const i = photo(s, id);
+      // Punto focal propio cuando el tema de la foto no está al centro (el agua de lago-entre-arboles está abajo).
+      if (FOCO[id]) i.classList.add(FOCO[id]);
+      el('div', {class: 'veil soft'}, s);
+      el('p', {class: 'word', text: word}, s);
+      step(s, b, {imgs: [i], ...HERO});
     }
     // 3. Análisis territorial
     {
@@ -147,7 +190,11 @@
       const tf = el('section', {class: 'pz pz-frame'}, world);
       const tb = place(tf, FX, FY, tw, th); all.push(tb);
       el('p', {text: 'Datos del predio'}, tf); el('h2', {text: 'Análisis territorial'}, tf);
-      const fstep = step(tf, [FX - G, FY - G, tw + 2 * G, th + 2 * G]);
+      const fbox = [FX - G, FY - G, tw + 2 * G, th + 2 * G];
+      const [tbg, tbi] = frameBg(fbox, 'vista-aerea-del-bosque');
+      world.insertBefore(tbg, tf);
+      const fstep = step(tf, fbox, {reveal: tbg});
+      fstep.imgs.push(tbi);
       estudios.forEach((e, k) => {
         const c = k % cols, r = Math.floor(k / cols);
         const card = el('article', {class: 'pz pz-study'}, world);
@@ -187,7 +234,24 @@
         lagos: ['Tres lagos en el desarrollo', 'La propuesta sitúa tres lagos dentro del plan maestro, entre el bosque y los espacios de descanso.', './media/lago.jpg', 'Reflejo del bosque sobre el agua', 'Escena del video del proyecto'],
         convivencia: ['Tiempo para convivir', 'La Casa Club, los fogatones y las áreas de descanso se conciben como puntos de reunión dentro del desarrollo.', './media/casa-club.jpg', 'Render de la Casa Club de Quintas de Otinapa', 'Visualización arquitectónica del proyecto'],
       };
-      const [s, b] = slide('pz-split');
+      // Fondo: una foto del sitio por pestaña (Senderos alterna dos fotos), con fundido cruzado.
+      const BG = {senderos: ['bosque-de-pinos', 'pastizal-dorado'], lagos: ['lago-y-encinos'], convivencia: ['caballos-al-atardecer']};
+      const [s, b] = slide('pz-split pz-bgslide pz-xfade');
+      const layers = [photo(s, BG.senderos[0]), photo(s, BG.senderos[0])];
+      layers[0].classList.add('show');
+      el('div', {class: 'veil'}, s);
+      let front = 0, tab = 'senderos', turn = 0;
+      const showBg = id => {
+        const back = layers[1 - front];
+        if (!layers[front].dataset.cur) { swapPhoto(layers[front], id); return; }
+        swapPhoto(back, id); load(back, true);
+        const flip = () => { back.classList.add('show'); layers[front].classList.remove('show'); front = 1 - front; };
+        back.complete && back.naturalWidth ? flip() : back.addEventListener('load', flip, {once: true});
+      };
+      setInterval(() => {
+        if (tab !== 'senderos' || steps[cur]?.node !== s || overview || calm) return;
+        turn = 1 - turn; showBg(BG.senderos[turn]);
+      }, 7000);
       const c = copy(s, 'Amenidades proyectadas', 'La sierra a tu ritmo.');
       const tabs = el('div', {class: 'tabs'}, c);
       const h = el('h3', {}, c), p = el('p', {class: 'body'}, c);
@@ -200,12 +264,13 @@
         [...tabs.children].forEach(x => x.setAttribute('aria-pressed', String(x.dataset.k === k)));
         h.textContent = n; p.textContent = t; cap.textContent = ca; img.alt = alt;
         img.dataset.full = src; if (img.dataset.cur) { img.dataset.cur = src; img.src = src; }
+        if (k !== tab) { tab = k; turn = 0; showBg(BG[k][0]); }
       };
       for (const [k, label] of [['senderos', 'Senderos'], ['lagos', 'Lagos'], ['convivencia', 'Convivencia']]) {
         const bt = btn(tabs, label, 'sec', () => set(k)); bt.dataset.k = k;
       }
       set('senderos');
-      step(s, b, {imgs: [img]});
+      step(s, b, {imgs: [img, layers[0]], ...HERO});
     }
     // 5. Arquitectura
     {
@@ -218,13 +283,17 @@
       el('p', {class: 'fine', text: 'La propuesta reúne terrazas, salón de usos múltiples y áreas de descanso. El acceso al desarrollo retoma los mismos materiales y proporciones.'}, c);
       const a = el('div', {class: 'acts'}, c);
       btn(a, 'Ver vistas del modelo', 'sec', () => openImage('./media/brochure-11.jpg', 'Casa Club · renders y vistas del modelo'));
-      step(s, b, {imgs: [img], full: true});
+      step(s, b, {imgs: [img], ...COVER});
     }
     // 6. Modelos
     {
       const MW = CW, MH = portrait ? 1400 : 1000, IW = portrait ? 1000 : 1200, IH = Math.round(IW * .625);
       const SW = portrait ? 480 : 520, SH = Math.round(SW * .625);
-      const ORDER = {exterior: 0, interior: 1, barda: 2, brochure: 3, planta: 4};
+      const TIPO = {exterior: 'Exterior', interior: 'Interior', planta: 'Planta', brochure: 'Brochure', barda: 'Barda'};
+      // Mirador/Otinapa/Paraíso tiene 5 plantas: se usan las 3 de planta baja, una por cabaña.
+      const PLANTAS = ['rustic-forest-cabin-floor-plan', 'cabana-otinapa-planta-baja-en-el-bosque', 'isometric-cabin-paradise-floorplan'];
+      const prank = i => { const k = PLANTAS.findIndex(p => i.archivo.includes(p)); return k < 0 ? 99 : k; };
+      const FIT = portrait ? 'fill' : 'full';
       const rowsH = TH + modelos.length * (MH + G);
       let mw = 0;
       const [MX, MY] = slot(1, rowsH); X -= 1 + GAP;
@@ -239,17 +308,27 @@
         const pinfo = mo.imagenes.find(i => i.archivo === port) || {};
         const ci = lazyImg(card, ARQ + port, pinfo.miniatura ? ARQ + pinfo.miniatura : null, mo.nombre);
         el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
-        card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true}); fstep.thumbs.push(ci);
-        const rest = mo.imagenes.filter(i => i.archivo !== port).map((im, k) => ({...im, k}))
-          .sort((a, b2) => (ORDER[a.tipo] ?? 5) - (ORDER[b2.tipo] ?? 5) || a.k - b2.k);
+        card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true, fit: FIT}); fstep.thumbs.push(ci);
+        // Ruta: portada → hasta 2 exteriores → todos los interiores → hasta 3 plantas → brochure.
+        // Bardas: portada y hasta 4 imágenes. Las demás quedan visibles en el marco y se amplían con clic.
+        const others = mo.imagenes.filter(i => i.archivo !== port);
+        const by = t => others.filter(i => i.tipo === t);
+        const route = mo.id === 'bardas' ? others.slice(0, 4)
+          : [...by('exterior').slice(0, 2), ...by('interior'), ...by('planta').sort((a, b2) => prank(a) - prank(b2)).slice(0, 3), ...by('brochure')];
+        const rest = [...route, ...others.filter(i => !route.includes(i))];
         let x = MX + MW + G;
         rest.forEach((im, k) => {
-          const route = k < 4;
-          const w = route ? IW : SW, h = route ? IH : SH;
-          const d = el('div', {class: 'pz pz-img' + (route ? '' : ' pz-extra')}, world);
-          const bx = place(d, x, y + (route ? (MH - IH) / 2 : (MH - SH) / 2), w, h);
-          const ii = lazyImg(d, ARQ + im.archivo, im.miniatura ? ARQ + im.miniatura : null, mo.nombre);
-          if (route) { d.classList.add('pz-full'); step(d, bx, {imgs: [ii], full: true}); }
+          const isRoute = k < route.length;
+          const w = isRoute ? IW : SW, h = isRoute ? IH : SH;
+          const d = el('div', {class: 'pz pz-img' + (isRoute ? '' : ' pz-extra')}, world);
+          const bx = place(d, x, y + (isRoute ? (MH - IH) / 2 : (MH - SH) / 2), w, h);
+          const ii = lazyImg(d, ARQ + im.archivo, im.miniatura ? ARQ + im.miniatura : null, `${mo.nombre} · ${TIPO[im.tipo] || ''}`);
+          if (isRoute) {
+            d.classList.add('pz-full');
+            if (im.tipo === 'planta' || im.tipo === 'brochure') d.classList.add('pz-contain');
+            el('p', {class: 'pz-tag', text: `${mo.nombre} · ${TIPO[im.tipo] || 'Imagen'}`}, d);
+            step(d, bx, {imgs: [ii], full: true, fit: d.classList.contains('pz-contain') ? 'fill' : FIT});
+          }
           else {
             d.classList.add('pz-ui-zone'); d.dataset.zoom = ARQ + im.archivo; d.dataset.title = mo.nombre;
             fstep.thumbs.push(ii);
@@ -261,11 +340,16 @@
       place(mf, MX, MY, mw, rowsH); all.push([MX, MY, mw, rowsH]);
       X = MX + mw + GAP; rowH = Math.max(rowH, rowsH);
       fstep.box = [MX - G, MY - G, Math.min(mw, portrait ? MW * 1.6 : MW * 3) + 2 * G, rowsH + 2 * G];
+      const [mbg, mbi] = frameBg(fstep.box, 'encinos-verdes');
+      world.insertBefore(mbg, mf);
+      fstep.reveal = mbg; fstep.imgs.push(mbi);
     }
     newRow();
     // 7. Plan maestro
     {
-      const [s, b] = slide('pz-split');
+      const [s, b] = slide('pz-split pz-bgslide pz-dim');
+      const pbg = photo(s, 'pinos-al-atardecer');
+      el('div', {class: 'veil'}, s);
       const c = copy(s, 'Plan maestro · 3 de diciembre de 2026', 'El proyecto sobre<br> el territorio.');
       el('p', {class: 'body', text: 'Mueve el control para alternar entre el plano y la vista con ortofoto. Ambas láminas muestran la distribución del desarrollo.'}, c);
       const a = el('div', {class: 'acts'}, c);
@@ -280,7 +364,7 @@
       el('label', {html: '<span>Ortofoto</span><span>Plano</span>'}, f);
       const r = el('input', {type: 'range', min: 0, max: 100, value: 50, 'aria-label': 'Proporción visible de la ortofoto'}, f);
       r.oninput = () => wrap.style.setProperty('--show', r.value + '%');
-      step(s, b, {imgs: [i1, i2]});
+      step(s, b, {imgs: [i1, i2, pbg], ...HERO});
     }
     // 8. Visor
     {
@@ -292,19 +376,22 @@
     }
     // 9. Lotes
     {
-      const [s, b] = slide('pz-lots');
+      const [s, b] = slide('pz-lots pz-bgslide');
+      const lbg = photo(s, 'pradera-con-nubes');
+      el('div', {class: 'veil'}, s);
       const c = copy(s, 'Tipologías del brochure', 'Cuatro formas de vivir<br> la montaña.');
       el('div', {class: 'cards', html: '<div><span>Campestre</span><strong>1,000 m²</strong></div><div><span>Villa</span><strong>2,000 m²</strong></div><div><span>Estancia</span><strong>5,000 m²</strong></div><div><span>Hacienda</span><strong>10,000 m²</strong></div>'}, c);
       el('p', {class: 'fine', text: 'Superficies según el brochure. Consulta la disponibilidad y condiciones vigentes.'}, c);
       const a = el('div', {class: 'acts'}, c);
       link(a, 'Explorar lotes en el mapa', VISOR);
       btn(a, 'Ver fichas del brochure', 'sec', () => openBrochure(13));
-      step(s, b);
+      step(s, b, {imgs: [lbg], ...HERO});
     }
     // 10. Visita
     {
       const [s, b] = slide('pz-hero pz-closing pz-full');
-      const bg = lazyImg(s, './media/lago.jpg', null, ''); bg.classList.add('bg');
+      // Foto del sitio: horizontal en escritorio y vertical en celular.
+      const bg = photo(s, portrait ? 'lago-vertical' : 'lago-reflejo-atardecer');
       el('div', {class: 'veil'}, s);
       const c = copy(s, 'Quintas de Otinapa', 'Ven a conocer<br> el lugar.');
       const a = el('div', {class: 'acts'}, c);
@@ -318,7 +405,7 @@
         catch { status.textContent = 'Selecciona los datos para copiarlos.'; }
       });
       k.append(status);
-      step(s, b, {imgs: [bg], full: true});
+      step(s, b, {imgs: [bg], ...COVER});
     }
 
     const x0 = Math.min(...all.map(b => b[0])), y0 = Math.min(...all.map(b => b[1]));
@@ -329,7 +416,7 @@
 
   // ---------- Cámara y videos
   function camera([x, y, w, h], pad = .9, instant = false) {
-    const vw = innerWidth, vh = innerHeight, s = pad === 'full' ? Math.max(vw / w, vh / h) : Math.min(vw * pad / w, vh * pad / h);
+    const vw = innerWidth, vh = innerHeight, s = pad === 'full' ? Math.max(vw / w, vh / h) : pad === 'fill' ? Math.min(vw / w, vh / h) : Math.min(vw * pad / w, vh * pad / h);
     const tx = vw / 2 - (x + w / 2) * s, ty = vh / 2 - (y + h / 2) * s;
     document.body.classList.toggle('pz-instant', instant || calm);
     world.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${s.toFixed(5)})`;
@@ -357,7 +444,9 @@
     const s = steps[cur];
     s.imgs.forEach(im => load(im, true)); s.thumbs.forEach(im => load(im, false));
     const n = steps[cur + 1]; if (n) n.imgs.forEach(im => load(im, true));
-    camera(s.box, s.full ? 'full' : .9, instant);
+    camera(s.box, s.full ? (s.fit || 'full') : .9, instant);
+    world.querySelectorAll('.pz-active').forEach(x => x.classList.remove('pz-active'));
+    s.node?.classList.add('pz-active');
     world.querySelectorAll('.pz-reveal.on').forEach(x => x.classList.remove('on'));
     s.reveal?.classList.add('on');
     if (s.fig) countUp(s.fig, s.cifra);
@@ -423,7 +512,9 @@
   Promise.all([
     fetch('./datos/estudios.json').then(r => r.json()).catch(() => ({estudios: []})),
     fetch(ARQ + 'arquitectura.json').then(r => r.ok ? r.json() : {modelos: []}).catch(() => ({modelos: []})),
-  ]).then(([d, a]) => {
+    fetch(PAI + 'paisaje.json').then(r => r.ok ? r.json() : {fotos: []}).catch(() => ({fotos: []})),
+  ]).then(([d, a, p]) => {
+    fotos = Object.fromEntries((p.fotos || []).map(f => [f.id, f]));
     estudios = d.estudios || [];
     modelos = (a.modelos || []).filter(m => m.imagenes && m.imagenes.length);
     build();

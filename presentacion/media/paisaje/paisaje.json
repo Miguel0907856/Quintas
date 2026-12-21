@@ -1,0 +1,247 @@
+{
+ "nota": "Fotografías del sitio, Quintas de Otinapa. 'uso' es una sugerencia de ubicación en la presentación.",
+ "fotos": [
+  {
+   "id": "camino-entre-pinos",
+   "archivo": "camino-entre-pinos.webp",
+   "movil": "camino-entre-pinos-m.webp",
+   "tema": "bosque",
+   "uso": "portada",
+   "orientacion": "horizontal",
+   "ancho": 2560,
+   "alto": 1707,
+   "kb": 340
+  },
+  {
+   "id": "caballos-al-atardecer",
+   "archivo": "caballos-al-atardecer.webp",
+   "movil": "caballos-al-atardecer-m.webp",
+   "tema": "fauna",
+   "uso": "convivencia",
+   "orientacion": "horizontal",
+   "ancho": 2560,
+   "alto": 1707,
+   "kb": 447
+  },
+  {
+   "id": "sol-sobre-la-sierra",
+   "archivo": "sol-sobre-la-sierra.webp",
+   "movil": "sol-sobre-la-sierra-m.webp",
+   "tema": "atardecer",
+   "uso": "visita",
+   "orientacion": "horizontal",
+   "ancho": 2560,
+   "alto": 1707,
+   "kb": 180
+  },
+  {
+   "id": "lago-y-encinos",
+   "archivo": "lago-y-encinos.webp",
+   "movil": "lago-y-encinos-m.webp",
+   "tema": "lago",
+   "uso": "lagos",
+   "orientacion": "horizontal",
+   "ancho": 2560,
+   "alto": 1707,
+   "kb": 324
+  },
+  {
+   "id": "lago-reflejo-atardecer",
+   "archivo": "lago-reflejo-atardecer.webp",
+   "movil": "lago-reflejo-atardecer-m.webp",
+   "tema": "lago",
+   "uso": "visita",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1065,
+   "kb": 76
+  },
+  {
+   "id": "lago-entre-pinos",
+   "archivo": "lago-entre-pinos.webp",
+   "movil": "lago-entre-pinos-m.webp",
+   "tema": "lago",
+   "uso": "lagos",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1066,
+   "kb": 150
+  },
+  {
+   "id": "lago-en-la-pradera",
+   "archivo": "lago-en-la-pradera.webp",
+   "movil": "lago-en-la-pradera-m.webp",
+   "tema": "lago",
+   "uso": "lagos",
+   "orientacion": "horizontal",
+   "ancho": 1280,
+   "alto": 720,
+   "kb": 75
+  },
+  {
+   "id": "vista-aerea-del-bosque",
+   "archivo": "vista-aerea-del-bosque.webp",
+   "movil": "vista-aerea-del-bosque-m.webp",
+   "tema": "bosque",
+   "uso": "territorio",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1200,
+   "kb": 199
+  },
+  {
+   "id": "niebla-sobre-la-sierra",
+   "archivo": "niebla-sobre-la-sierra.webp",
+   "movil": "niebla-sobre-la-sierra-m.webp",
+   "tema": "bosque",
+   "uso": "paisaje",
+   "orientacion": "horizontal",
+   "ancho": 1449,
+   "alto": 1085,
+   "kb": 214
+  },
+  {
+   "id": "pradera-y-encino",
+   "archivo": "pradera-y-encino.webp",
+   "movil": "pradera-y-encino-m.webp",
+   "tema": "pradera",
+   "uso": "paisaje",
+   "orientacion": "horizontal",
+   "ancho": 1448,
+   "alto": 1086,
+   "kb": 247
+  },
+  {
+   "id": "pinos-en-la-pradera",
+   "archivo": "pinos-en-la-pradera.webp",
+   "movil": "pinos-en-la-pradera-m.webp",
+   "tema": "pradera",
+   "uso": "paisaje",
+   "orientacion": "horizontal",
+   "ancho": 1450,
+   "alto": 1085,
+   "kb": 329
+  },
+  {
+   "id": "pastizal-dorado",
+   "archivo": "pastizal-dorado.webp",
+   "movil": "pastizal-dorado-m.webp",
+   "tema": "pradera",
+   "uso": "senderos",
+   "orientacion": "horizontal",
+   "ancho": 1448,
+   "alto": 1086,
+   "kb": 278
+  },
+  {
+   "id": "pradera-verde-y-lago",
+   "archivo": "pradera-verde-y-lago.webp",
+   "movil": "pradera-verde-y-lago-m.webp",
+   "tema": "pradera",
+   "uso": "experiencias",
+   "orientacion": "horizontal",
+   "ancho": 1448,
+   "alto": 1086,
+   "kb": 270
+  },
+  {
+   "id": "encinos-verdes",
+   "archivo": "encinos-verdes.webp",
+   "movil": "encinos-verdes-m.webp",
+   "tema": "bosque",
+   "uso": "modelos",
+   "orientacion": "horizontal",
+   "ancho": 1448,
+   "alto": 1086,
+   "kb": 175
+  },
+  {
+   "id": "pradera-con-nubes",
+   "archivo": "pradera-con-nubes.webp",
+   "movil": "pradera-con-nubes-m.webp",
+   "tema": "pradera",
+   "uso": "lotes",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1200,
+   "kb": 286
+  },
+  {
+   "id": "pinos-al-atardecer",
+   "archivo": "pinos-al-atardecer.webp",
+   "movil": "pinos-al-atardecer-m.webp",
+   "tema": "atardecer",
+   "uso": "plan",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1065,
+   "kb": 92
+  },
+  {
+   "id": "lago-entre-arboles",
+   "archivo": "lago-entre-arboles.webp",
+   "movil": "lago-entre-arboles-m.webp",
+   "tema": "lago",
+   "uso": "lagos",
+   "orientacion": "horizontal",
+   "ancho": 1600,
+   "alto": 1066,
+   "kb": 338
+  },
+  {
+   "id": "bosque-de-pinos",
+   "archivo": "bosque-de-pinos.webp",
+   "movil": "bosque-de-pinos-m.webp",
+   "tema": "bosque",
+   "uso": "senderos",
+   "orientacion": "horizontal",
+   "ancho": 1448,
+   "alto": 1086,
+   "kb": 275
+  },
+  {
+   "id": "lago-vertical",
+   "archivo": "lago-vertical.webp",
+   "movil": "lago-vertical-m.webp",
+   "tema": "lago",
+   "uso": "celular",
+   "orientacion": "vertical",
+   "ancho": 1707,
+   "alto": 2560,
+   "kb": 280
+  },
+  {
+   "id": "pino-hora-dorada-vertical",
+   "archivo": "pino-hora-dorada-vertical.webp",
+   "movil": "pino-hora-dorada-vertical-m.webp",
+   "tema": "pradera",
+   "uso": "celular",
+   "orientacion": "vertical",
+   "ancho": 1086,
+   "alto": 1448,
+   "kb": 222
+  },
+  {
+   "id": "lago-niebla-vertical",
+   "archivo": "lago-niebla-vertical.webp",
+   "movil": "lago-niebla-vertical-m.webp",
+   "tema": "lago",
+   "uso": "celular",
+   "orientacion": "vertical",
+   "ancho": 900,
+   "alto": 1600,
+   "kb": 106
+  },
+  {
+   "id": "caballos-vertical",
+   "archivo": "caballos-vertical.webp",
+   "movil": "caballos-vertical-m.webp",
+   "tema": "fauna",
+   "uso": "celular",
+   "orientacion": "vertical",
+   "ancho": 941,
+   "alto": 1672,
+   "kb": 371
+  }
+ ]
+}

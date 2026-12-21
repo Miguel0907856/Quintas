@@ -174,3 +174,60 @@ a.pri,.pz-visor a{background:var(--green);color:var(--ink);border:0}
 .portrait .pz-iber{padding:60px 40px 110px}
 .portrait .pz-iber .cap{font-size:30px}
 .pz-hero.pz-full:has(.stats){align-items:center}.pz-hero.pz-full:has(.stats) .pz-copy h2{font-size:78px}.pz-hero.pz-full:has(.stats) .stats strong{font-size:54px}
+
+/* ---------- v4: fotos del sitio de fondo, secuencia Paisaje e interiores ---------- */
+/* Marcos con foto: la foto se extiende fuera del marco para cubrir la pantalla en cualquier proporción. */
+.pz-full.pz-slide,.pz-bgslide{overflow:visible}
+.pz-full.pz-slide>.bg,.pz-full.pz-slide>.veil,.pz-bgslide>.bg,.pz-bgslide>.veil{position:absolute;inset:-340px;width:auto;height:auto}
+.pz-full.pz-slide>.bg,.pz-bgslide>.bg{width:calc(100% + 680px);height:calc(100% + 680px);object-fit:cover;object-position:center}
+.pz-bgslide{background:none}
+/* Pantalla completa: margen interior para que texto e imagen no toquen el borde */
+.pz-split.pz-bgslide{padding:90px 110px 90px 120px}
+.pz-lots.pz-bgslide{padding:0 120px}
+.portrait .pz-split.pz-bgslide{padding:120px 70px 90px}
+.pz-bgslide>.bg{opacity:0;transition:opacity 1.2s ease}
+.pz-bgslide>.bg.ok{opacity:1}
+.pz-xfade>.bg:not(.show){opacity:0}
+.pz-kb{background:#111e17}
+.pz-bgslide>.veil{background:linear-gradient(90deg,rgba(17,30,23,.78) 0%,rgba(17,30,23,.55) 45%,rgba(17,30,23,.15) 80%),rgba(17,30,23,.18)}
+.pz-lots.pz-bgslide>.veil{background:linear-gradient(90deg,rgba(17,30,23,.8) 0%,rgba(17,30,23,.62) 60%,rgba(17,30,23,.3) 100%),rgba(17,30,23,.15)}
+.pz-dim>.veil{background:linear-gradient(90deg,rgba(17,30,23,.9) 0%,rgba(17,30,23,.8) 50%,rgba(17,30,23,.72) 100%)}
+.pz-bgslide>.pz-copy,.pz-bgslide>.vis{position:relative;z-index:1}
+.pz-bgslide .vis img{box-shadow:none}
+.pz-copy{text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.pz-hero .veil{background:linear-gradient(90deg,rgba(17,30,23,.8) 0%,rgba(17,30,23,.55) 42%,rgba(17,30,23,.08) 78%),linear-gradient(0deg,rgba(11,21,24,.6),transparent 55%),rgba(17,30,23,.12)}
+.pz-hero .veil.soft{background:linear-gradient(0deg,rgba(17,30,23,.55) 0%,transparent 40%),rgba(17,30,23,.08)}
+.pz-hero .cap{z-index:1}
+/* Ken Burns muy lento en la secuencia Paisaje */
+.pz-kb>.bg{transform:scale(1);transform-origin:50% 50%}
+.pz-kb.pz-active>.bg{animation:pz-kb 8s ease-out forwards}
+@keyframes pz-kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.pz-kb.pz-active>.bg{animation:none}}
+.pz-kb .word{position:absolute;left:90px;bottom:70px;margin:0;font:400 italic 120px/1 var(--serif);color:var(--paper);letter-spacing:.01em;z-index:1;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+.portrait .pz-kb .word{left:60px;bottom:90px;font-size:150px}
+/* Fondo de la vista de entrada a Territorio y Modelos */
+.pz-framebg{overflow:hidden;z-index:0}
+.pz-framebg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pz-framebg .veil{position:absolute;inset:0;background:rgba(17,30,23,.62)}
+.pz-frame{z-index:1}
+/* Interiores, plantas y brochure de los modelos */
+.pz-contain{background:var(--ink)!important}
+.pz-contain img{object-fit:contain!important}
+.pz-tag{position:absolute;left:70px;top:100px;margin:0;font-size:22px;letter-spacing:.08em;color:var(--paper);text-shadow:0 1px 10px rgba(0,0,0,.65);z-index:1}
+.pz-full.pz-img::before{content:"";position:absolute;inset:0 0 auto 0;height:160px;background:linear-gradient(180deg,rgba(17,30,23,.55),transparent);z-index:1;pointer-events:none}
+.pz-contain::before{display:none}
+/* Plantas y brochure completos: el marco oscuro tapa las imágenes vecinas. */
+.pz-contain{transition:box-shadow .5s ease}
+.pz-contain.pz-active{z-index:3;box-shadow:0 0 0 900px var(--ink)}
+.pz-contain .pz-tag{top:18px;left:24px;font-size:20px}
+.pz-contain img{box-sizing:border-box;padding:62px 0 8px}
+.portrait .pz-contain .pz-tag{font-size:26px}
+.portrait .pz-contain img{padding-top:74px}
+.portrait .pz-tag{font-size:30px;left:40px}
+/* Celular: textos secundarios legibles sobre las fotos (≥ 11 px en pantalla) */
+.portrait .pz-slide .kick{font-size:29px}
+.portrait .pz-hero .cap{font-size:26px}
+.portrait .pz-slide .fine,.portrait .pz-hero .labels span,.portrait .pz-hero .stats span,.portrait .pz-lots .cards span,.portrait .pz-closing .contact span,.portrait .pz-bgslide label span{font-size:28px}
+/* Foto con el tema abajo (agua): se sube la imagen para que el encuadre muestre la parte inferior */
+.pz-kb>.bg.foco-abajo{top:-600px;bottom:auto;transform-origin:50% 100%}
+.portrait .pz-kb>.bg.foco-abajo{top:-340px;object-position:78% 100%;transform-origin:70% 100%}
