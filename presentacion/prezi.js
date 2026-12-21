@@ -65,7 +65,7 @@
   const photo = (parent, id, cls = 'bg') => {
     const f = fotos[id];
     const i = lazyImg(parent, f ? PAI + f.archivo : '', null, '');
-    i.classList.add(cls); if (f) i.dataset.srcset = srcsetOf(f);
+    i.classList.add(cls); if (f) { i.dataset.srcset = srcsetOf(f); i.dataset.thumb = PAI + f.movil; }
     return i;
   };
   // Cambia la foto de un <img> ya creado (pestañas de Experiencias).
@@ -134,7 +134,7 @@
     const COVER = HERO;
     // Fondo de foto para la vista de entrada a un marco grande (solo visible en ese paso).
     const frameBg = (b, id) => {
-      const [x, y, w, h] = b, ex = w * .4, ey = h * .15;
+      const [x, y, w, h] = b, ex = w * 1.2, ey = h * .8;
       const bg = el('div', {class: 'pz pz-reveal pz-framebg'}, world);
       place(bg, x - ex, y - ey, w + 2 * ex, h + 2 * ey);
       const i = photo(bg, id); el('div', {class: 'veil'}, bg);
@@ -170,8 +170,8 @@
       step(s, b, {videos: [v], imgs: [v], ...COVER});
     }
     // 2b. Secuencia "Paisaje": fotos del sitio a pantalla completa, Ken Burns lento y una palabra.
-    const FOCO = {'lago-entre-arboles': 'foco-abajo'};
-    for (const [id, word] of [['niebla-sobre-la-sierra', 'Sierra'], ['lago-entre-arboles', 'Lagos'], ['pinos-en-la-pradera', 'Praderas'],
+    const FOCO = {'lago-entre-arboles': 'foco-abajo', 'camino-entre-pinos': 'foco-camino'};
+    for (const [id, word] of [['niebla-sobre-la-sierra', 'Sierra'], ['lago-entre-arboles', 'Lagos'], ['pradera-y-encino', 'Praderas'],
       ['camino-entre-pinos', 'Caminos'], ['lago-en-la-pradera', 'Agua'], ['caballos-al-atardecer', 'Vida']]) {
       if (!fotos[id]) continue;
       const [s, b] = slide('pz-hero pz-full pz-kb');
@@ -308,7 +308,7 @@
         const pinfo = mo.imagenes.find(i => i.archivo === port) || {};
         const ci = lazyImg(card, ARQ + port, pinfo.miniatura ? ARQ + pinfo.miniatura : null, mo.nombre);
         el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
-        card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true, fit: FIT}); fstep.thumbs.push(ci);
+        card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true, fit: FIT, direct: true}); fstep.thumbs.push(ci);
         // Ruta: portada → hasta 2 exteriores → todos los interiores → hasta 3 plantas → brochure.
         // Bardas: portada y hasta 4 imágenes. Las demás quedan visibles en el marco y se amplían con clic.
         const others = mo.imagenes.filter(i => i.archivo !== port);
@@ -327,7 +327,8 @@
             d.classList.add('pz-full');
             if (im.tipo === 'planta' || im.tipo === 'brochure') d.classList.add('pz-contain');
             el('p', {class: 'pz-tag', text: `${mo.nombre} · ${TIPO[im.tipo] || 'Imagen'}`}, d);
-            step(d, bx, {imgs: [ii], full: true, fit: d.classList.contains('pz-contain') ? 'fill' : FIT});
+            step(d, bx, {imgs: [ii], full: true, fit: d.classList.contains('pz-contain') ? 'fill' : FIT, direct: true});
+            fstep.thumbs.push(ii);
           }
           else {
             d.classList.add('pz-ui-zone'); d.dataset.zoom = ARQ + im.archivo; d.dataset.title = mo.nombre;
@@ -439,12 +440,17 @@
     countRaf = requestAnimationFrame(f);
   }
   function go(i, instant = false) {
+    const prevStep = overview ? null : steps[cur];
     cur = Math.max(0, Math.min(steps.length - 1, i));
     overview = false;
     const s = steps[cur];
     s.imgs.forEach(im => load(im, true)); s.thumbs.forEach(im => load(im, false));
     const n = steps[cur + 1]; if (n) n.imgs.forEach(im => load(im, true));
-    camera(s.box, s.full ? (s.fit || 'full') : .9, instant);
+    // Entre imágenes de los modelos: cambio directo (sin viaje de cámara), con un fundido breve.
+    const cut = !instant && !calm && prevStep && prevStep !== s && prevStep.direct && s.direct;
+    camera(s.box, s.full ? (s.fit || 'full') : .9, instant || cut);
+    bleed(s);
+    if (cut) world.animate([{opacity: .15}, {opacity: 1}], {duration: 380, easing: 'ease-out'});
     world.querySelectorAll('.pz-active').forEach(x => x.classList.remove('pz-active'));
     s.node?.classList.add('pz-active');
     world.querySelectorAll('.pz-reveal.on').forEach(x => x.classList.remove('on'));
@@ -456,8 +462,20 @@
     $('pz-fill').style.width = ((cur + 1) / steps.length * 100) + '%';
     history.replaceState(null, '', '#paso-' + (cur + 1));
   }
+  // La foto de fondo cubre exactamente la pantalla: se extiende fuera del marco solo lo necesario.
+  function bleed(s) {
+    world.querySelectorAll('.pz-bleed').forEach(n => { n.classList.remove('pz-bleed'); n.style.removeProperty('--bx'); n.style.removeProperty('--by'); });
+    if (!s || !s.full || !s.node) return;
+    const [, , w, h] = s.box, sc = Math.min(innerWidth / w, innerHeight / h);
+    s.node.classList.add('pz-bleed');
+    s.node.style.setProperty('--bx', Math.max(0, (innerWidth / sc - w) / 2 + 2).toFixed(1) + 'px');
+    s.node.style.setProperty('--by', Math.max(0, (innerHeight / sc - h) / 2 + 2).toFixed(1) + 'px');
+  }
   function showOverview() {
-    overview = true; pauseAll();
+    overview = true; pauseAll(); bleed(null);
+    world.querySelectorAll('.pz-reveal.on').forEach(x => x.classList.remove('on'));
+    world.querySelectorAll('.pz-active').forEach(x => x.classList.remove('pz-active'));
+    steps.forEach(st => { st.imgs.forEach(im => load(im, false)); st.thumbs.forEach(im => load(im, false)); });
     camera(bounds, .96);
   }
   const hint = () => $('pz-hint').classList.add('off');
@@ -510,9 +528,9 @@
 
   // ---------- Inicio
   Promise.all([
-    fetch('./datos/estudios.json').then(r => r.json()).catch(() => ({estudios: []})),
-    fetch(ARQ + 'arquitectura.json').then(r => r.ok ? r.json() : {modelos: []}).catch(() => ({modelos: []})),
-    fetch(PAI + 'paisaje.json').then(r => r.ok ? r.json() : {fotos: []}).catch(() => ({fotos: []})),
+    fetch('./datos/estudios.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({estudios: []})),
+    fetch(ARQ + 'arquitectura.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {modelos: []}).catch(() => ({modelos: []})),
+    fetch(PAI + 'paisaje.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {fotos: []}).catch(() => ({fotos: []})),
   ]).then(([d, a, p]) => {
     fotos = Object.fromEntries((p.fotos || []).map(f => [f.id, f]));
     estudios = d.estudios || [];

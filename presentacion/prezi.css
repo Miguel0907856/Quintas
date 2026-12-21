@@ -178,8 +178,10 @@ a.pri,.pz-visor a{background:var(--green);color:var(--ink);border:0}
 /* ---------- v4: fotos del sitio de fondo, secuencia Paisaje e interiores ---------- */
 /* Marcos con foto: la foto se extiende fuera del marco para cubrir la pantalla en cualquier proporción. */
 .pz-full.pz-slide,.pz-bgslide{overflow:visible}
-.pz-full.pz-slide>.bg,.pz-full.pz-slide>.veil,.pz-bgslide>.bg,.pz-bgslide>.veil{position:absolute;inset:-340px;width:auto;height:auto}
-.pz-full.pz-slide>.bg,.pz-bgslide>.bg{width:calc(100% + 680px);height:calc(100% + 680px);object-fit:cover;object-position:center}
+.pz-full.pz-slide>.bg,.pz-full.pz-slide>.veil,.pz-bgslide>.bg,.pz-bgslide>.veil{position:absolute;inset:0;width:100%;height:100%}
+.pz-full.pz-slide>.bg,.pz-bgslide>.bg{object-fit:cover;object-position:center}
+/* Solo el paso activo se extiende fuera del marco, lo justo para cubrir la pantalla (calculado en prezi.js). */
+.pz.pz-bleed.pz-bleed>.bg,.pz.pz-bleed.pz-bleed>.veil{inset:auto;top:calc(-1 * var(--by,0px));left:calc(-1 * var(--bx,0px));width:calc(100% + 2 * var(--bx,0px));height:calc(100% + 2 * var(--by,0px))}
 .pz-bgslide{background:none}
 /* Pantalla completa: margen interior para que texto e imagen no toquen el borde */
 .pz-split.pz-bgslide{padding:90px 110px 90px 120px}
@@ -229,5 +231,6 @@ a.pri,.pz-visor a{background:var(--green);color:var(--ink);border:0}
 .portrait .pz-hero .cap{font-size:26px}
 .portrait .pz-slide .fine,.portrait .pz-hero .labels span,.portrait .pz-hero .stats span,.portrait .pz-lots .cards span,.portrait .pz-closing .contact span,.portrait .pz-bgslide label span{font-size:28px}
 /* Foto con el tema abajo (agua): se sube la imagen para que el encuadre muestre la parte inferior */
-.pz-kb>.bg.foco-abajo{top:-600px;bottom:auto;transform-origin:50% 100%}
-.portrait .pz-kb>.bg.foco-abajo{top:-340px;object-position:78% 100%;transform-origin:70% 100%}
+.pz-kb>.bg.foco-abajo{object-position:55% 100%;transform-origin:50% 100%}
+.portrait .pz-kb>.bg.foco-abajo{object-position:78% 100%;transform-origin:70% 100%}
+.pz-kb>.bg.foco-camino{object-position:50% 78%;transform-origin:50% 80%}
