@@ -85,15 +85,6 @@
      "alto": 941,
      "kb": 371,
      "kb_mini": 64
-    },
-    {
-     "archivo": "el-cielo/brochure.webp",
-     "miniatura": "el-cielo/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1224,
-     "alto": 1285,
-     "kb": 468,
-     "kb_mini": 131
     }
    ]
   },
@@ -218,15 +209,6 @@
      "alto": 941,
      "kb": 220,
      "kb_mini": 46
-    },
-    {
-     "archivo": "el-refugio/brochure.webp",
-     "miniatura": "el-refugio/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1223,
-     "alto": 1286,
-     "kb": 426,
-     "kb_mini": 118
     }
    ]
   },
@@ -288,15 +270,6 @@
      "alto": 931,
      "kb": 226,
      "kb_mini": 51
-    },
-    {
-     "archivo": "forest-brick/brochure.webp",
-     "miniatura": "forest-brick/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1223,
-     "alto": 1286,
-     "kb": 333,
-     "kb_mini": 90
     }
    ]
   },
@@ -367,15 +340,6 @@
      "alto": 1089,
      "kb": 214,
      "kb_mini": 56
-    },
-    {
-     "archivo": "fortaleza/brochure.webp",
-     "miniatura": "fortaleza/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1223,
-     "alto": 1286,
-     "kb": 421,
-     "kb_mini": 121
     }
    ]
   },
@@ -455,24 +419,6 @@
      "alto": 1024,
      "kb": 479,
      "kb_mini": 85
-    },
-    {
-     "archivo": "mirador-otinapa-paraiso/brochure.webp",
-     "miniatura": "mirador-otinapa-paraiso/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1536,
-     "alto": 1024,
-     "kb": 349,
-     "kb_mini": 72
-    },
-    {
-     "archivo": "mirador-otinapa-paraiso/tres-cabanas.webp",
-     "miniatura": "mirador-otinapa-paraiso/tres-cabanas-t.webp",
-     "tipo": "brochure",
-     "ancho": 1536,
-     "alto": 1024,
-     "kb": 347,
-     "kb_mini": 67
     }
    ]
   },
@@ -561,15 +507,6 @@
      "alto": 931,
      "kb": 189,
      "kb_mini": 42
-    },
-    {
-     "archivo": "outdoor-kitchen/brochure.webp",
-     "miniatura": "outdoor-kitchen/brochure-t.webp",
-     "tipo": "brochure",
-     "ancho": 1536,
-     "alto": 1024,
-     "kb": 368,
-     "kb_mini": 72
     }
    ]
   },

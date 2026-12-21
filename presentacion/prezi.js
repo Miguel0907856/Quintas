@@ -284,6 +284,26 @@
       btn(a, 'Ver vistas del modelo', 'sec', () => openImage('./media/brochure-11.jpg', 'Casa Club · renders y vistas del modelo'));
       step(s, b, {imgs: [img], ...COVER});
     }
+    // 5b. Acceso controlado (pegado a la Casa Club)
+    {
+      const ACC = ARQ + 'acceso/';
+      const fotos = [
+        ['acceso-caseta-y-pluma', 'Caseta de acceso con pluma vehicular, muros de piedra y pérgola de madera al atardecer'],
+        ['acceso-glorieta', 'Caseta de acceso con jardinera central y pérgolas de madera'],
+        ['acceso-entrada', 'Vehículo entrando al desarrollo por el acceso con plumas y muros de piedra']];
+      fotos.forEach(([f, alt], k) => {
+        const [s, b] = slide('pz-hero pz-full');
+        const img = lazyImg(s, ACC + f + '.webp', ACC + f + '-t.webp', alt); img.classList.add('bg');
+        el('div', {class: k ? 'veil soft' : 'veil'}, s);
+        el('p', {class: 'cap', text: 'Render del acceso controlado · propuesta'}, s);
+        if (!k) {
+          const c = copy(s, 'Arquitectura del proyecto', 'Acceso controlado');
+          el('p', {class: 'body', text: 'Una sola entrada al desarrollo, con caseta y plumas vehiculares.'}, c);
+          el('p', {class: 'fine', text: 'Piedra, madera y techumbre inclinada, en el mismo lenguaje de la Casa Club.'}, c);
+        }
+        step(s, b, {imgs: [img], ...COVER, direct: k > 0});
+      });
+    }
     // 6. Modelos
     {
       const MW = CW, MH = portrait ? 1400 : 1000, IW = portrait ? 1000 : 1200, IH = Math.round(IW * .625);
@@ -308,12 +328,11 @@
         const ci = lazyImg(card, ARQ + port, pinfo.miniatura ? ARQ + pinfo.miniatura : null, mo.nombre);
         el('div', {class: 'name', html: `<small>${String(r + 1).padStart(2, '0')} · Modelo</small>`}, card).append(mo.nombre);
         card.classList.add('pz-full'); step(card, b, {imgs: [ci], full: true, fit: FIT, direct: true}); fstep.thumbs.push(ci);
-        // Ruta: portada → hasta 2 exteriores → todos los interiores → hasta 3 plantas → brochure.
-        // Bardas: portada y hasta 4 imágenes. Las demás quedan visibles en el marco y se amplían con clic.
-        const others = mo.imagenes.filter(i => i.archivo !== port);
+        // Ruta: portada → todos los exteriores → todos los interiores → todas las plantas. Sin brochures.
+        const others = mo.imagenes.filter(i => i.archivo !== port && i.tipo !== 'brochure');
         const by = t => others.filter(i => i.tipo === t);
-        const route = mo.id === 'bardas' ? others.slice(0, 4)
-          : [...by('exterior').slice(0, 2), ...by('interior'), ...by('planta').sort((a, b2) => prank(a) - prank(b2)).slice(0, 3), ...by('brochure')];
+        const route = mo.id === 'bardas' ? others
+          : [...by('exterior'), ...by('interior'), ...by('planta').sort((a, b2) => prank(a) - prank(b2))];
         const rest = [...route, ...others.filter(i => !route.includes(i))];
         let x = MX + MW + G;
         rest.forEach((im, k) => {

@@ -493,7 +493,7 @@ if (salesEndpoint) {
   window.setInterval(refreshSales, 60_000);
 }
 $('share-app').onclick = async () => {
-  const url = 'https://miguel0907856.github.io/Quintas/';
+  const url = new URL('./', location.href).href; // dirección actual del visor, sin ?modo=asesor
   try {
     if (navigator.share) await navigator.share({title:'Quintas de Otinapa', url});
     else {
